@@ -1,0 +1,93 @@
+	0x7bc662d20f70    /root/wcc-env/wcc/bin/wsh(+0x60f70)
+	0x7bc662d0fb68    /root/wcc-env/wcc/bin/wsh(+0x4fb68)
+	0x7bc662d0fbc8    /root/wcc-env/wcc/bin/wsh(+0x4fbc8)
+	0x7bc662d0bc18    /root/wcc-env/wcc/bin/wsh(+0x4bc18)
+	0x7bc662d0eaf0    /root/wcc-env/wcc/bin/wsh(+0x4eaf0)
+	0x7bc662d103d0    /root/wcc-env/wcc/bin/wsh(+0x503d0)
+	0x7bc662d0bcf0    /root/wcc-env/wcc/bin/wsh(lua_pcallk+0xcc)
+	0x7bc662d2cda8    /root/wcc-env/wcc/bin/wsh(+0x6cda8)
+	0x7bc662d0f7f0    /root/wcc-env/wcc/bin/wsh(+0x4f7f0)
+	0x7bc662d1b30c    /root/wcc-env/wcc/bin/wsh(+0x5b30c)
+	0x7bc662d1b8c8    /root/wcc-env/wcc/bin/wsh(+0x5b8c8)
+	0x7bc662d1bac8    /root/wcc-env/wcc/bin/wsh(+0x5bac8)
+	0x7bc662d0a3b0    /root/wcc-env/wcc/bin/wsh(lua_pushlstring+0x44)
+	0x7bc662cde484    /root/wcc-env/wcc/bin/wsh(+0x1e484)
+	0x7bc662d0f7f0    /root/wcc-env/wcc/bin/wsh(+0x4f7f0)
+	0x7bc662d2389c    /root/wcc-env/wcc/bin/wsh(+0x6389c)
+	0x7bc662d0fb68    /root/wcc-env/wcc/bin/wsh(+0x4fb68)
+	0x7bc662d0fbc8    /root/wcc-env/wcc/bin/wsh(+0x4fbc8)
+	0x7bc662d0bc18    /root/wcc-env/wcc/bin/wsh(+0x4bc18)
+	0x7bc662d0eaf0    /root/wcc-env/wcc/bin/wsh(+0x4eaf0)
+	0x7bc662d103d0    /root/wcc-env/wcc/bin/wsh(+0x503d0)
+	0x7bc662d0bcf0    /root/wcc-env/wcc/bin/wsh(lua_pcallk+0xcc)
+	0x7bc662d2cda8    /root/wcc-env/wcc/bin/wsh(+0x6cda8)
+	0x7bc662d0f7f0    /root/wcc-env/wcc/bin/wsh(+0x4f7f0)
+	0x7bc662d20f98    /root/wcc-env/wcc/bin/wsh(+0x60f98)
+	0x7bc662d0fb68    /root/wcc-env/wcc/bin/wsh(+0x4fb68)
+	0x7bc662d0fbc8    /root/wcc-env/wcc/bin/wsh(+0x4fbc8)
+	0x7bc662d0bc18    /root/wcc-env/wcc/bin/wsh(+0x4bc18)
+	0x7bc662d0eaf0    /root/wcc-env/wcc/bin/wsh(+0x4eaf0)
+	0x7bc662d103d0    /root/wcc-env/wcc/bin/wsh(+0x503d0)
+	0x7bc662d0bcf0    /root/wcc-env/wcc/bin/wsh(lua_pcallk+0xcc)
+	0x7bc662d2cda8    /root/wcc-env/wcc/bin/wsh(+0x6cda8)
+	0x7bc662d0f7f0    /root/wcc-env/wcc/bin/wsh(+0x4f7f0)
+[1;34m
+[SIGALRM]	Timeout[0m
+[1;34m
+[SIGALRM]	Timeout[0m
+[1;34m
+[SIGALRM]	Timeout[0m
+[1;34m
+[SIGALRM]	Timeout[0m
+[1;34m
+[SIGALRM]	Timeout[0m
+[1;34m
+[SIGALRM]	Timeout[0m
+	0x7bc662d0cb64    /root/wcc-env/wcc/bin/wsh(+0x4cb64)
+	0x7bc662d0e5e4    /root/wcc-env/wcc/bin/wsh(+0x4e5e4)
+	0x7bc662d0e1f4    /root/wcc-env/wcc/bin/wsh(+0x4e1f4)
+	0x7bc662d1f35c    /root/wcc-env/wcc/bin/wsh(+0x5f35c)
+	0x7bc662d21538    /root/wcc-env/wcc/bin/wsh(+0x61538)
+	0x7bc662d0fb68    /root/wcc-env/wcc/bin/wsh(+0x4fb68)
+	0x7bc662d0fbc8    /root/wcc-env/wcc/bin/wsh(+0x4fbc8)
+	0x7bc662d0bc18    /root/wcc-env/wcc/bin/wsh(+0x4bc18)
+	0x7bc662d0eaf0    /root/wcc-env/wcc/bin/wsh(+0x4eaf0)
+	0x7bc662d103d0    /root/wcc-env/wcc/bin/wsh(+0x503d0)
+	0x7bc662d0bcf0    /root/wcc-env/wcc/bin/wsh(lua_pcallk+0xcc)
+	0x7bc662d2cda8    /root/wcc-env/wcc/bin/wsh(+0x6cda8)
+	0x7bc662d0f7f0    /root/wcc-env/wcc/bin/wsh(+0x4f7f0)
+	0x7bc662d20f98    /root/wcc-env/wcc/bin/wsh(+0x60f98)
+	0x7bc662d0fb68    /root/wcc-env/wcc/bin/wsh(+0x4fb68)
+	0x7bc662d0fbc8    /root/wcc-env/wcc/bin/wsh(+0x4fbc8)
+	0x7bc662d0bc18    /root/wcc-env/wcc/bin/wsh(+0x4bc18)
+	0x7bc662d0eaf0    /root/wcc-env/wcc/bin/wsh(+0x4eaf0)
+	0x7bc662d103d0    /root/wcc-env/wcc/bin/wsh(+0x503d0)
+	0x7bc662d0bcf0    /root/wcc-env/wcc/bin/wsh(lua_pcallk+0xcc)
+	0x7bc662d2cda8    /root/wcc-env/wcc/bin/wsh(+0x6cda8)
+	0x7bc662d0f7f0    /root/wcc-env/wcc/bin/wsh(+0x4f7f0)
+[1;34m
+[SIGALRM]	Timeout[0m
+[1;34m
+[SIGALRM]	Timeout[0m
+[1;34m
+[SIGALRM]	Timeout[0m
+[1;34m
+[SIGALRM]	Timeout[0m
+[1;34m
+[SIGALRM]	Timeout[0m
+	0x7bc662d1b30c    /root/wcc-env/wcc/bin/wsh(+0x5b30c)
+	0x7bc662d1b8c8    /root/wcc-env/wcc/bin/wsh(+0x5b8c8)
+	0x7bc662d1bac8    /root/wcc-env/wcc/bin/wsh(+0x5bac8)
+	0x7bc662d0a3b0    /root/wcc-env/wcc/bin/wsh(lua_pushlstring+0x44)
+	0x7bc662cde484    /root/wcc-env/wcc/bin/wsh(+0x1e484)
+	0x7bc662d0f7f0    /root/wcc-env/wcc/bin/wsh(+0x4f7f0)
+	0x7bc662d2389c    /root/wcc-env/wcc/bin/wsh(+0x6389c)
+	0x7bc662d0fb68    /root/wcc-env/wcc/bin/wsh(+0x4fb68)
+	0x7bc662d0fbc8    /root/wcc-env/wcc/bin/wsh(+0x4fbc8)
+	0x7bc662d0bc18    /root/wcc-env/wcc/bin/wsh(+0x4bc18)
+	0x7bc662d0eaf0    /root/wcc-env/wcc/bin/wsh(+0x4eaf0)
+	0x7bc662d103d0    /root/wcc-env/wcc/bin/wsh(+0x503d0)
+	0x7bc662d0bcf0    /root/wcc-env/wcc/bin/wsh(lua_pcallk+0xcc)
+	0x7bc662d2cda8    /root/wcc-env/wcc/bin/wsh(+0x6cda8)
+	0x7bc662d0f7f0    /root/wcc-env/wcc/bin/wsh(+0x4f7f0)
+ [*] all tests done (85 calls)

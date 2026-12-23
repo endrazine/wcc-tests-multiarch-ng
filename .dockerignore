@@ -1,0 +1,11 @@
+results/
+logs/
+*.tgz
+.git/
+MATRIX.md
+matrix.csv
+COMPARE.md
+aggregate.py
+expected_sal.tsv
+compare.py
+README.md

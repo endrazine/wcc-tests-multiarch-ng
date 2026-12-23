@@ -1,0 +1,70 @@
+	0x4205d807    /root/wcc-env/wcc/bin/wsh()
+	0x4205dcda    /root/wcc-env/wcc/bin/wsh()
+	0x4205de8d    /root/wcc-env/wcc/bin/wsh()
+	0x4204d7c5    /root/wcc-env/wcc/bin/wsh(lua_pushlstring+0x4a)
+	0x4201f94a    /root/wcc-env/wcc/bin/wsh()
+	0x4205255c    /root/wcc-env/wcc/bin/wsh()
+	0x42065774    /root/wcc-env/wcc/bin/wsh()
+	0x420528e5    /root/wcc-env/wcc/bin/wsh()
+	0x42052943    /root/wcc-env/wcc/bin/wsh()
+	0x4204eeef    /root/wcc-env/wcc/bin/wsh()
+	0x42051935    /root/wcc-env/wcc/bin/wsh()
+	0x42053115    /root/wcc-env/wcc/bin/wsh()
+	0x4204efb7    /root/wcc-env/wcc/bin/wsh(lua_pcallk+0xc5)
+	0x4206e930    /root/wcc-env/wcc/bin/wsh()
+	0x4205255c    /root/wcc-env/wcc/bin/wsh()
+	0x4205d807    /root/wcc-env/wcc/bin/wsh()
+	0x4205dcda    /root/wcc-env/wcc/bin/wsh()
+	0x4205de8d    /root/wcc-env/wcc/bin/wsh()
+	0x4204d7c5    /root/wcc-env/wcc/bin/wsh(lua_pushlstring+0x4a)
+	0x4201f94a    /root/wcc-env/wcc/bin/wsh()
+	0x4205255c    /root/wcc-env/wcc/bin/wsh()
+	0x42065774    /root/wcc-env/wcc/bin/wsh()
+	0x420528e5    /root/wcc-env/wcc/bin/wsh()
+	0x42052943    /root/wcc-env/wcc/bin/wsh()
+	0x4204eeef    /root/wcc-env/wcc/bin/wsh()
+	0x42051935    /root/wcc-env/wcc/bin/wsh()
+	0x42053115    /root/wcc-env/wcc/bin/wsh()
+	0x4204efb7    /root/wcc-env/wcc/bin/wsh(lua_pcallk+0xc5)
+	0x4206e930    /root/wcc-env/wcc/bin/wsh()
+	0x4205255c    /root/wcc-env/wcc/bin/wsh()
+[1;34m
+[SIGALRM]	Timeout[0m
+[1;34m
+[SIGALRM]	Timeout[0m
+[1;34m
+[SIGALRM]	Timeout[0m
+[1;34m
+[SIGALRM]	Timeout[0m
+[1;34m
+[SIGALRM]	Timeout[0m
+[1;34m
+[SIGALRM]	Timeout[0m
+	0x4205d807    /root/wcc-env/wcc/bin/wsh()
+	0x4205dcda    /root/wcc-env/wcc/bin/wsh()
+	0x4205de8d    /root/wcc-env/wcc/bin/wsh()
+	0x4204d7c5    /root/wcc-env/wcc/bin/wsh(lua_pushlstring+0x4a)
+	0x4201f94a    /root/wcc-env/wcc/bin/wsh()
+	0x4205255c    /root/wcc-env/wcc/bin/wsh()
+	0x42065774    /root/wcc-env/wcc/bin/wsh()
+	0x420528e5    /root/wcc-env/wcc/bin/wsh()
+	0x42052943    /root/wcc-env/wcc/bin/wsh()
+	0x4204eeef    /root/wcc-env/wcc/bin/wsh()
+	0x42051935    /root/wcc-env/wcc/bin/wsh()
+	0x42053115    /root/wcc-env/wcc/bin/wsh()
+	0x4204efb7    /root/wcc-env/wcc/bin/wsh(lua_pcallk+0xc5)
+	0x4206e930    /root/wcc-env/wcc/bin/wsh()
+	0x4205255c    /root/wcc-env/wcc/bin/wsh()
+[1;34m
+[SIGALRM]	Timeout[0m
+[1;34m
+[SIGALRM]	Timeout[0m
+[1;34m
+[SIGALRM]	Timeout[0m
+[1;34m
+[SIGALRM]	Timeout[0m
+[1;34m
+[SIGALRM]	Timeout[0m
+[1;34m
+[SIGALRM]	Timeout[0m
+ [*] all tests done (85 calls)

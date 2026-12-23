@@ -1,0 +1,16 @@
+{
+  "os": "Linux",
+  "architecture": "x86_64",
+  "page_size": "4096",
+  "board": "qemu-amd64",
+  "kernel": "7.0.0-48-generic",
+  "cpu_isa": "11th Gen Intel(R) Core(TM) i7-11850H @ 2.50GHz",
+  "libc_type": "glibc",
+  "libc_path": "/lib/x86_64-linux-gnu/libc.so.6",
+  "libc_version": "ldd (Debian GLIBC 2.41-12+deb13u6) 2.41",
+  "seed": 1234,
+  "iterations": 80,
+  "perfunc_cap_s": 675,
+  "wsh_timeout_s": 10,
+  "timestamp": "2026-12-22T22:02:45Z"
+}

@@ -1,0 +1,28 @@
+=== wsh SAL annotation benchmark (ppc64 / Linux / glibc) ===
+Date: Wed Dec 23 00:32:08 UTC 2026
+OS: Linux
+Architecture: ppc64
+Board: qemu-ppc64
+Kernel: 7.0.0-48-generic
+CPU: 11th Gen Intel(R) Core(TM) i7-11850H @ 2.50GHz
+libc: glibc /lib/powerpc64-linux-gnu/libc.so.6 -- ldd (Debian GLIBC 2.44-6) 2.44
+Budget: 6h total, 675s per function (hard cap)
+Trials per function: 80 (seed 1234)
+Per-call timeout (WSH_TIMEOUT): 10s
+
+=== Results ===
+Total benchmark time: 1379s
+Total TAG entries:    0
+Total SIG records:    1753
+Unique functions:     0
+0
+_input_ptr (read):    0
+_output_ptr (write):  0
+_exec_ptr (exec):     0
+
+Per-function breakdown:
+---
+
+
+WARN: did not observe both read and write faults (in=0 out=0)
+NOTE: per-function stderr captured in stderr_*.log

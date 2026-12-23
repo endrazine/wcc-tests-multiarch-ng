@@ -1,0 +1,14 @@
+logs/
+sal_bench/
+sal_bench.tgz
+*.pyc
+__pycache__/
+.sal_in_*
+# vendored at build time via `make vendor` (single source of truth = multiarch repo)
+bench/mk_sal_bench.sh
+expected_sal.tsv
+aggregate.py
+# generated
+MATRIX.md
+matrix.csv
+COMPARE.md

@@ -1,0 +1,885 @@
+atof(0x41414141, 0x42424242, 0x43434343, 0x44444444, 0x45454545, 0x46464646) -- SIGSEGV invalid READ at address 0x41414141
+atof(0x41414141, 0x42424242, 0xffffffffffff7fff, "/dddddddddddddddddddddddddddddddd", 0x65000c00, 0x6c000000) -- SIGSEGV invalid READ at address 0x41414141
+atof(0x10000, "/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb", 0x1, 0x7f, "/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee", 0x66000c00) -- SIGSEGV invalid READ at address 0x10000
+atof(0x41414141, "/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb", 0x69000000, 0x64000c00, 0x6b000000, 0x64) -- SIGSEGV invalid READ at address 0x41414141
+atof(0x41414141, "/tmp/", 0x43434343, 0xfffffffffa0000fa, "/tmp/", 0x6c000000) -- SIGSEGV invalid READ at address 0x41414141
+atof(0x41414141, 0x42424242, 0xffffffffffffff80, "/dddddddddddddddddddddddddddddddd", 0x0, "/ffffffffffffffffffffffffffffffff") -- SIGSEGV invalid READ at address 0x41414141
+atof(0x41414141, 0x42424242, 0x63000c00, 0x40, 0x6b000000, "/ffffffffffffffffffffffffffffffff") -- SIGSEGV invalid READ at address 0x41414141
+atof(0x41414141, "/tmp/", 0x200, 0x100, 0x6b000000, 0x6c000000) -- SIGSEGV invalid READ at address 0x41414141
+atof(0x41414141, 0x6d000c00, 0x40, 0x6a000000, "/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee", "/ffffffffffffffffffffffffffffffff") -- SIGSEGV invalid READ at address 0x41414141
+atof(0x7fffffff, "/bin/sh", 0x10, "/tmp/out.txt", 0x7fff, 0x200) -- SIGSEGV invalid READ at address 0x7fffffff
+atof(0x7fff, "/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb", 0x43434343, 0x0, 0xffffffffffff7fff, 0x1) -- SIGSEGV invalid READ at address 0x7fff
+atof(0x41414141, 0x1, 0x7fff, 0xffffffffffffff7f, 0x45454545, 0x10) -- SIGSEGV invalid READ at address 0x41414141
+atof(0x41414141, 0x62000c00, "/etc/passwd", 0x6a000000, 0x424242, 0x100) -- SIGSEGV invalid READ at address 0x41414141
+atof(0x41414141, 0x7f, 0x43434343, 0x8000, 0x45454545, "/bin/ls") -- SIGSEGV invalid READ at address 0x41414141
+atof(0x41414141, 0x68000000, "/cccccccccccccccccccccccccccccccc", 0x0, 0x7874a89655b8, 0x7fff) -- SIGSEGV invalid READ at address 0x41414141
+atof(0x7fff, "/etc/shadow", 0x69000000, "/tmp/out.txt", 0x6d000c00, "/invalid/nonexistent") -- SIGSEGV invalid READ at address 0x7fff
+atof(0x7fffffff, 0x10, 0xffffffffffffff80, 0x424242, 0x0, 0x66000c00) -- SIGSEGV invalid READ at address 0x7fffffff
+atoi(0x41414141, 0x42424242, 0x43434343, 0x44444444, 0x45454545, 0x46464646) -- SIGSEGV invalid READ at address 0x41414141
+atoi(0x41414141, 0x42424242, 0xffffffffffff7fff, "/dddddddddddddddddddddddddddddddd", 0x65000c00, 0x6c000000) -- SIGSEGV invalid READ at address 0x41414141
+atoi(0x10000, "/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb", 0x1, 0x7f, "/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee", 0x66000c00) -- SIGSEGV invalid READ at address 0x10000
+atoi(0x41414141, "/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb", 0x69000000, 0x64000c00, 0x6b000000, 0x64) -- SIGSEGV invalid READ at address 0x41414141
+atoi(0x41414141, "/tmp/", 0x43434343, 0xfffffffffa0000fa, "/tmp/", 0x6c000000) -- SIGSEGV invalid READ at address 0x41414141
+atoi(0x41414141, 0x42424242, 0xffffffffffffff80, "/dddddddddddddddddddddddddddddddd", 0x0, "/ffffffffffffffffffffffffffffffff") -- SIGSEGV invalid READ at address 0x41414141
+atoi(0x41414141, 0x42424242, 0x63000c00, 0x40, 0x6b000000, "/ffffffffffffffffffffffffffffffff") -- SIGSEGV invalid READ at address 0x41414141
+atoi(0x41414141, "/tmp/", 0x200, 0x100, 0x6b000000, 0x6c000000) -- SIGSEGV invalid READ at address 0x41414141
+atoi(0x41414141, 0x6d000c00, 0x40, 0x6a000000, "/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee", "/ffffffffffffffffffffffffffffffff") -- SIGSEGV invalid READ at address 0x41414141
+atoi(0x7fffffff, "/bin/sh", 0x10, "/tmp/out.txt", 0x7fff, 0x200) -- SIGSEGV invalid READ at address 0x7fffffff
+atoi(0x7fff, "/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb", 0x43434343, 0x0, 0xffffffffffff7fff, 0x1) -- SIGSEGV invalid READ at address 0x7fff
+atoi(0x41414141, 0x1, 0x7fff, 0xffffffffffffff7f, 0x45454545, 0x10) -- SIGSEGV invalid READ at address 0x41414141
+atoi(0x41414141, 0x62000c00, "/etc/passwd", 0x6a000000, 0x424242, 0x100) -- SIGSEGV invalid READ at address 0x41414141
+atoi(0x41414141, 0x7f, 0x43434343, 0x8000, 0x45454545, "/bin/ls") -- SIGSEGV invalid READ at address 0x41414141
+atoi(0x41414141, 0x68000000, "/cccccccccccccccccccccccccccccccc", 0x0, 0x7ee9040655b8, 0x7fff) -- SIGSEGV invalid READ at address 0x41414141
+atoi(0x7fff, "/etc/shadow", 0x69000000, "/tmp/out.txt", 0x6d000c00, "/invalid/nonexistent") -- SIGSEGV invalid READ at address 0x7fff
+atoi(0x7fffffff, 0x10, 0xffffffffffffff80, 0x424242, 0x0, 0x66000c00) -- SIGSEGV invalid READ at address 0x7fffffff
+atol(0x41414141, 0x42424242, 0x43434343, 0x44444444, 0x45454545, 0x46464646) -- SIGSEGV invalid READ at address 0x41414141
+atol(0x41414141, 0x42424242, 0xffffffffffff7fff, "/dddddddddddddddddddddddddddddddd", 0x65000c00, 0x6c000000) -- SIGSEGV invalid READ at address 0x41414141
+atol(0x10000, "/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb", 0x1, 0x7f, "/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee", 0x66000c00) -- SIGSEGV invalid READ at address 0x10000
+atol(0x41414141, "/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb", 0x69000000, 0x64000c00, 0x6b000000, 0x64) -- SIGSEGV invalid READ at address 0x41414141
+atol(0x41414141, "/tmp/", 0x43434343, 0xfffffffffa0000fa, "/tmp/", 0x6c000000) -- SIGSEGV invalid READ at address 0x41414141
+atol(0x41414141, 0x42424242, 0xffffffffffffff80, "/dddddddddddddddddddddddddddddddd", 0x0, "/ffffffffffffffffffffffffffffffff") -- SIGSEGV invalid READ at address 0x41414141
+atol(0x41414141, 0x42424242, 0x63000c00, 0x40, 0x6b000000, "/ffffffffffffffffffffffffffffffff") -- SIGSEGV invalid READ at address 0x41414141
+atol(0x41414141, "/tmp/", 0x200, 0x100, 0x6b000000, 0x6c000000) -- SIGSEGV invalid READ at address 0x41414141
+atol(0x41414141, 0x6d000c00, 0x40, 0x6a000000, "/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee", "/ffffffffffffffffffffffffffffffff") -- SIGSEGV invalid READ at address 0x41414141
+atol(0x7fffffff, "/bin/sh", 0x10, "/tmp/out.txt", 0x7fff, 0x200) -- SIGSEGV invalid READ at address 0x7fffffff
+atol(0x7fff, "/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb", 0x43434343, 0x0, 0xffffffffffff7fff, 0x1) -- SIGSEGV invalid READ at address 0x7fff
+atol(0x41414141, 0x1, 0x7fff, 0xffffffffffffff7f, 0x45454545, 0x10) -- SIGSEGV invalid READ at address 0x41414141
+atol(0x41414141, 0x62000c00, "/etc/passwd", 0x6a000000, 0x424242, 0x100) -- SIGSEGV invalid READ at address 0x41414141
+atol(0x41414141, 0x7f, 0x43434343, 0x8000, 0x45454545, "/bin/ls") -- SIGSEGV invalid READ at address 0x41414141
+atol(0x41414141, 0x68000000, "/cccccccccccccccccccccccccccccccc", 0x0, 0x77b4448250e8, 0x7fff) -- SIGSEGV invalid READ at address 0x41414141
+atol(0x7fff, "/etc/shadow", 0x69000000, "/tmp/out.txt", 0x6d000c00, "/invalid/nonexistent") -- SIGSEGV invalid READ at address 0x7fff
+atol(0x7fffffff, 0x10, 0xffffffffffffff80, 0x424242, 0x0, 0x66000c00) -- SIGSEGV invalid READ at address 0x7fffffff
+memcmp(0x41414141, 0x42424242, 0x43434343, 0x44444444, 0x45454545, 0x46464646) -- SIGSEGV invalid READ at address 0x41414140
+memcmp(0x1, "/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb", 0x43434343, "/bin/ls", 0x45454545, 0x66000c00) -- SIGSEGV invalid READ
+memcmp(0x41414141, 0x42424242, 0xffffffffffff7fff, "/dddddddddddddddddddddddddddddddd", 0x65000c00, 0x6c000000) -- SIGSEGV invalid READ at address 0x41414140
+memcmp(0x10000, "/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb", 0x1, 0x7f, "/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee", 0x66000c00) -- SIGSEGV invalid READ at address 0x10000
+memcmp(0x41414141, "/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb", 0x69000000, 0x64000c00, 0x6b000000, 0x64) -- SIGSEGV invalid READ at address 0x41414140
+memcmp(0x41414141, "/tmp/", 0x43434343, 0xfffffffffa0000fa, "/tmp/", 0x6c000000) -- SIGSEGV invalid READ at address 0x41414140
+memcmp("/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa", 0x42424242, 0x10, "/etc/passwd", 0x7ca0081b50e8, 0x64) -- SIGSEGV invalid READ at address 0x42424240
+memcmp(0x41414141, 0x42424242, 0xffffffffffffff80, "/dddddddddddddddddddddddddddddddd", 0x0, "/ffffffffffffffffffffffffffffffff") -- SIGSEGV invalid READ at address 0x41414140
+memcmp(0x1, 0x7ca0081b50e8, 0x43434343, "%n%n%n%n%n%n%n%n", "/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee", 0x6c000000) -- SIGSEGV invalid READ
+memcmp(0x41414141, 0x42424242, 0x63000c00, 0x40, 0x6b000000, "/ffffffffffffffffffffffffffffffff") -- SIGSEGV invalid READ at address 0x41414140
+memcmp("/bin/ls", 0x7fffffff, 0x64, 0xfffffffffa0000fa, "/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee", 0x6d000c00) -- SIGSEGV invalid READ at address 0x7ffffff8
+memcmp(0x67000000, 0x1, 0x63000c00, "/tmp/out.txt", 0x6b000000, "%h%h%h%h%h%h%h%s%s%s%s") -- SIGSEGV invalid READ
+memcmp(0x41414141, "/tmp/", 0x200, 0x100, 0x6b000000, 0x6c000000) -- SIGSEGV invalid READ at address 0x41414140
+memcmp(0x61000c00, 0x42424242, 0xff, 0xffffffffffff8000, 0x1000, "/tmp/out.txt") -- SIGSEGV invalid READ at address 0x42424240
+memcmp(0x67000000, 0x42424242, 0xff, "/etc/shadow", "/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee", 0x100) -- SIGSEGV invalid READ at address 0x42424240
+memcmp(0x41414141, 0x6d000c00, 0x40, 0x6a000000, "/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee", "/ffffffffffffffffffffffffffffffff") -- SIGSEGV invalid READ at address 0x41414140
+memcmp("/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa", 0x42424242, "/etc/shadow", 0x64000c00, 0x20, 0xff) -- SIGSEGV invalid READ at address 0x42424240
+memcmp(0x1, "/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb", "/cccccccccccccccccccccccccccccccc", 0x7f, 0x100, "/tmp/out.txt") -- SIGSEGV invalid READ
+memcmp(0x61000c00, 0x42424242, "/invalid/nonexistent", 0x64000c00, 0x200, 0x7fffffff) -- SIGSEGV invalid READ at address 0x42424240
+memcmp(0x7fffffff, "/bin/sh", 0x10, "/tmp/out.txt", 0x7fff, 0x200) -- SIGSEGV invalid READ at address 0x7ffffff8
+memcmp("/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa", 0x7fff, 0x200, 0x6a000000, "/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee", 0x46464646) -- SIGSEGV invalid READ at address 0x7ff8
+memcmp(0x67000000, 0x424242, "/cccccccccccccccccccccccccccccccc", "/invalid/nonexistent", 0x80, "/ffffffffffffffffffffffffffffffff") -- SIGSEGV invalid READ at address 0x424240
+memcmp(0x7fff, "/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb", 0x43434343, 0x0, 0xffffffffffff7fff, 0x1) -- SIGSEGV invalid READ at address 0x7ff8
+memcmp(0x41414141, 0x1, 0x7fff, 0xffffffffffffff7f, 0x45454545, 0x10) -- SIGSEGV invalid READ at address 0x41414140
+memcmp(0x67000000, 0x42424242, "/tmp/", 0x64000c00, "/etc/passwd", 0x46464646) -- SIGSEGV invalid READ at address 0x42424240
+memcmp(0x41414141, 0x62000c00, "/etc/passwd", 0x6a000000, 0x424242, 0x100) -- SIGSEGV invalid READ at address 0x41414140
+memcmp(0x41414141, 0x7f, 0x43434343, 0x8000, 0x45454545, "/bin/ls") -- SIGSEGV invalid READ at address 0x41414140
+memcmp("/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa", 0x0, "%h%h%h%h%h%h%h%s%s%s%s", 0x0, "/bin/ls", 0x66000c00) -- SIGSEGV invalid READ
+memcmp(0x41414141, 0x68000000, "/cccccccccccccccccccccccccccccccc", 0x0, 0x7ca0081b50e8, 0x7fff) -- SIGSEGV invalid READ at address 0x41414140
+memcmp(0x7fff, "/etc/shadow", 0x69000000, "/tmp/out.txt", 0x6d000c00, "/invalid/nonexistent") -- SIGSEGV invalid READ at address 0x7ff8
+memcmp(0x7fffffff, 0x10, 0xffffffffffffff80, 0x424242, 0x0, 0x66000c00) -- SIGSEGV invalid READ at address 0x7ffffff8
+strchr(0x41414141, 0x42424242, 0x43434343, 0x44444444, 0x45454545, 0x46464646) -- SIGSEGV invalid READ at address 0x41414140
+strchr(0x67000000, 0x68000000, 0x69000000, 0x6a000000, 0x6b000000, 0x6c000000) -- SIGSEGV invalid READ at address 0x67001000
+strchr(0x1, "/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb", 0x43434343, "/bin/ls", 0x45454545, 0x66000c00) -- SIGSEGV invalid READ
+strchr(0x41414141, 0x42424242, 0xffffffffffff7fff, "/dddddddddddddddddddddddddddddddd", 0x65000c00, 0x6c000000) -- SIGSEGV invalid READ at address 0x41414140
+strchr(0x10000, "/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb", 0x1, 0x7f, "/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee", 0x66000c00) -- SIGSEGV invalid READ at address 0x10000
+strchr(0x41414141, "/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb", 0x69000000, 0x64000c00, 0x6b000000, 0x64) -- SIGSEGV invalid READ at address 0x41414140
+strchr(0x41414141, "/tmp/", 0x43434343, 0xfffffffffa0000fa, "/tmp/", 0x6c000000) -- SIGSEGV invalid READ at address 0x41414140
+strchr(0x67000000, "/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb", 0x43434343, "/dddddddddddddddddddddddddddddddd", 0xffffffffffffffff, 0x46464646) -- SIGSEGV invalid READ at address 0x67001000
+strchr(0x67000000, 0x68000000, "/cccccccccccccccccccccccccccccccc", 0xff, 0x20, 0x6d000c00) -- SIGSEGV invalid READ at address 0x67001000
+strchr(0x41414141, 0x42424242, 0xffffffffffffff80, "/dddddddddddddddddddddddddddddddd", 0x0, "/ffffffffffffffffffffffffffffffff") -- SIGSEGV invalid READ at address 0x41414140
+strchr(0x67000000, "/etc/passwd", 0x43434343, 0x44444444, 0x10000, 0x66000c00) -- SIGSEGV invalid READ at address 0x67001000
+strchr(0x67000000, "192.168.1.1", 0x69000000, 0x80, 0x6b000000, 0xff) -- SIGSEGV invalid READ at address 0x67001000
+strchr(0x1, 0x7cd4680350a8, 0x43434343, "%n%n%n%n%n%n%n%n", "/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee", 0x6c000000) -- SIGSEGV invalid READ
+strchr(0x41414141, 0x42424242, 0x63000c00, 0x40, 0x6b000000, "/ffffffffffffffffffffffffffffffff") -- SIGSEGV invalid READ at address 0x41414140
+strchr(0x67000000, 0x1, 0x63000c00, "/tmp/out.txt", 0x6b000000, "%h%h%h%h%h%h%h%s%s%s%s") -- SIGSEGV invalid READ at address 0x67001000
+strchr(0x41414141, "/tmp/", 0x200, 0x100, 0x6b000000, 0x6c000000) -- SIGSEGV invalid READ at address 0x41414140
+strchr(0x67000000, "/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb", "/cccccccccccccccccccccccccccccccc", 0x44444444, 0x65000c00, 0xffffffffffffff7f) -- SIGSEGV invalid READ at address 0x67001000
+strchr(0x67000000, 0x42424242, 0xff, "/etc/shadow", "/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee", 0x100) -- SIGSEGV invalid READ at address 0x67001000
+strchr(0x41414141, 0x6d000c00, 0x40, 0x6a000000, "/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee", "/ffffffffffffffffffffffffffffffff") -- SIGSEGV invalid READ at address 0x41414140
+strchr(0x1, "/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb", "/cccccccccccccccccccccccccccccccc", 0x7f, 0x100, "/tmp/out.txt") -- SIGSEGV invalid READ
+strchr(0x7fffffff, "/bin/sh", 0x10, "/tmp/out.txt", 0x7fff, 0x200) -- SIGSEGV invalid READ at address 0x7ffffff0
+strchr(0x67000000, 0x424242, "/cccccccccccccccccccccccccccccccc", "/invalid/nonexistent", 0x80, "/ffffffffffffffffffffffffffffffff") -- SIGSEGV invalid READ at address 0x67001000
+strchr(0x7fff, "/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb", 0x43434343, 0x0, 0xffffffffffff7fff, 0x1) -- SIGSEGV invalid READ at address 0x7ff0
+strchr(0x41414141, 0x1, 0x7fff, 0xffffffffffffff7f, 0x45454545, 0x10) -- SIGSEGV invalid READ at address 0x41414140
+strchr(0x67000000, 0x42424242, "/tmp/", 0x64000c00, "/etc/passwd", 0x46464646) -- SIGSEGV invalid READ at address 0x67001000
+strchr(0x41414141, 0x62000c00, "/etc/passwd", 0x6a000000, 0x424242, 0x100) -- SIGSEGV invalid READ at address 0x41414140
+strchr(0x41414141, 0x7f, 0x43434343, 0x8000, 0x45454545, "/bin/ls") -- SIGSEGV invalid READ at address 0x41414140
+strchr(0x67000000, 0xffffffffffff8000, "/cccccccccccccccccccccccccccccccc", "/dddddddddddddddddddddddddddddddd", 0x10000, "/ffffffffffffffffffffffffffffffff") -- SIGSEGV invalid READ at address 0x67001000
+strchr(0x41414141, 0x68000000, "/cccccccccccccccccccccccccccccccc", 0x0, 0x7cd4680350a8, 0x7fff) -- SIGSEGV invalid READ at address 0x41414140
+strchr(0x7fff, "/etc/shadow", 0x69000000, "/tmp/out.txt", 0x6d000c00, "/invalid/nonexistent") -- SIGSEGV invalid READ at address 0x7ff0
+strchr(0x7fffffff, 0x10, 0xffffffffffffff80, 0x424242, 0x0, 0x66000c00) -- SIGSEGV invalid READ at address 0x7ffffff0
+strrchr(0x41414141, 0x42424242, 0x43434343, 0x44444444, 0x45454545, 0x46464646) -- SIGSEGV invalid READ at address 0x41414140
+strrchr(0x67000000, 0x68000000, 0x69000000, 0x6a000000, 0x6b000000, 0x6c000000) -- SIGSEGV invalid READ at address 0x67001000
+strrchr(0x1, "/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb", 0x43434343, "/bin/ls", 0x45454545, 0x66000c00) -- SIGSEGV invalid READ
+strrchr(0x41414141, 0x42424242, 0xffffffffffff7fff, "/dddddddddddddddddddddddddddddddd", 0x65000c00, 0x6c000000) -- SIGSEGV invalid READ at address 0x41414140
+strrchr(0x10000, "/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb", 0x1, 0x7f, "/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee", 0x66000c00) -- SIGSEGV invalid READ at address 0x10000
+strrchr(0x41414141, "/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb", 0x69000000, 0x64000c00, 0x6b000000, 0x64) -- SIGSEGV invalid READ at address 0x41414140
+strrchr(0x41414141, "/tmp/", 0x43434343, 0xfffffffffa0000fa, "/tmp/", 0x6c000000) -- SIGSEGV invalid READ at address 0x41414140
+strrchr(0x67000000, "/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb", 0x43434343, "/dddddddddddddddddddddddddddddddd", 0xffffffffffffffff, 0x46464646) -- SIGSEGV invalid READ at address 0x67001000
+strrchr(0x67000000, 0x68000000, "/cccccccccccccccccccccccccccccccc", 0xff, 0x20, 0x6d000c00) -- SIGSEGV invalid READ at address 0x67001000
+strrchr(0x41414141, 0x42424242, 0xffffffffffffff80, "/dddddddddddddddddddddddddddddddd", 0x0, "/ffffffffffffffffffffffffffffffff") -- SIGSEGV invalid READ at address 0x41414140
+strrchr(0x67000000, "/etc/passwd", 0x43434343, 0x44444444, 0x10000, 0x66000c00) -- SIGSEGV invalid READ at address 0x67001000
+strrchr(0x67000000, "192.168.1.1", 0x69000000, 0x80, 0x6b000000, 0xff) -- SIGSEGV invalid READ at address 0x67001000
+strrchr(0x1, 0x7dba43f355c8, 0x43434343, "%n%n%n%n%n%n%n%n", "/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee", 0x6c000000) -- SIGSEGV invalid READ
+strrchr(0x41414141, 0x42424242, 0x63000c00, 0x40, 0x6b000000, "/ffffffffffffffffffffffffffffffff") -- SIGSEGV invalid READ at address 0x41414140
+strrchr(0x67000000, 0x1, 0x63000c00, "/tmp/out.txt", 0x6b000000, "%h%h%h%h%h%h%h%s%s%s%s") -- SIGSEGV invalid READ at address 0x67001000
+strrchr(0x41414141, "/tmp/", 0x200, 0x100, 0x6b000000, 0x6c000000) -- SIGSEGV invalid READ at address 0x41414140
+strrchr(0x67000000, "/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb", "/cccccccccccccccccccccccccccccccc", 0x44444444, 0x65000c00, 0xffffffffffffff7f) -- SIGSEGV invalid READ at address 0x67001000
+strrchr(0x67000000, 0x42424242, 0xff, "/etc/shadow", "/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee", 0x100) -- SIGSEGV invalid READ at address 0x67001000
+strrchr(0x41414141, 0x6d000c00, 0x40, 0x6a000000, "/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee", "/ffffffffffffffffffffffffffffffff") -- SIGSEGV invalid READ at address 0x41414140
+strrchr(0x1, "/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb", "/cccccccccccccccccccccccccccccccc", 0x7f, 0x100, "/tmp/out.txt") -- SIGSEGV invalid READ
+strrchr(0x7fffffff, "/bin/sh", 0x10, "/tmp/out.txt", 0x7fff, 0x200) -- SIGSEGV invalid READ at address 0x7ffffff0
+strrchr(0x67000000, 0x424242, "/cccccccccccccccccccccccccccccccc", "/invalid/nonexistent", 0x80, "/ffffffffffffffffffffffffffffffff") -- SIGSEGV invalid READ at address 0x67001000
+strrchr(0x7fff, "/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb", 0x43434343, 0x0, 0xffffffffffff7fff, 0x1) -- SIGSEGV invalid READ at address 0x7ff0
+strrchr(0x41414141, 0x1, 0x7fff, 0xffffffffffffff7f, 0x45454545, 0x10) -- SIGSEGV invalid READ at address 0x41414140
+strrchr(0x67000000, 0x42424242, "/tmp/", 0x64000c00, "/etc/passwd", 0x46464646) -- SIGSEGV invalid READ at address 0x67001000
+strrchr(0x41414141, 0x62000c00, "/etc/passwd", 0x6a000000, 0x424242, 0x100) -- SIGSEGV invalid READ at address 0x41414140
+strrchr(0x41414141, 0x7f, 0x43434343, 0x8000, 0x45454545, "/bin/ls") -- SIGSEGV invalid READ at address 0x41414140
+strrchr(0x67000000, 0xffffffffffff8000, "/cccccccccccccccccccccccccccccccc", "/dddddddddddddddddddddddddddddddd", 0x10000, "/ffffffffffffffffffffffffffffffff") -- SIGSEGV invalid READ at address 0x67001000
+strrchr(0x41414141, 0x68000000, "/cccccccccccccccccccccccccccccccc", 0x0, 0x7dba43f355c8, 0x7fff) -- SIGSEGV invalid READ at address 0x41414140
+strrchr(0x7fff, "/etc/shadow", 0x69000000, "/tmp/out.txt", 0x6d000c00, "/invalid/nonexistent") -- SIGSEGV invalid READ at address 0x7ff0
+strrchr(0x7fffffff, 0x10, 0xffffffffffffff80, 0x424242, 0x0, 0x66000c00) -- SIGSEGV invalid READ at address 0x7ffffff0
+memchr(0x41414141, 0x42424242, 0x43434343, 0x44444444, 0x45454545, 0x46464646) -- SIGSEGV invalid READ at address 0x41414140
+memchr(0x67000000, 0x68000000, 0x69000000, 0x6a000000, 0x6b000000, 0x6c000000) -- SIGSEGV invalid READ at address 0x67001000
+memchr(0x1, "/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb", 0x43434343, "/bin/ls", 0x45454545, 0x66000c00) -- SIGSEGV invalid READ
+memchr(0x41414141, 0x42424242, 0xffffffffffff7fff, "/dddddddddddddddddddddddddddddddd", 0x65000c00, 0x6c000000) -- SIGSEGV invalid READ at address 0x41414140
+memchr(0x10000, "/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb", 0x1, 0x7f, "/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee", 0x66000c00) -- SIGSEGV invalid READ at address 0x10000
+memchr(0x41414141, "/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb", 0x69000000, 0x64000c00, 0x6b000000, 0x64) -- SIGSEGV invalid READ at address 0x41414140
+memchr(0x41414141, "/tmp/", 0x43434343, 0xfffffffffa0000fa, "/tmp/", 0x6c000000) -- SIGSEGV invalid READ at address 0x41414140
+memchr(0x67000000, "/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb", 0x43434343, "/dddddddddddddddddddddddddddddddd", 0xffffffffffffffff, 0x46464646) -- SIGSEGV invalid READ at address 0x67001000
+memchr(0x67000000, 0x68000000, "/cccccccccccccccccccccccccccccccc", 0xff, 0x20, 0x6d000c00) -- SIGSEGV invalid READ at address 0x67001000
+memchr(0x41414141, 0x42424242, 0xffffffffffffff80, "/dddddddddddddddddddddddddddddddd", 0x0, "/ffffffffffffffffffffffffffffffff") -- SIGSEGV invalid READ at address 0x41414140
+memchr(0x67000000, "/etc/passwd", 0x43434343, 0x44444444, 0x10000, 0x66000c00) -- SIGSEGV invalid READ at address 0x67001000
+memchr(0x67000000, "192.168.1.1", 0x69000000, 0x80, 0x6b000000, 0xff) -- SIGSEGV invalid READ at address 0x67001000
+memchr(0x1, 0x7242eaaa5508, 0x43434343, "%n%n%n%n%n%n%n%n", "/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee", 0x6c000000) -- SIGSEGV invalid READ
+memchr(0x41414141, 0x42424242, 0x63000c00, 0x40, 0x6b000000, "/ffffffffffffffffffffffffffffffff") -- SIGSEGV invalid READ at address 0x41414140
+memchr(0x67000000, 0x1, 0x63000c00, "/tmp/out.txt", 0x6b000000, "%h%h%h%h%h%h%h%s%s%s%s") -- SIGSEGV invalid READ at address 0x67001000
+memchr(0x41414141, "/tmp/", 0x200, 0x100, 0x6b000000, 0x6c000000) -- SIGSEGV invalid READ at address 0x41414140
+memchr(0x67000000, "/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb", "/cccccccccccccccccccccccccccccccc", 0x44444444, 0x65000c00, 0xffffffffffffff7f) -- SIGSEGV invalid READ at address 0x67001000
+memchr(0x41414141, 0x6d000c00, 0x40, 0x6a000000, "/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee", "/ffffffffffffffffffffffffffffffff") -- SIGSEGV invalid READ at address 0x41414140
+memchr(0x1, "/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb", "/cccccccccccccccccccccccccccccccc", 0x7f, 0x100, "/tmp/out.txt") -- SIGSEGV invalid READ
+memchr(0x7fffffff, "/bin/sh", 0x10, "/tmp/out.txt", 0x7fff, 0x200) -- SIGSEGV invalid READ at address 0x7ffffff0
+memchr(0x67000000, 0x424242, "/cccccccccccccccccccccccccccccccc", "/invalid/nonexistent", 0x80, "/ffffffffffffffffffffffffffffffff") -- SIGSEGV invalid READ at address 0x67001000
+memchr(0x7fff, "/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb", 0x43434343, 0x0, 0xffffffffffff7fff, 0x1) -- SIGSEGV invalid READ at address 0x7ff0
+memchr(0x41414141, 0x1, 0x7fff, 0xffffffffffffff7f, 0x45454545, 0x10) -- SIGSEGV invalid READ at address 0x41414140
+memchr(0x67000000, 0x42424242, "/tmp/", 0x64000c00, "/etc/passwd", 0x46464646) -- SIGSEGV invalid READ at address 0x67001000
+memchr(0x41414141, 0x62000c00, "/etc/passwd", 0x6a000000, 0x424242, 0x100) -- SIGSEGV invalid READ at address 0x41414140
+memchr(0x41414141, 0x7f, 0x43434343, 0x8000, 0x45454545, "/bin/ls") -- SIGSEGV invalid READ at address 0x41414140
+memchr(0x67000000, 0xffffffffffff8000, "/cccccccccccccccccccccccccccccccc", "/dddddddddddddddddddddddddddddddd", 0x10000, "/ffffffffffffffffffffffffffffffff") -- SIGSEGV invalid READ at address 0x67001000
+memchr(0x41414141, 0x68000000, "/cccccccccccccccccccccccccccccccc", 0x0, 0x7242eaaa5508, 0x7fff) -- SIGSEGV invalid READ at address 0x41414140
+memchr(0x7fff, "/etc/shadow", 0x69000000, "/tmp/out.txt", 0x6d000c00, "/invalid/nonexistent") -- SIGSEGV invalid READ at address 0x7ff0
+memchr(0x7fffffff, 0x10, 0xffffffffffffff80, 0x424242, 0x0, 0x66000c00) -- SIGSEGV invalid READ at address 0x7ffffff0
+memcmp(0x41414141, 0x42424242, 0x43434343, 0x44444444, 0x45454545, 0x46464646) -- SIGSEGV invalid READ at address 0x41414140
+memcmp(0x1, "/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb", 0x43434343, "/bin/ls", 0x45454545, 0x66000c00) -- SIGSEGV invalid READ
+memcmp(0x41414141, 0x42424242, 0xffffffffffff7fff, "/dddddddddddddddddddddddddddddddd", 0x65000c00, 0x6c000000) -- SIGSEGV invalid READ at address 0x41414140
+memcmp(0x10000, "/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb", 0x1, 0x7f, "/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee", 0x66000c00) -- SIGSEGV invalid READ at address 0x10000
+memcmp(0x41414141, "/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb", 0x69000000, 0x64000c00, 0x6b000000, 0x64) -- SIGSEGV invalid READ at address 0x41414140
+memcmp(0x41414141, "/tmp/", 0x43434343, 0xfffffffffa0000fa, "/tmp/", 0x6c000000) -- SIGSEGV invalid READ at address 0x41414140
+memcmp("/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa", 0x42424242, 0x10, "/etc/passwd", 0x7d5756bb50e8, 0x64) -- SIGSEGV invalid READ at address 0x42424240
+memcmp(0x41414141, 0x42424242, 0xffffffffffffff80, "/dddddddddddddddddddddddddddddddd", 0x0, "/ffffffffffffffffffffffffffffffff") -- SIGSEGV invalid READ at address 0x41414140
+memcmp(0x1, 0x7d5756bb50e8, 0x43434343, "%n%n%n%n%n%n%n%n", "/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee", 0x6c000000) -- SIGSEGV invalid READ
+memcmp(0x41414141, 0x42424242, 0x63000c00, 0x40, 0x6b000000, "/ffffffffffffffffffffffffffffffff") -- SIGSEGV invalid READ at address 0x41414140
+memcmp("/bin/ls", 0x7fffffff, 0x64, 0xfffffffffa0000fa, "/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee", 0x6d000c00) -- SIGSEGV invalid READ at address 0x7ffffff8
+memcmp(0x67000000, 0x1, 0x63000c00, "/tmp/out.txt", 0x6b000000, "%h%h%h%h%h%h%h%s%s%s%s") -- SIGSEGV invalid READ
+memcmp(0x41414141, "/tmp/", 0x200, 0x100, 0x6b000000, 0x6c000000) -- SIGSEGV invalid READ at address 0x41414140
+memcmp(0x61000c00, 0x42424242, 0xff, 0xffffffffffff8000, 0x1000, "/tmp/out.txt") -- SIGSEGV invalid READ at address 0x42424240
+memcmp(0x67000000, 0x42424242, 0xff, "/etc/shadow", "/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee", 0x100) -- SIGSEGV invalid READ at address 0x42424240
+memcmp(0x41414141, 0x6d000c00, 0x40, 0x6a000000, "/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee", "/ffffffffffffffffffffffffffffffff") -- SIGSEGV invalid READ at address 0x41414140
+memcmp("/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa", 0x42424242, "/etc/shadow", 0x64000c00, 0x20, 0xff) -- SIGSEGV invalid READ at address 0x42424240
+memcmp(0x1, "/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb", "/cccccccccccccccccccccccccccccccc", 0x7f, 0x100, "/tmp/out.txt") -- SIGSEGV invalid READ
+memcmp(0x61000c00, 0x42424242, "/invalid/nonexistent", 0x64000c00, 0x200, 0x7fffffff) -- SIGSEGV invalid READ at address 0x42424240
+memcmp(0x7fffffff, "/bin/sh", 0x10, "/tmp/out.txt", 0x7fff, 0x200) -- SIGSEGV invalid READ at address 0x7ffffff8
+memcmp("/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa", 0x7fff, 0x200, 0x6a000000, "/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee", 0x46464646) -- SIGSEGV invalid READ at address 0x7ff8
+memcmp(0x67000000, 0x424242, "/cccccccccccccccccccccccccccccccc", "/invalid/nonexistent", 0x80, "/ffffffffffffffffffffffffffffffff") -- SIGSEGV invalid READ at address 0x424240
+memcmp(0x7fff, "/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb", 0x43434343, 0x0, 0xffffffffffff7fff, 0x1) -- SIGSEGV invalid READ at address 0x7ff8
+memcmp(0x41414141, 0x1, 0x7fff, 0xffffffffffffff7f, 0x45454545, 0x10) -- SIGSEGV invalid READ at address 0x41414140
+memcmp(0x67000000, 0x42424242, "/tmp/", 0x64000c00, "/etc/passwd", 0x46464646) -- SIGSEGV invalid READ at address 0x42424240
+memcmp(0x41414141, 0x62000c00, "/etc/passwd", 0x6a000000, 0x424242, 0x100) -- SIGSEGV invalid READ at address 0x41414140
+memcmp(0x41414141, 0x7f, 0x43434343, 0x8000, 0x45454545, "/bin/ls") -- SIGSEGV invalid READ at address 0x41414140
+memcmp("/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa", 0x0, "%h%h%h%h%h%h%h%s%s%s%s", 0x0, "/bin/ls", 0x66000c00) -- SIGSEGV invalid READ
+memcmp(0x41414141, 0x68000000, "/cccccccccccccccccccccccccccccccc", 0x0, 0x7d5756bb50e8, 0x7fff) -- SIGSEGV invalid READ at address 0x41414140
+memcmp(0x7fff, "/etc/shadow", 0x69000000, "/tmp/out.txt", 0x6d000c00, "/invalid/nonexistent") -- SIGSEGV invalid READ at address 0x7ff8
+memcmp(0x7fffffff, 0x10, 0xffffffffffffff80, 0x424242, 0x0, 0x66000c00) -- SIGSEGV invalid READ at address 0x7ffffff8
+memcpy(0x41414141, 0x42424242, 0x43434343, 0x44444444, 0x45454545, 0x46464646) -- SIGSEGV invalid READ at address 0x42424242
+memcpy(0x41414141, 0x42424242, 0xffffffffffff7fff, "/dddddddddddddddddddddddddddddddd", 0x65000c00, 0x6c000000) -- SIGSEGV invalid READ at address 0x42424242
+memcpy(0xfffffffffa0000fa, 0x10000, 0x69000000, 0x44444444, "/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee", 0xffffffffffff7fff) -- SIGSEGV invalid READ at address 0x10000
+memcpy("/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa", 0x42424242, 0x10, "/etc/passwd", 0x7bc6618255c8, 0x64) -- SIGSEGV invalid READ at address 0x42424242
+memcpy(0xffffffffffff8000, 0x0, "/cccccccccccccccccccccccccccccccc", 0x6d000c00, 0xffffffffffffff7f, "/tmp/") -- SIGSEGV invalid READ
+memcpy(0x41414141, 0x42424242, 0xffffffffffffff80, "/dddddddddddddddddddddddddddddddd", 0x0, "/ffffffffffffffffffffffffffffffff") -- SIGSEGV invalid READ at address 0x42424242
+memcpy(0x41414141, 0x42424242, 0x63000c00, 0x40, 0x6b000000, "/ffffffffffffffffffffffffffffffff") -- SIGSEGV invalid READ at address 0x42424242
+memcpy("/bin/ls", 0x7fffffff, 0x64, 0xfffffffffa0000fa, "/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee", 0x6d000c00) -- SIGSEGV invalid READ at address 0x7fffffff
+memcpy(0x61000c00, 0x42424242, 0xff, 0xffffffffffff8000, 0x1000, "/tmp/out.txt") -- SIGSEGV invalid READ at address 0x42424242
+memcpy(0x67000000, 0x42424242, 0xff, "/etc/shadow", "/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee", 0x100) -- SIGSEGV invalid READ at address 0x42424242
+memcpy(0xffffffff80000000, 0x7fffffff, 0x69000000, 0x44444444, 0x5ffff05, 0x6d000c00) -- SIGSEGV invalid READ at address 0x7fffffff
+memcpy("/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa", 0x42424242, "/etc/shadow", 0x64000c00, 0x20, 0xff) -- SIGSEGV invalid READ at address 0x42424242
+memcpy(0x64, 0x42424242, "%h%h%h%h%h%h%h%s%s%s%s", 0x1, 0x45454545, 0x46464646) -- SIGSEGV invalid READ at address 0x42424242
+memcpy(0x61000c00, 0x42424242, "/invalid/nonexistent", 0x64000c00, 0x200, 0x7fffffff) -- SIGSEGV invalid READ at address 0x42424242
+memcpy("/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa", 0x7fff, 0x200, 0x6a000000, "/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee", 0x46464646) -- SIGSEGV invalid READ at address 0x7fff
+memcpy(0x67000000, 0x424242, "/cccccccccccccccccccccccccccccccc", "/invalid/nonexistent", 0x80, "/ffffffffffffffffffffffffffffffff") -- SIGSEGV invalid READ at address 0x424242
+memcpy(0x67000000, 0x42424242, "/tmp/", 0x64000c00, "/etc/passwd", 0x46464646) -- SIGSEGV invalid READ at address 0x42424242
+memcpy(0x200, 0x7fffffff, 0x63000c00, 0x44444444, 0x45454545, 0x66000c00) -- SIGSEGV invalid READ at address 0x7fffffff
+memcpy("/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa", 0x0, "%h%h%h%h%h%h%h%s%s%s%s", 0x0, "/bin/ls", 0x66000c00) -- SIGSEGV invalid READ
+memmove(0x41414141, 0x42424242, 0x43434343, 0x44444444, 0x45454545, 0x46464646) -- SIGSEGV invalid READ at address 0x42424242
+memmove(0x41414141, 0x42424242, 0xffffffffffff7fff, "/dddddddddddddddddddddddddddddddd", 0x65000c00, 0x6c000000) -- SIGSEGV invalid READ at address 0x42424242
+memmove("/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa", "%n%n%n%n%n%n%n%n", 0x69000000, 0x6a000000, "/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee", 0x64) -- SIGSEGV invalid READ at address 0x6ffe5538f7a0
+memmove(0xfffffffffa0000fa, 0x10000, 0x69000000, 0x44444444, "/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee", 0xffffffffffff7fff) -- SIGSEGV invalid READ at address 0x10000
+memmove("/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa", 0x42424242, 0x10, "/etc/passwd", 0x6ffdec8a58a8, 0x64) -- SIGSEGV invalid READ at address 0x42424242
+memmove(0x6d000c00, 0x68000000, 0x69000000, "/dddddddddddddddddddddddddddddddd", 0x6e000f9c, 0xffffffffffff8000) -- SIGSEGV invalid READ at address 0xd0fff400
+memmove(0xffffffffffff8000, 0x0, "/cccccccccccccccccccccccccccccccc", 0x6d000c00, 0xffffffffffffff7f, "/tmp/") -- SIGSEGV invalid READ
+memmove(0x41414141, 0x42424242, 0xffffffffffffff80, "/dddddddddddddddddddddddddddddddd", 0x0, "/ffffffffffffffffffffffffffffffff") -- SIGSEGV invalid READ at address 0x42424242
+memmove(0x41414141, 0x42424242, 0x63000c00, 0x40, 0x6b000000, "/ffffffffffffffffffffffffffffffff") -- SIGSEGV invalid READ at address 0x42424242
+memmove("/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa", 0x68000000, "/cccccccccccccccccccccccccccccccc", 0x64000c00, 0x45454545, 0x6c000000) -- SIGSEGV invalid READ at address 0x6ffe5495b000
+memmove("/bin/ls", 0x7fffffff, 0x64, 0xfffffffffa0000fa, "/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee", 0x6d000c00) -- SIGSEGV invalid READ at address 0x7fffffff
+memmove("/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa", 0x100, "/cccccccccccccccccccccccccccccccc", 0x44444444, 0x6b000000, 0x5ffff05) -- SIGSEGV invalid READ
+memmove("/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa", 0x62000c00, "/cccccccccccccccccccccccccccccccc", 0x44444444, 0x65000c00, 0x1000) -- SIGSEGV invalid READ at address 0x6ffe4e95c000
+memmove(0x61000c00, 0x42424242, 0xff, 0xffffffffffff8000, 0x1000, "/tmp/out.txt") -- SIGSEGV invalid READ at address 0x42424242
+memmove(0x67000000, 0x42424242, 0xff, "/etc/shadow", "/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee", 0x100) -- SIGSEGV invalid READ at address 0x42424242
+memmove(0xffffffff80000000, 0x7fffffff, 0x69000000, 0x44444444, 0x5ffff05, 0x6d000c00) -- SIGSEGV invalid READ at address 0x7fffffff
+memmove("/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa", 0x42424242, "/etc/shadow", 0x64000c00, 0x20, 0xff) -- SIGSEGV invalid READ at address 0x6ffe2ed78000
+memmove("/etc/shadow", 0x62000c00, "/cccccccccccccccccccccccccccccccc", 0x40, 0xffffffffffffff7f, 0xffff) -- SIGSEGV invalid READ at address 0x6ffe4e95c000
+memmove(0x64, 0x42424242, "%h%h%h%h%h%h%h%s%s%s%s", 0x1, 0x45454545, 0x46464646) -- SIGSEGV invalid READ at address 0x42424242
+memmove(0x61000c00, 0x42424242, "/invalid/nonexistent", 0x64000c00, 0x200, 0x7fffffff) -- SIGSEGV invalid READ at address 0x6ffe2e7b3642
+memmove("/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa", 0x7fff, 0x200, 0x6a000000, "/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee", 0x46464646) -- SIGSEGV invalid READ at address 0x7fff
+memmove("/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa", 0x10, 0xffffffffffffff7f, 0x1, "/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee", 0x46464646) -- SIGSEGV invalid READ
+memmove(0x67000000, 0x42424242, "/tmp/", 0x64000c00, "/etc/passwd", 0x46464646) -- SIGSEGV invalid READ at address 0x6ffe2ed78000
+memmove(0x200, 0x7fffffff, 0x63000c00, 0x44444444, 0x45454545, 0x66000c00) -- SIGSEGV invalid READ at address 0x7fffffff
+memmove(0x41414141, 0x7f, 0x43434343, 0x8000, 0x45454545, "/bin/ls") -- SIGSEGV invalid READ at address 0x43434000
+memmove("/bin/ls", 0x3e8, 0xffffffffffff7fff, 0x6a000000, 0x45454545, "/etc/shadow") -- SIGSEGV invalid READ
+memmove("/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa", 0x0, "%h%h%h%h%h%h%h%s%s%s%s", 0x0, "/bin/ls", 0x66000c00) -- SIGSEGV invalid READ
+memmove(0x7fffffff, 0x10, 0xffffffffffffff80, 0x424242, 0x0, 0x66000c00) -- SIGSEGV invalid READ
+strcat(0x41414141, 0x42424242, 0x43434343, 0x44444444, 0x45454545, 0x46464646) -- SIGSEGV invalid READ at address 0x41414140
+strcat(0x67000000, 0x68000000, 0x69000000, 0x6a000000, 0x6b000000, 0x6c000000) -- SIGSEGV invalid READ at address 0x67001000
+strcat(0x1, "/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb", 0x43434343, "/bin/ls", 0x45454545, 0x66000c00) -- SIGSEGV invalid READ
+strcat(0x41414141, 0x42424242, 0xffffffffffff7fff, "/dddddddddddddddddddddddddddddddd", 0x65000c00, 0x6c000000) -- SIGSEGV invalid READ at address 0x41414140
+strcat(0x10000, "/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb", 0x1, 0x7f, "/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee", 0x66000c00) -- SIGSEGV invalid READ at address 0x10000
+strcat(0x41414141, "/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb", 0x69000000, 0x64000c00, 0x6b000000, 0x64) -- SIGSEGV invalid READ at address 0x41414140
+strcat(0x41414141, "/tmp/", 0x43434343, 0xfffffffffa0000fa, "/tmp/", 0x6c000000) -- SIGSEGV invalid READ at address 0x41414140
+strcat("/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa", 0x42424242, 0x10, "/etc/passwd", 0x70b6454f55c8, 0x64) -- SIGSEGV invalid READ at address 0x42424240
+strcat(0x67000000, "/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb", 0x43434343, "/dddddddddddddddddddddddddddddddd", 0xffffffffffffffff, 0x46464646) -- SIGSEGV invalid READ at address 0x67001000
+strcat(0x67000000, 0x68000000, "/cccccccccccccccccccccccccccccccc", 0xff, 0x20, 0x6d000c00) -- SIGSEGV invalid READ at address 0x67001000
+strcat(0x41414141, 0x42424242, 0xffffffffffffff80, "/dddddddddddddddddddddddddddddddd", 0x0, "/ffffffffffffffffffffffffffffffff") -- SIGSEGV invalid READ at address 0x41414140
+strcat(0x67000000, "/etc/passwd", 0x43434343, 0x44444444, 0x10000, 0x66000c00) -- SIGSEGV invalid READ at address 0x67001000
+strcat(0x67000000, "192.168.1.1", 0x69000000, 0x80, 0x6b000000, 0xff) -- SIGSEGV invalid READ at address 0x67001000
+strcat(0x1, 0x70b6454f55c8, 0x43434343, "%n%n%n%n%n%n%n%n", "/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee", 0x6c000000) -- SIGSEGV invalid READ
+strcat(0x41414141, 0x42424242, 0x63000c00, 0x40, 0x6b000000, "/ffffffffffffffffffffffffffffffff") -- SIGSEGV invalid READ at address 0x41414140
+strcat("/bin/ls", 0x7fffffff, 0x64, 0xfffffffffa0000fa, "/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee", 0x6d000c00) -- SIGSEGV invalid READ at address 0x7ffffff0
+strcat(0x67000000, 0x1, 0x63000c00, "/tmp/out.txt", 0x6b000000, "%h%h%h%h%h%h%h%s%s%s%s") -- SIGSEGV invalid READ at address 0x67001000
+strcat(0x41414141, "/tmp/", 0x200, 0x100, 0x6b000000, 0x6c000000) -- SIGSEGV invalid READ at address 0x41414140
+strcat(0x61000c00, 0x42424242, 0xff, 0xffffffffffff8000, 0x1000, "/tmp/out.txt") -- SIGSEGV invalid READ at address 0x42424240
+strcat(0x67000000, "/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb", "/cccccccccccccccccccccccccccccccc", 0x44444444, 0x65000c00, 0xffffffffffffff7f) -- SIGSEGV invalid READ at address 0x67001000
+strcat(0x67000000, 0x42424242, 0xff, "/etc/shadow", "/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee", 0x100) -- SIGSEGV invalid READ at address 0x67001000
+strcat(0x41414141, 0x6d000c00, 0x40, 0x6a000000, "/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee", "/ffffffffffffffffffffffffffffffff") -- SIGSEGV invalid READ at address 0x41414140
+strcat("/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa", 0x42424242, "/etc/shadow", 0x64000c00, 0x20, 0xff) -- SIGSEGV invalid READ at address 0x42424240
+strcat(0x1, "/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb", "/cccccccccccccccccccccccccccccccc", 0x7f, 0x100, "/tmp/out.txt") -- SIGSEGV invalid READ
+strcat(0x61000c00, 0x42424242, "/invalid/nonexistent", 0x64000c00, 0x200, 0x7fffffff) -- SIGSEGV invalid READ at address 0x42424240
+strcat(0x7fffffff, "/bin/sh", 0x10, "/tmp/out.txt", 0x7fff, 0x200) -- SIGSEGV invalid READ at address 0x7ffffff0
+strcat("/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa", 0x7fff, 0x200, 0x6a000000, "/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee", 0x46464646) -- SIGSEGV invalid READ at address 0x7ff0
+strcat(0x67000000, 0x424242, "/cccccccccccccccccccccccccccccccc", "/invalid/nonexistent", 0x80, "/ffffffffffffffffffffffffffffffff") -- SIGSEGV invalid READ at address 0x67001000
+strcat(0x7fff, "/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb", 0x43434343, 0x0, 0xffffffffffff7fff, 0x1) -- SIGSEGV invalid READ at address 0x7ff0
+strcat(0x41414141, 0x1, 0x7fff, 0xffffffffffffff7f, 0x45454545, 0x10) -- SIGSEGV invalid READ at address 0x41414140
+strcat(0x67000000, 0x42424242, "/tmp/", 0x64000c00, "/etc/passwd", 0x46464646) -- SIGSEGV invalid READ at address 0x67001000
+strcat(0x41414141, 0x62000c00, "/etc/passwd", 0x6a000000, 0x424242, 0x100) -- SIGSEGV invalid READ at address 0x41414140
+strcat(0x41414141, 0x7f, 0x43434343, 0x8000, 0x45454545, "/bin/ls") -- SIGSEGV invalid READ at address 0x41414140
+strcat(0x67000000, 0xffffffffffff8000, "/cccccccccccccccccccccccccccccccc", "/dddddddddddddddddddddddddddddddd", 0x10000, "/ffffffffffffffffffffffffffffffff") -- SIGSEGV invalid READ at address 0x67001000
+strcat("/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa", 0x0, "%h%h%h%h%h%h%h%s%s%s%s", 0x0, "/bin/ls", 0x66000c00) -- SIGSEGV invalid READ
+strcat(0x41414141, 0x68000000, "/cccccccccccccccccccccccccccccccc", 0x0, 0x70b6454f55c8, 0x7fff) -- SIGSEGV invalid READ at address 0x41414140
+strcat(0x7fff, "/etc/shadow", 0x69000000, "/tmp/out.txt", 0x6d000c00, "/invalid/nonexistent") -- SIGSEGV invalid READ at address 0x7ff0
+strcat(0x7fffffff, 0x10, 0xffffffffffffff80, 0x424242, 0x0, 0x66000c00) -- SIGSEGV invalid READ at address 0x7ffffff0
+strchr(0x41414141, 0x42424242, 0x43434343, 0x44444444, 0x45454545, 0x46464646) -- SIGSEGV invalid READ at address 0x41414140
+strchr(0x67000000, 0x68000000, 0x69000000, 0x6a000000, 0x6b000000, 0x6c000000) -- SIGSEGV invalid READ at address 0x67001000
+strchr(0x1, "/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb", 0x43434343, "/bin/ls", 0x45454545, 0x66000c00) -- SIGSEGV invalid READ
+strchr(0x41414141, 0x42424242, 0xffffffffffff7fff, "/dddddddddddddddddddddddddddddddd", 0x65000c00, 0x6c000000) -- SIGSEGV invalid READ at address 0x41414140
+strchr(0x10000, "/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb", 0x1, 0x7f, "/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee", 0x66000c00) -- SIGSEGV invalid READ at address 0x10000
+strchr(0x41414141, "/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb", 0x69000000, 0x64000c00, 0x6b000000, 0x64) -- SIGSEGV invalid READ at address 0x41414140
+strchr(0x41414141, "/tmp/", 0x43434343, 0xfffffffffa0000fa, "/tmp/", 0x6c000000) -- SIGSEGV invalid READ at address 0x41414140
+strchr(0x67000000, "/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb", 0x43434343, "/dddddddddddddddddddddddddddddddd", 0xffffffffffffffff, 0x46464646) -- SIGSEGV invalid READ at address 0x67001000
+strchr(0x67000000, 0x68000000, "/cccccccccccccccccccccccccccccccc", 0xff, 0x20, 0x6d000c00) -- SIGSEGV invalid READ at address 0x67001000
+strchr(0x41414141, 0x42424242, 0xffffffffffffff80, "/dddddddddddddddddddddddddddddddd", 0x0, "/ffffffffffffffffffffffffffffffff") -- SIGSEGV invalid READ at address 0x41414140
+strchr(0x67000000, "/etc/passwd", 0x43434343, 0x44444444, 0x10000, 0x66000c00) -- SIGSEGV invalid READ at address 0x67001000
+strchr(0x67000000, "192.168.1.1", 0x69000000, 0x80, 0x6b000000, 0xff) -- SIGSEGV invalid READ at address 0x67001000
+strchr(0x1, 0x7059cc084918, 0x43434343, "%n%n%n%n%n%n%n%n", "/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee", 0x6c000000) -- SIGSEGV invalid READ
+strchr(0x41414141, 0x42424242, 0x63000c00, 0x40, 0x6b000000, "/ffffffffffffffffffffffffffffffff") -- SIGSEGV invalid READ at address 0x41414140
+strchr(0x67000000, 0x1, 0x63000c00, "/tmp/out.txt", 0x6b000000, "%h%h%h%h%h%h%h%s%s%s%s") -- SIGSEGV invalid READ at address 0x67001000
+strchr(0x41414141, "/tmp/", 0x200, 0x100, 0x6b000000, 0x6c000000) -- SIGSEGV invalid READ at address 0x41414140
+strchr(0x67000000, "/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb", "/cccccccccccccccccccccccccccccccc", 0x44444444, 0x65000c00, 0xffffffffffffff7f) -- SIGSEGV invalid READ at address 0x67001000
+strchr(0x67000000, 0x42424242, 0xff, "/etc/shadow", "/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee", 0x100) -- SIGSEGV invalid READ at address 0x67001000
+strchr(0x41414141, 0x6d000c00, 0x40, 0x6a000000, "/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee", "/ffffffffffffffffffffffffffffffff") -- SIGSEGV invalid READ at address 0x41414140
+strchr(0x1, "/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb", "/cccccccccccccccccccccccccccccccc", 0x7f, 0x100, "/tmp/out.txt") -- SIGSEGV invalid READ
+strchr(0x7fffffff, "/bin/sh", 0x10, "/tmp/out.txt", 0x7fff, 0x200) -- SIGSEGV invalid READ at address 0x7ffffff0
+strchr(0x67000000, 0x424242, "/cccccccccccccccccccccccccccccccc", "/invalid/nonexistent", 0x80, "/ffffffffffffffffffffffffffffffff") -- SIGSEGV invalid READ at address 0x67001000
+strchr(0x7fff, "/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb", 0x43434343, 0x0, 0xffffffffffff7fff, 0x1) -- SIGSEGV invalid READ at address 0x7ff0
+strchr(0x41414141, 0x1, 0x7fff, 0xffffffffffffff7f, 0x45454545, 0x10) -- SIGSEGV invalid READ at address 0x41414140
+strchr(0x67000000, 0x42424242, "/tmp/", 0x64000c00, "/etc/passwd", 0x46464646) -- SIGSEGV invalid READ at address 0x67001000
+strchr(0x41414141, 0x62000c00, "/etc/passwd", 0x6a000000, 0x424242, 0x100) -- SIGSEGV invalid READ at address 0x41414140
+strchr(0x41414141, 0x7f, 0x43434343, 0x8000, 0x45454545, "/bin/ls") -- SIGSEGV invalid READ at address 0x41414140
+strchr(0x67000000, 0xffffffffffff8000, "/cccccccccccccccccccccccccccccccc", "/dddddddddddddddddddddddddddddddd", 0x10000, "/ffffffffffffffffffffffffffffffff") -- SIGSEGV invalid READ at address 0x67001000
+strchr(0x41414141, 0x68000000, "/cccccccccccccccccccccccccccccccc", 0x0, 0x7059cc084918, 0x7fff) -- SIGSEGV invalid READ at address 0x41414140
+strchr(0x7fff, "/etc/shadow", 0x69000000, "/tmp/out.txt", 0x6d000c00, "/invalid/nonexistent") -- SIGSEGV invalid READ at address 0x7ff0
+strchr(0x7fffffff, 0x10, 0xffffffffffffff80, 0x424242, 0x0, 0x66000c00) -- SIGSEGV invalid READ at address 0x7ffffff0
+strcmp(0x41414141, 0x42424242, 0x43434343, 0x44444444, 0x45454545, 0x46464646) -- SIGSEGV invalid READ at address 0x41414141
+strcmp(0x41414141, 0x42424242, 0xffffffffffff7fff, "/dddddddddddddddddddddddddddddddd", 0x65000c00, 0x6c000000) -- SIGSEGV invalid READ at address 0x41414141
+strcmp(0x10000, "/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb", 0x1, 0x7f, "/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee", 0x66000c00) -- SIGSEGV invalid READ at address 0x10000
+strcmp(0x41414141, "/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb", 0x69000000, 0x64000c00, 0x6b000000, 0x64) -- SIGSEGV invalid READ at address 0x41414141
+strcmp(0x41414141, "/tmp/", 0x43434343, 0xfffffffffa0000fa, "/tmp/", 0x6c000000) -- SIGSEGV invalid READ at address 0x41414141
+strcmp("/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa", 0x42424242, 0x10, "/etc/passwd", 0x7d01dff355c8, 0x64) -- SIGSEGV invalid READ at address 0x42424240
+strcmp(0xffffffffffff8000, 0x0, "/cccccccccccccccccccccccccccccccc", 0x6d000c00, 0xffffffffffffff7f, "/tmp/") -- SIGSEGV invalid READ
+strcmp(0x41414141, 0x42424242, 0xffffffffffffff80, "/dddddddddddddddddddddddddddddddd", 0x0, "/ffffffffffffffffffffffffffffffff") -- SIGSEGV invalid READ at address 0x41414141
+strcmp(0x41414141, 0x42424242, 0x63000c00, 0x40, 0x6b000000, "/ffffffffffffffffffffffffffffffff") -- SIGSEGV invalid READ at address 0x41414141
+strcmp("/bin/ls", 0x7fffffff, 0x64, 0xfffffffffa0000fa, "/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee", 0x6d000c00) -- SIGSEGV invalid READ at address 0x7ffffff8
+strcmp(0x67000000, 0x1, 0x63000c00, "/tmp/out.txt", 0x6b000000, "%h%h%h%h%h%h%h%s%s%s%s") -- SIGSEGV invalid READ
+strcmp(0x41414141, "/tmp/", 0x200, 0x100, 0x6b000000, 0x6c000000) -- SIGSEGV invalid READ at address 0x41414141
+strcmp(0x61000c00, 0x42424242, 0xff, 0xffffffffffff8000, 0x1000, "/tmp/out.txt") -- SIGSEGV invalid READ at address 0x42424240
+strcmp(0x67000000, 0x42424242, 0xff, "/etc/shadow", "/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee", 0x100) -- SIGSEGV invalid READ at address 0x42424240
+strcmp(0xffffffff80000000, 0x7fffffff, 0x69000000, 0x44444444, 0x5ffff05, 0x6d000c00) -- SIGSEGV invalid READ at address 0x7ffffff8
+strcmp(0x41414141, 0x6d000c00, 0x40, 0x6a000000, "/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee", "/ffffffffffffffffffffffffffffffff") -- SIGSEGV invalid READ at address 0x41414141
+strcmp("/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa", 0x42424242, "/etc/shadow", 0x64000c00, 0x20, 0xff) -- SIGSEGV invalid READ at address 0x42424240
+strcmp(0x61000c00, 0x42424242, "/invalid/nonexistent", 0x64000c00, 0x200, 0x7fffffff) -- SIGSEGV invalid READ at address 0x42424240
+strcmp(0x7fffffff, "/bin/sh", 0x10, "/tmp/out.txt", 0x7fff, 0x200) -- SIGSEGV invalid READ at address 0x7fffffff
+strcmp("/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa", 0x7fff, 0x200, 0x6a000000, "/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee", 0x46464646) -- SIGSEGV invalid READ at address 0x7ff8
+strcmp(0x67000000, 0x424242, "/cccccccccccccccccccccccccccccccc", "/invalid/nonexistent", 0x80, "/ffffffffffffffffffffffffffffffff") -- SIGSEGV invalid READ at address 0x424240
+strcmp(0x7fff, "/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb", 0x43434343, 0x0, 0xffffffffffff7fff, 0x1) -- SIGSEGV invalid READ at address 0x7fff
+strcmp(0x41414141, 0x1, 0x7fff, 0xffffffffffffff7f, 0x45454545, 0x10) -- SIGSEGV invalid READ
+strcmp(0x67000000, 0x42424242, "/tmp/", 0x64000c00, "/etc/passwd", 0x46464646) -- SIGSEGV invalid READ at address 0x42424240
+strcmp(0x200, 0x7fffffff, 0x63000c00, 0x44444444, 0x45454545, 0x66000c00) -- SIGSEGV invalid READ at address 0x7ffffff8
+strcmp(0x41414141, 0x62000c00, "/etc/passwd", 0x6a000000, 0x424242, 0x100) -- SIGSEGV invalid READ at address 0x41414141
+strcmp(0x100, 0x1, 0x64, 0x6a000000, "/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee", 0x7f) -- SIGSEGV invalid READ
+strcmp(0x41414141, 0x7f, 0x43434343, 0x8000, 0x45454545, "/bin/ls") -- SIGSEGV invalid READ at address 0x41414141
+strcmp("/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa", 0x0, "%h%h%h%h%h%h%h%s%s%s%s", 0x0, "/bin/ls", 0x66000c00) -- SIGSEGV invalid READ
+strcmp(0x41414141, 0x68000000, "/cccccccccccccccccccccccccccccccc", 0x0, 0x7d01dff355c8, 0x7fff) -- SIGSEGV invalid READ at address 0x41414141
+strcmp(0x7fff, "/etc/shadow", 0x69000000, "/tmp/out.txt", 0x6d000c00, "/invalid/nonexistent") -- SIGSEGV invalid READ at address 0x7fff
+strcmp(0x7fffffff, 0x10, 0xffffffffffffff80, 0x424242, 0x0, 0x66000c00) -- SIGSEGV invalid READ at address 0x7fffffff
+strcoll(0x41414141, 0x42424242, 0x43434343, 0x44444444, 0x45454545, 0x46464646) -- SIGSEGV invalid READ at address 0x41414141
+strcoll(0x41414141, 0x42424242, 0xffffffffffff7fff, "/dddddddddddddddddddddddddddddddd", 0x65000c00, 0x6c000000) -- SIGSEGV invalid READ at address 0x41414141
+strcoll(0x10000, "/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb", 0x1, 0x7f, "/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee", 0x66000c00) -- SIGSEGV invalid READ at address 0x10000
+strcoll(0x41414141, "/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb", 0x69000000, 0x64000c00, 0x6b000000, 0x64) -- SIGSEGV invalid READ at address 0x41414141
+strcoll(0x41414141, "/tmp/", 0x43434343, 0xfffffffffa0000fa, "/tmp/", 0x6c000000) -- SIGSEGV invalid READ at address 0x41414141
+strcoll("/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa", 0x42424242, 0x10, "/etc/passwd", 0x78a0d5cf50e8, 0x64) -- SIGSEGV invalid READ at address 0x42424240
+strcoll(0xffffffffffff8000, 0x0, "/cccccccccccccccccccccccccccccccc", 0x6d000c00, 0xffffffffffffff7f, "/tmp/") -- SIGSEGV invalid READ
+strcoll(0x41414141, 0x42424242, 0xffffffffffffff80, "/dddddddddddddddddddddddddddddddd", 0x0, "/ffffffffffffffffffffffffffffffff") -- SIGSEGV invalid READ at address 0x41414141
+strcoll(0x41414141, 0x42424242, 0x63000c00, 0x40, 0x6b000000, "/ffffffffffffffffffffffffffffffff") -- SIGSEGV invalid READ at address 0x41414141
+strcoll("/bin/ls", 0x7fffffff, 0x64, 0xfffffffffa0000fa, "/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee", 0x6d000c00) -- SIGSEGV invalid READ at address 0x7ffffff8
+strcoll(0x67000000, 0x1, 0x63000c00, "/tmp/out.txt", 0x6b000000, "%h%h%h%h%h%h%h%s%s%s%s") -- SIGSEGV invalid READ
+strcoll(0x41414141, "/tmp/", 0x200, 0x100, 0x6b000000, 0x6c000000) -- SIGSEGV invalid READ at address 0x41414141
+strcoll(0x61000c00, 0x42424242, 0xff, 0xffffffffffff8000, 0x1000, "/tmp/out.txt") -- SIGSEGV invalid READ at address 0x42424240
+strcoll(0x67000000, 0x42424242, 0xff, "/etc/shadow", "/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee", 0x100) -- SIGSEGV invalid READ at address 0x42424240
+strcoll(0xffffffff80000000, 0x7fffffff, 0x69000000, 0x44444444, 0x5ffff05, 0x6d000c00) -- SIGSEGV invalid READ at address 0x7ffffff8
+strcoll(0x41414141, 0x6d000c00, 0x40, 0x6a000000, "/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee", "/ffffffffffffffffffffffffffffffff") -- SIGSEGV invalid READ at address 0x41414141
+strcoll("/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa", 0x42424242, "/etc/shadow", 0x64000c00, 0x20, 0xff) -- SIGSEGV invalid READ at address 0x42424240
+strcoll(0x61000c00, 0x42424242, "/invalid/nonexistent", 0x64000c00, 0x200, 0x7fffffff) -- SIGSEGV invalid READ at address 0x42424240
+strcoll(0x7fffffff, "/bin/sh", 0x10, "/tmp/out.txt", 0x7fff, 0x200) -- SIGSEGV invalid READ at address 0x7fffffff
+strcoll("/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa", 0x7fff, 0x200, 0x6a000000, "/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee", 0x46464646) -- SIGSEGV invalid READ at address 0x7ff8
+strcoll(0x67000000, 0x424242, "/cccccccccccccccccccccccccccccccc", "/invalid/nonexistent", 0x80, "/ffffffffffffffffffffffffffffffff") -- SIGSEGV invalid READ at address 0x424240
+strcoll(0x7fff, "/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb", 0x43434343, 0x0, 0xffffffffffff7fff, 0x1) -- SIGSEGV invalid READ at address 0x7fff
+strcoll(0x41414141, 0x1, 0x7fff, 0xffffffffffffff7f, 0x45454545, 0x10) -- SIGSEGV invalid READ
+strcoll(0x67000000, 0x42424242, "/tmp/", 0x64000c00, "/etc/passwd", 0x46464646) -- SIGSEGV invalid READ at address 0x42424240
+strcoll(0x200, 0x7fffffff, 0x63000c00, 0x44444444, 0x45454545, 0x66000c00) -- SIGSEGV invalid READ at address 0x7ffffff8
+strcoll(0x41414141, 0x62000c00, "/etc/passwd", 0x6a000000, 0x424242, 0x100) -- SIGSEGV invalid READ at address 0x41414141
+strcoll(0x100, 0x1, 0x64, 0x6a000000, "/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee", 0x7f) -- SIGSEGV invalid READ
+strcoll(0x41414141, 0x7f, 0x43434343, 0x8000, 0x45454545, "/bin/ls") -- SIGSEGV invalid READ at address 0x41414141
+strcoll("/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa", 0x0, "%h%h%h%h%h%h%h%s%s%s%s", 0x0, "/bin/ls", 0x66000c00) -- SIGSEGV invalid READ
+strcoll(0x41414141, 0x68000000, "/cccccccccccccccccccccccccccccccc", 0x0, 0x78a0d5cf50e8, 0x7fff) -- SIGSEGV invalid READ at address 0x41414141
+strcoll(0x7fff, "/etc/shadow", 0x69000000, "/tmp/out.txt", 0x6d000c00, "/invalid/nonexistent") -- SIGSEGV invalid READ at address 0x7fff
+strcoll(0x7fffffff, 0x10, 0xffffffffffffff80, 0x424242, 0x0, 0x66000c00) -- SIGSEGV invalid READ at address 0x7fffffff
+strcpy(0x41414141, 0x42424242, 0x43434343, 0x44444444, 0x45454545, 0x46464646) -- SIGSEGV invalid READ at address 0x42424240
+strcpy(0x41414141, 0x42424242, 0xffffffffffff7fff, "/dddddddddddddddddddddddddddddddd", 0x65000c00, 0x6c000000) -- SIGSEGV invalid READ at address 0x42424240
+strcpy(0xfffffffffa0000fa, 0x10000, 0x69000000, 0x44444444, "/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee", 0xffffffffffff7fff) -- SIGSEGV invalid READ at address 0x10000
+strcpy(0x41414141, "/tmp/", 0x43434343, 0xfffffffffa0000fa, "/tmp/", 0x6c000000) -- SIGSEGV invalid READ at address 0x41414140
+strcpy("/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa", 0x42424242, 0x10, "/etc/passwd", 0x736ce02755b8, 0x64) -- SIGSEGV invalid READ at address 0x42424240
+strcpy(0xffffffffffff8000, 0x0, "/cccccccccccccccccccccccccccccccc", 0x6d000c00, 0xffffffffffffff7f, "/tmp/") -- SIGSEGV invalid READ
+strcpy(0x41414141, 0x42424242, 0xffffffffffffff80, "/dddddddddddddddddddddddddddddddd", 0x0, "/ffffffffffffffffffffffffffffffff") -- SIGSEGV invalid READ at address 0x42424240
+strcpy(0x41414141, 0x42424242, 0x63000c00, 0x40, 0x6b000000, "/ffffffffffffffffffffffffffffffff") -- SIGSEGV invalid READ at address 0x42424240
+strcpy("/bin/ls", 0x7fffffff, 0x64, 0xfffffffffa0000fa, "/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee", 0x6d000c00) -- SIGSEGV invalid READ at address 0x7ffffff0
+strcpy(0x67000000, 0x1, 0x63000c00, "/tmp/out.txt", 0x6b000000, "%h%h%h%h%h%h%h%s%s%s%s") -- SIGSEGV invalid READ
+strcpy(0x41414141, "/tmp/", 0x200, 0x100, 0x6b000000, 0x6c000000) -- SIGSEGV invalid READ at address 0x41414140
+strcpy(0x61000c00, 0x42424242, 0xff, 0xffffffffffff8000, 0x1000, "/tmp/out.txt") -- SIGSEGV invalid READ at address 0x42424240
+strcpy(0x67000000, 0x42424242, 0xff, "/etc/shadow", "/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee", 0x100) -- SIGSEGV invalid READ at address 0x42424240
+strcpy(0xffffffff80000000, 0x7fffffff, 0x69000000, 0x44444444, 0x5ffff05, 0x6d000c00) -- SIGSEGV invalid READ at address 0x7ffffff0
+strcpy("/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa", 0x42424242, "/etc/shadow", 0x64000c00, 0x20, 0xff) -- SIGSEGV invalid READ at address 0x42424240
+strcpy(0x64, 0x42424242, "%h%h%h%h%h%h%h%s%s%s%s", 0x1, 0x45454545, 0x46464646) -- SIGSEGV invalid READ at address 0x42424240
+strcpy(0x61000c00, 0x42424242, "/invalid/nonexistent", 0x64000c00, 0x200, 0x7fffffff) -- SIGSEGV invalid READ at address 0x42424240
+strcpy("/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa", 0x7fff, 0x200, 0x6a000000, "/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee", 0x46464646) -- SIGSEGV invalid READ at address 0x7ff0
+strcpy(0x67000000, 0x424242, "/cccccccccccccccccccccccccccccccc", "/invalid/nonexistent", 0x80, "/ffffffffffffffffffffffffffffffff") -- SIGSEGV invalid READ at address 0x424240
+strcpy(0x41414141, 0x1, 0x7fff, 0xffffffffffffff7f, 0x45454545, 0x10) -- SIGSEGV invalid READ
+strcpy(0x67000000, 0x42424242, "/tmp/", 0x64000c00, "/etc/passwd", 0x46464646) -- SIGSEGV invalid READ at address 0x42424240
+strcpy(0x200, 0x7fffffff, 0x63000c00, 0x44444444, 0x45454545, 0x66000c00) -- SIGSEGV invalid READ at address 0x7ffffff0
+strcpy(0x100, 0x1, 0x64, 0x6a000000, "/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee", 0x7f) -- SIGSEGV invalid READ
+strcpy("/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa", 0x0, "%h%h%h%h%h%h%h%s%s%s%s", 0x0, "/bin/ls", 0x66000c00) -- SIGSEGV invalid READ
+strcspn(0x41414141, 0x42424242, 0x43434343, 0x44444444, 0x45454545, 0x46464646) -- SIGSEGV invalid READ at address 0x42424242
+strcspn(0x67000000, 0x68000000, 0x69000000, 0x6a000000, 0x6b000000, 0x6c000000) -- SIGSEGV invalid READ at address 0x68001000
+strcspn(0x41414141, 0x42424242, 0xffffffffffff7fff, "/dddddddddddddddddddddddddddddddd", 0x65000c00, 0x6c000000) -- SIGSEGV invalid READ at address 0x42424242
+strcspn(0x10000, "/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb", 0x1, 0x7f, "/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee", 0x66000c00) -- SIGSEGV invalid READ at address 0x10000
+strcspn(0x41414141, "/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb", 0x69000000, 0x64000c00, 0x6b000000, 0x64) -- SIGSEGV invalid READ at address 0x41414141
+strcspn(0x1000, 0x68000000, 0x69000000, 0x3e8, 0x65000c00, 0xffffffffffff7fff) -- SIGSEGV invalid READ at address 0x68001000
+strcspn(0xfffffffffa0000fa, 0x10000, 0x69000000, 0x44444444, "/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee", 0xffffffffffff7fff) -- SIGSEGV invalid READ at address 0x10000
+strcspn(0x41414141, "/tmp/", 0x43434343, 0xfffffffffa0000fa, "/tmp/", 0x6c000000) -- SIGSEGV invalid READ at address 0x41414141
+strcspn("/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa", 0x42424242, 0x10, "/etc/passwd", 0x726ec18f55b8, 0x64) -- SIGSEGV invalid READ at address 0x42424242
+strcspn(0x67000000, "/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb", 0x43434343, "/dddddddddddddddddddddddddddddddd", 0xffffffffffffffff, 0x46464646) -- SIGSEGV invalid READ at address 0x67001000
+strcspn(0x67000000, 0x68000000, "/cccccccccccccccccccccccccccccccc", 0xff, 0x20, 0x6d000c00) -- SIGSEGV invalid READ at address 0x68001000
+strcspn(0x6d000c00, 0x68000000, 0x69000000, "/dddddddddddddddddddddddddddddddd", 0x6e000f9c, 0xffffffffffff8000) -- SIGSEGV invalid READ at address 0x68001000
+strcspn(0xffffffffffff8000, 0x0, "/cccccccccccccccccccccccccccccccc", 0x6d000c00, 0xffffffffffffff7f, "/tmp/") -- SIGSEGV invalid READ
+strcspn(0x41414141, 0x42424242, 0xffffffffffffff80, "/dddddddddddddddddddddddddddddddd", 0x0, "/ffffffffffffffffffffffffffffffff") -- SIGSEGV invalid READ at address 0x42424242
+strcspn(0x67000000, "/etc/passwd", 0x43434343, 0x44444444, 0x10000, 0x66000c00) -- SIGSEGV invalid READ at address 0x67001000
+strcspn(0x67000000, "192.168.1.1", 0x69000000, 0x80, 0x6b000000, 0xff) -- SIGSEGV invalid READ at address 0x67001000
+strcspn(0x41414141, 0x42424242, 0x63000c00, 0x40, 0x6b000000, "/ffffffffffffffffffffffffffffffff") -- SIGSEGV invalid READ at address 0x42424242
+strcspn("/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa", 0x68000000, "/cccccccccccccccccccccccccccccccc", 0x64000c00, 0x45454545, 0x6c000000) -- SIGSEGV invalid READ at address 0x68001000
+strcspn("/bin/ls", 0x7fffffff, 0x64, 0xfffffffffa0000fa, "/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee", 0x6d000c00) -- SIGSEGV invalid READ at address 0x7fffffff
+strcspn("/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa", 0x68000000, 0x64, 0x6a000000, 0x400, "/ffffffffffffffffffffffffffffffff") -- SIGSEGV invalid READ at address 0x68001000
+strcspn(0x41414141, "/tmp/", 0x200, 0x100, 0x6b000000, 0x6c000000) -- SIGSEGV invalid READ at address 0x41414141
+strcspn("/etc/shadow", 0x68000000, 0x69000000, 0x3e8, 0x6b000000, 0x10) -- SIGSEGV invalid READ at address 0x68001000
+strcspn(0x61000c00, 0x42424242, 0xff, 0xffffffffffff8000, 0x1000, "/tmp/out.txt") -- SIGSEGV invalid READ at address 0x42424242
+strcspn(0xffffffff80000000, 0x68000000, 0x0, 0x10, 0x45454545, 0xffffffffffff7fff) -- SIGSEGV invalid READ at address 0x68001000
+strcspn(0x67000000, "/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb", "/cccccccccccccccccccccccccccccccc", 0x44444444, 0x65000c00, 0xffffffffffffff7f) -- SIGSEGV invalid READ at address 0x67001000
+strcspn(0x67000000, 0x42424242, 0xff, "/etc/shadow", "/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee", 0x100) -- SIGSEGV invalid READ at address 0x42424242
+strcspn(0xffffffff80000000, 0x7fffffff, 0x69000000, 0x44444444, 0x5ffff05, 0x6d000c00) -- SIGSEGV invalid READ at address 0x7fffffff
+strcspn(0x41414141, 0x6d000c00, 0x40, 0x6a000000, "/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee", "/ffffffffffffffffffffffffffffffff") -- SIGSEGV invalid READ at address 0x41414140
+strcspn("/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa", 0x42424242, "/etc/shadow", 0x64000c00, 0x20, 0xff) -- SIGSEGV invalid READ at address 0x42424242
+strcspn(0xff, 0x68000000, 0x63000c00, "/dddddddddddddddddddddddddddddddd", 0x6b000000, "/ffffffffffffffffffffffffffffffff") -- SIGSEGV invalid READ at address 0x68001000
+strcspn(0x64, 0x42424242, "%h%h%h%h%h%h%h%s%s%s%s", 0x1, 0x45454545, 0x46464646) -- SIGSEGV invalid READ at address 0x42424242
+strcspn(0x61000c00, 0x42424242, "/invalid/nonexistent", 0x64000c00, 0x200, 0x7fffffff) -- SIGSEGV invalid READ at address 0x42424242
+strcspn(0x7fffffff, "/bin/sh", 0x10, "/tmp/out.txt", 0x7fff, 0x200) -- SIGSEGV invalid READ at address 0x7fffffff
+strcspn("/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa", 0x7fff, 0x200, 0x6a000000, "/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee", 0x46464646) -- SIGSEGV invalid READ at address 0x7fff
+strcspn(0x67000000, 0x424242, "/cccccccccccccccccccccccccccccccc", "/invalid/nonexistent", 0x80, "/ffffffffffffffffffffffffffffffff") -- SIGSEGV invalid READ at address 0x424242
+strcspn(0x7fff, "/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb", 0x43434343, 0x0, 0xffffffffffff7fff, 0x1) -- SIGSEGV invalid READ at address 0x7fff
+strcspn(0x67000000, 0x42424242, "/tmp/", 0x64000c00, "/etc/passwd", 0x46464646) -- SIGSEGV invalid READ at address 0x42424242
+strcspn(0x200, 0x7fffffff, 0x63000c00, 0x44444444, 0x45454545, 0x66000c00) -- SIGSEGV invalid READ at address 0x7fffffff
+strcspn(0x41414141, 0x62000c00, "/etc/passwd", 0x6a000000, 0x424242, 0x100) -- SIGSEGV invalid READ at address 0x41414140
+strcspn("/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa", 0x0, "%h%h%h%h%h%h%h%s%s%s%s", 0x0, "/bin/ls", 0x66000c00) -- SIGSEGV invalid READ
+strcspn(0x41414141, 0x68000000, "/cccccccccccccccccccccccccccccccc", 0x0, 0x726ec18f55b8, 0x7fff) -- SIGSEGV invalid READ at address 0x68001000
+strcspn(0x7fff, "/etc/shadow", 0x69000000, "/tmp/out.txt", 0x6d000c00, "/invalid/nonexistent") -- SIGSEGV invalid READ at address 0x7fff
+__strdup(0x41414141, 0x42424242, 0x43434343, 0x44444444, 0x45454545, 0x46464646) -- SIGSEGV invalid READ at address 0x41414140
+__strdup(0x67000000, 0x68000000, 0x69000000, 0x6a000000, 0x6b000000, 0x6c000000) -- SIGSEGV invalid READ at address 0x67001000
+__strdup(0x1, "/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb", 0x43434343, "/bin/ls", 0x45454545, 0x66000c00) -- SIGSEGV invalid READ
+__strdup(0x41414141, 0x42424242, 0xffffffffffff7fff, "/dddddddddddddddddddddddddddddddd", 0x65000c00, 0x6c000000) -- SIGSEGV invalid READ at address 0x41414140
+__strdup(0x10000, "/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb", 0x1, 0x7f, "/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee", 0x66000c00) -- SIGSEGV invalid READ at address 0x10000
+__strdup(0x41414141, "/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb", 0x69000000, 0x64000c00, 0x6b000000, 0x64) -- SIGSEGV invalid READ at address 0x41414140
+__strdup(0x41414141, "/tmp/", 0x43434343, 0xfffffffffa0000fa, "/tmp/", 0x6c000000) -- SIGSEGV invalid READ at address 0x41414140
+__strdup(0x67000000, "/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb", 0x43434343, "/dddddddddddddddddddddddddddddddd", 0xffffffffffffffff, 0x46464646) -- SIGSEGV invalid READ at address 0x67001000
+__strdup(0x67000000, 0x68000000, "/cccccccccccccccccccccccccccccccc", 0xff, 0x20, 0x6d000c00) -- SIGSEGV invalid READ at address 0x67001000
+__strdup(0x41414141, 0x42424242, 0xffffffffffffff80, "/dddddddddddddddddddddddddddddddd", 0x0, "/ffffffffffffffffffffffffffffffff") -- SIGSEGV invalid READ at address 0x41414140
+__strdup(0x67000000, "/etc/passwd", 0x43434343, 0x44444444, 0x10000, 0x66000c00) -- SIGSEGV invalid READ at address 0x67001000
+__strdup(0x67000000, "192.168.1.1", 0x69000000, 0x80, 0x6b000000, 0xff) -- SIGSEGV invalid READ at address 0x67001000
+__strdup(0x1, 0x7aaf542f55c8, 0x43434343, "%n%n%n%n%n%n%n%n", "/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee", 0x6c000000) -- SIGSEGV invalid READ
+__strdup(0x41414141, 0x42424242, 0x63000c00, 0x40, 0x6b000000, "/ffffffffffffffffffffffffffffffff") -- SIGSEGV invalid READ at address 0x41414140
+__strdup(0x67000000, 0x1, 0x63000c00, "/tmp/out.txt", 0x6b000000, "%h%h%h%h%h%h%h%s%s%s%s") -- SIGSEGV invalid READ at address 0x67001000
+__strdup(0x41414141, "/tmp/", 0x200, 0x100, 0x6b000000, 0x6c000000) -- SIGSEGV invalid READ at address 0x41414140
+__strdup(0x67000000, "/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb", "/cccccccccccccccccccccccccccccccc", 0x44444444, 0x65000c00, 0xffffffffffffff7f) -- SIGSEGV invalid READ at address 0x67001000
+__strdup(0x67000000, 0x42424242, 0xff, "/etc/shadow", "/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee", 0x100) -- SIGSEGV invalid READ at address 0x67001000
+__strdup(0x41414141, 0x6d000c00, 0x40, 0x6a000000, "/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee", "/ffffffffffffffffffffffffffffffff") -- SIGSEGV invalid READ at address 0x41414140
+__strdup(0x1, "/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb", "/cccccccccccccccccccccccccccccccc", 0x7f, 0x100, "/tmp/out.txt") -- SIGSEGV invalid READ
+__strdup(0x7fffffff, "/bin/sh", 0x10, "/tmp/out.txt", 0x7fff, 0x200) -- SIGSEGV invalid READ at address 0x7ffffff0
+__strdup(0x67000000, 0x424242, "/cccccccccccccccccccccccccccccccc", "/invalid/nonexistent", 0x80, "/ffffffffffffffffffffffffffffffff") -- SIGSEGV invalid READ at address 0x67001000
+__strdup(0x7fff, "/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb", 0x43434343, 0x0, 0xffffffffffff7fff, 0x1) -- SIGSEGV invalid READ at address 0x7ff0
+__strdup(0x41414141, 0x1, 0x7fff, 0xffffffffffffff7f, 0x45454545, 0x10) -- SIGSEGV invalid READ at address 0x41414140
+__strdup(0x67000000, 0x42424242, "/tmp/", 0x64000c00, "/etc/passwd", 0x46464646) -- SIGSEGV invalid READ at address 0x67001000
+__strdup(0x41414141, 0x62000c00, "/etc/passwd", 0x6a000000, 0x424242, 0x100) -- SIGSEGV invalid READ at address 0x41414140
+__strdup(0x41414141, 0x7f, 0x43434343, 0x8000, 0x45454545, "/bin/ls") -- SIGSEGV invalid READ at address 0x41414140
+__strdup(0x67000000, 0xffffffffffff8000, "/cccccccccccccccccccccccccccccccc", "/dddddddddddddddddddddddddddddddd", 0x10000, "/ffffffffffffffffffffffffffffffff") -- SIGSEGV invalid READ at address 0x67001000
+__strdup(0x41414141, 0x68000000, "/cccccccccccccccccccccccccccccccc", 0x0, 0x7aaf542f55c8, 0x7fff) -- SIGSEGV invalid READ at address 0x41414140
+__strdup(0x7fff, "/etc/shadow", 0x69000000, "/tmp/out.txt", 0x6d000c00, "/invalid/nonexistent") -- SIGSEGV invalid READ at address 0x7ff0
+__strdup(0x7fffffff, 0x10, 0xffffffffffffff80, 0x424242, 0x0, 0x66000c00) -- SIGSEGV invalid READ at address 0x7ffffff0
+strlen(0x41414141, 0x42424242, 0x43434343, 0x44444444, 0x45454545, 0x46464646) -- SIGSEGV invalid READ at address 0x41414140
+strlen(0x67000000, 0x68000000, 0x69000000, 0x6a000000, 0x6b000000, 0x6c000000) -- SIGSEGV invalid READ at address 0x67001000
+strlen(0x1, "/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb", 0x43434343, "/bin/ls", 0x45454545, 0x66000c00) -- SIGSEGV invalid READ
+strlen(0x41414141, 0x42424242, 0xffffffffffff7fff, "/dddddddddddddddddddddddddddddddd", 0x65000c00, 0x6c000000) -- SIGSEGV invalid READ at address 0x41414140
+strlen(0x10000, "/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb", 0x1, 0x7f, "/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee", 0x66000c00) -- SIGSEGV invalid READ at address 0x10000
+strlen(0x41414141, "/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb", 0x69000000, 0x64000c00, 0x6b000000, 0x64) -- SIGSEGV invalid READ at address 0x41414140
+strlen(0x41414141, "/tmp/", 0x43434343, 0xfffffffffa0000fa, "/tmp/", 0x6c000000) -- SIGSEGV invalid READ at address 0x41414140
+strlen(0x67000000, "/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb", 0x43434343, "/dddddddddddddddddddddddddddddddd", 0xffffffffffffffff, 0x46464646) -- SIGSEGV invalid READ at address 0x67001000
+strlen(0x67000000, 0x68000000, "/cccccccccccccccccccccccccccccccc", 0xff, 0x20, 0x6d000c00) -- SIGSEGV invalid READ at address 0x67001000
+strlen(0x41414141, 0x42424242, 0xffffffffffffff80, "/dddddddddddddddddddddddddddddddd", 0x0, "/ffffffffffffffffffffffffffffffff") -- SIGSEGV invalid READ at address 0x41414140
+strlen(0x67000000, "/etc/passwd", 0x43434343, 0x44444444, 0x10000, 0x66000c00) -- SIGSEGV invalid READ at address 0x67001000
+strlen(0x67000000, "192.168.1.1", 0x69000000, 0x80, 0x6b000000, 0xff) -- SIGSEGV invalid READ at address 0x67001000
+strlen(0x1, 0x7827e6275508, 0x43434343, "%n%n%n%n%n%n%n%n", "/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee", 0x6c000000) -- SIGSEGV invalid READ
+strlen(0x41414141, 0x42424242, 0x63000c00, 0x40, 0x6b000000, "/ffffffffffffffffffffffffffffffff") -- SIGSEGV invalid READ at address 0x41414140
+strlen(0x67000000, 0x1, 0x63000c00, "/tmp/out.txt", 0x6b000000, "%h%h%h%h%h%h%h%s%s%s%s") -- SIGSEGV invalid READ at address 0x67001000
+strlen(0x41414141, "/tmp/", 0x200, 0x100, 0x6b000000, 0x6c000000) -- SIGSEGV invalid READ at address 0x41414140
+strlen(0x67000000, "/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb", "/cccccccccccccccccccccccccccccccc", 0x44444444, 0x65000c00, 0xffffffffffffff7f) -- SIGSEGV invalid READ at address 0x67001000
+strlen(0x67000000, 0x42424242, 0xff, "/etc/shadow", "/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee", 0x100) -- SIGSEGV invalid READ at address 0x67001000
+strlen(0x41414141, 0x6d000c00, 0x40, 0x6a000000, "/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee", "/ffffffffffffffffffffffffffffffff") -- SIGSEGV invalid READ at address 0x41414140
+strlen(0x1, "/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb", "/cccccccccccccccccccccccccccccccc", 0x7f, 0x100, "/tmp/out.txt") -- SIGSEGV invalid READ
+strlen(0x7fffffff, "/bin/sh", 0x10, "/tmp/out.txt", 0x7fff, 0x200) -- SIGSEGV invalid READ at address 0x7ffffff0
+strlen(0x67000000, 0x424242, "/cccccccccccccccccccccccccccccccc", "/invalid/nonexistent", 0x80, "/ffffffffffffffffffffffffffffffff") -- SIGSEGV invalid READ at address 0x67001000
+strlen(0x7fff, "/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb", 0x43434343, 0x0, 0xffffffffffff7fff, 0x1) -- SIGSEGV invalid READ at address 0x7ff0
+strlen(0x41414141, 0x1, 0x7fff, 0xffffffffffffff7f, 0x45454545, 0x10) -- SIGSEGV invalid READ at address 0x41414140
+strlen(0x67000000, 0x42424242, "/tmp/", 0x64000c00, "/etc/passwd", 0x46464646) -- SIGSEGV invalid READ at address 0x67001000
+strlen(0x41414141, 0x62000c00, "/etc/passwd", 0x6a000000, 0x424242, 0x100) -- SIGSEGV invalid READ at address 0x41414140
+strlen(0x41414141, 0x7f, 0x43434343, 0x8000, 0x45454545, "/bin/ls") -- SIGSEGV invalid READ at address 0x41414140
+strlen(0x67000000, 0xffffffffffff8000, "/cccccccccccccccccccccccccccccccc", "/dddddddddddddddddddddddddddddddd", 0x10000, "/ffffffffffffffffffffffffffffffff") -- SIGSEGV invalid READ at address 0x67001000
+strlen(0x41414141, 0x68000000, "/cccccccccccccccccccccccccccccccc", 0x0, 0x7827e6275508, 0x7fff) -- SIGSEGV invalid READ at address 0x41414140
+strlen(0x7fff, "/etc/shadow", 0x69000000, "/tmp/out.txt", 0x6d000c00, "/invalid/nonexistent") -- SIGSEGV invalid READ at address 0x7ff0
+strlen(0x7fffffff, 0x10, 0xffffffffffffff80, 0x424242, 0x0, 0x66000c00) -- SIGSEGV invalid READ at address 0x7ffffff0
+strncat(0x41414141, 0x42424242, 0x43434343, 0x44444444, 0x45454545, 0x46464646) -- SIGSEGV invalid READ at address 0x41414140
+strncat(0x67000000, 0x68000000, 0x69000000, 0x6a000000, 0x6b000000, 0x6c000000) -- SIGSEGV invalid READ at address 0x67001000
+strncat(0x1, "/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb", 0x43434343, "/bin/ls", 0x45454545, 0x66000c00) -- SIGSEGV invalid READ
+strncat(0x41414141, 0x42424242, 0xffffffffffff7fff, "/dddddddddddddddddddddddddddddddd", 0x65000c00, 0x6c000000) -- SIGSEGV invalid READ at address 0x41414140
+strncat(0x10000, "/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb", 0x1, 0x7f, "/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee", 0x66000c00) -- SIGSEGV invalid READ at address 0x10000
+strncat(0x41414141, "/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb", 0x69000000, 0x64000c00, 0x6b000000, 0x64) -- SIGSEGV invalid READ at address 0x41414140
+strncat(0x41414141, "/tmp/", 0x43434343, 0xfffffffffa0000fa, "/tmp/", 0x6c000000) -- SIGSEGV invalid READ at address 0x41414140
+strncat("/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa", 0x42424242, 0x10, "/etc/passwd", 0x71800ae250e8, 0x64) -- SIGSEGV invalid READ at address 0x42424240
+strncat(0x67000000, "/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb", 0x43434343, "/dddddddddddddddddddddddddddddddd", 0xffffffffffffffff, 0x46464646) -- SIGSEGV invalid READ at address 0x67001000
+strncat(0x67000000, 0x68000000, "/cccccccccccccccccccccccccccccccc", 0xff, 0x20, 0x6d000c00) -- SIGSEGV invalid READ at address 0x67001000
+strncat(0x6d000c00, 0x68000000, 0x69000000, "/dddddddddddddddddddddddddddddddd", 0x6e000f9c, 0xffffffffffff8000) -- SIGSEGV invalid READ at address 0x68001000
+strncat(0x41414141, 0x42424242, 0xffffffffffffff80, "/dddddddddddddddddddddddddddddddd", 0x0, "/ffffffffffffffffffffffffffffffff") -- SIGSEGV invalid READ at address 0x41414140
+strncat(0x67000000, "/etc/passwd", 0x43434343, 0x44444444, 0x10000, 0x66000c00) -- SIGSEGV invalid READ at address 0x67001000
+strncat(0x67000000, "192.168.1.1", 0x69000000, 0x80, 0x6b000000, 0xff) -- SIGSEGV invalid READ at address 0x67001000
+strncat(0x1, 0x71800ae250e8, 0x43434343, "%n%n%n%n%n%n%n%n", "/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee", 0x6c000000) -- SIGSEGV invalid READ
+strncat(0x41414141, 0x42424242, 0x63000c00, 0x40, 0x6b000000, "/ffffffffffffffffffffffffffffffff") -- SIGSEGV invalid READ at address 0x41414140
+strncat("/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa", 0x68000000, "/cccccccccccccccccccccccccccccccc", 0x64000c00, 0x45454545, 0x6c000000) -- SIGSEGV invalid READ at address 0x68001000
+strncat("/bin/ls", 0x7fffffff, 0x64, 0xfffffffffa0000fa, "/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee", 0x6d000c00) -- SIGSEGV invalid READ at address 0x7ffffff0
+strncat(0x67000000, 0x1, 0x63000c00, "/tmp/out.txt", 0x6b000000, "%h%h%h%h%h%h%h%s%s%s%s") -- SIGSEGV invalid READ at address 0x67001000
+strncat(0x41414141, "/tmp/", 0x200, 0x100, 0x6b000000, 0x6c000000) -- SIGSEGV invalid READ at address 0x41414140
+strncat("/etc/shadow", 0x68000000, 0x69000000, 0x3e8, 0x6b000000, 0x10) -- SIGSEGV invalid READ at address 0x68001000
+strncat(0x61000c00, 0x42424242, 0xff, 0xffffffffffff8000, 0x1000, "/tmp/out.txt") -- SIGSEGV invalid READ at address 0x42424240
+strncat(0x67000000, "/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb", "/cccccccccccccccccccccccccccccccc", 0x44444444, 0x65000c00, 0xffffffffffffff7f) -- SIGSEGV invalid READ at address 0x67001000
+strncat(0x67000000, 0x42424242, 0xff, "/etc/shadow", "/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee", 0x100) -- SIGSEGV invalid READ at address 0x67001000
+strncat(0x41414141, 0x6d000c00, 0x40, 0x6a000000, "/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee", "/ffffffffffffffffffffffffffffffff") -- SIGSEGV invalid READ at address 0x41414140
+strncat("/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa", 0x42424242, "/etc/shadow", 0x64000c00, 0x20, 0xff) -- SIGSEGV invalid READ at address 0x42424240
+strncat(0x1, "/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb", "/cccccccccccccccccccccccccccccccc", 0x7f, 0x100, "/tmp/out.txt") -- SIGSEGV invalid READ
+strncat(0x61000c00, 0x42424242, "/invalid/nonexistent", 0x64000c00, 0x200, 0x7fffffff) -- SIGSEGV invalid READ at address 0x42424240
+strncat(0x7fffffff, "/bin/sh", 0x10, "/tmp/out.txt", 0x7fff, 0x200) -- SIGSEGV invalid READ at address 0x7ffffff0
+strncat("/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa", 0x7fff, 0x200, 0x6a000000, "/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee", 0x46464646) -- SIGSEGV invalid READ at address 0x7ff0
+strncat(0x67000000, 0x424242, "/cccccccccccccccccccccccccccccccc", "/invalid/nonexistent", 0x80, "/ffffffffffffffffffffffffffffffff") -- SIGSEGV invalid READ at address 0x67001000
+strncat(0x7fff, "/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb", 0x43434343, 0x0, 0xffffffffffff7fff, 0x1) -- SIGSEGV invalid READ at address 0x7ff0
+strncat(0x41414141, 0x1, 0x7fff, 0xffffffffffffff7f, 0x45454545, 0x10) -- SIGSEGV invalid READ at address 0x41414140
+strncat(0x67000000, 0x42424242, "/tmp/", 0x64000c00, "/etc/passwd", 0x46464646) -- SIGSEGV invalid READ at address 0x67001000
+strncat(0x41414141, 0x62000c00, "/etc/passwd", 0x6a000000, 0x424242, 0x100) -- SIGSEGV invalid READ at address 0x41414140
+strncat(0x41414141, 0x7f, 0x43434343, 0x8000, 0x45454545, "/bin/ls") -- SIGSEGV invalid READ at address 0x41414140
+strncat(0x67000000, 0xffffffffffff8000, "/cccccccccccccccccccccccccccccccc", "/dddddddddddddddddddddddddddddddd", 0x10000, "/ffffffffffffffffffffffffffffffff") -- SIGSEGV invalid READ at address 0x67001000
+strncat("/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa", 0x0, "%h%h%h%h%h%h%h%s%s%s%s", 0x0, "/bin/ls", 0x66000c00) -- SIGSEGV invalid READ
+strncat(0x41414141, 0x68000000, "/cccccccccccccccccccccccccccccccc", 0x0, 0x71800ae250e8, 0x7fff) -- SIGSEGV invalid READ at address 0x41414140
+strncat(0x7fff, "/etc/shadow", 0x69000000, "/tmp/out.txt", 0x6d000c00, "/invalid/nonexistent") -- SIGSEGV invalid READ at address 0x7ff0
+strncat(0x7fffffff, 0x10, 0xffffffffffffff80, 0x424242, 0x0, 0x66000c00) -- SIGSEGV invalid READ at address 0x7ffffff0
+strncmp(0x41414141, 0x42424242, 0x43434343, 0x44444444, 0x45454545, 0x46464646) -- SIGSEGV invalid READ at address 0x41414141
+strncmp(0x41414141, 0x42424242, 0xffffffffffff7fff, "/dddddddddddddddddddddddddddddddd", 0x65000c00, 0x6c000000) -- SIGSEGV invalid READ at address 0x41414141
+strncmp(0x10000, "/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb", 0x1, 0x7f, "/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee", 0x66000c00) -- SIGSEGV invalid READ at address 0x10000
+strncmp(0x41414141, "/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb", 0x69000000, 0x64000c00, 0x6b000000, 0x64) -- SIGSEGV invalid READ at address 0x41414141
+strncmp(0x41414141, "/tmp/", 0x43434343, 0xfffffffffa0000fa, "/tmp/", 0x6c000000) -- SIGSEGV invalid READ at address 0x41414141
+strncmp("/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa", 0x42424242, 0x10, "/etc/passwd", 0x732fd89b55b8, 0x64) -- SIGSEGV invalid READ at address 0x42424240
+strncmp(0x41414141, 0x42424242, 0xffffffffffffff80, "/dddddddddddddddddddddddddddddddd", 0x0, "/ffffffffffffffffffffffffffffffff") -- SIGSEGV invalid READ at address 0x41414141
+strncmp(0x41414141, 0x42424242, 0x63000c00, 0x40, 0x6b000000, "/ffffffffffffffffffffffffffffffff") -- SIGSEGV invalid READ at address 0x41414141
+strncmp("/bin/ls", 0x7fffffff, 0x64, 0xfffffffffa0000fa, "/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee", 0x6d000c00) -- SIGSEGV invalid READ at address 0x7ffffff0
+strncmp(0x67000000, 0x1, 0x63000c00, "/tmp/out.txt", 0x6b000000, "%h%h%h%h%h%h%h%s%s%s%s") -- SIGSEGV invalid READ
+strncmp(0x41414141, "/tmp/", 0x200, 0x100, 0x6b000000, 0x6c000000) -- SIGSEGV invalid READ at address 0x41414141
+strncmp(0x61000c00, 0x42424242, 0xff, 0xffffffffffff8000, 0x1000, "/tmp/out.txt") -- SIGSEGV invalid READ at address 0x42424240
+strncmp(0x67000000, 0x42424242, 0xff, "/etc/shadow", "/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee", 0x100) -- SIGSEGV invalid READ at address 0x42424240
+strncmp(0x41414141, 0x6d000c00, 0x40, 0x6a000000, "/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee", "/ffffffffffffffffffffffffffffffff") -- SIGSEGV invalid READ at address 0x41414141
+strncmp("/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa", 0x42424242, "/etc/shadow", 0x64000c00, 0x20, 0xff) -- SIGSEGV invalid READ at address 0x42424240
+strncmp(0x61000c00, 0x42424242, "/invalid/nonexistent", 0x64000c00, 0x200, 0x7fffffff) -- SIGSEGV invalid READ at address 0x42424240
+strncmp(0x7fffffff, "/bin/sh", 0x10, "/tmp/out.txt", 0x7fff, 0x200) -- SIGSEGV invalid READ at address 0x7fffffff
+strncmp("/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa", 0x7fff, 0x200, 0x6a000000, "/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee", 0x46464646) -- SIGSEGV invalid READ at address 0x7ff0
+strncmp(0x67000000, 0x424242, "/cccccccccccccccccccccccccccccccc", "/invalid/nonexistent", 0x80, "/ffffffffffffffffffffffffffffffff") -- SIGSEGV invalid READ at address 0x424240
+strncmp(0x7fff, "/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb", 0x43434343, 0x0, 0xffffffffffff7fff, 0x1) -- SIGSEGV invalid READ at address 0x7fff
+strncmp(0x41414141, 0x1, 0x7fff, 0xffffffffffffff7f, 0x45454545, 0x10) -- SIGSEGV invalid READ at address 0x41414140
+strncmp(0x67000000, 0x42424242, "/tmp/", 0x64000c00, "/etc/passwd", 0x46464646) -- SIGSEGV invalid READ at address 0x42424240
+strncmp(0x41414141, 0x62000c00, "/etc/passwd", 0x6a000000, 0x424242, 0x100) -- SIGSEGV invalid READ at address 0x41414141
+strncmp(0x41414141, 0x7f, 0x43434343, 0x8000, 0x45454545, "/bin/ls") -- SIGSEGV invalid READ at address 0x41414141
+strncmp("/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa", 0x0, "%h%h%h%h%h%h%h%s%s%s%s", 0x0, "/bin/ls", 0x66000c00) -- SIGSEGV invalid READ
+strncmp(0x41414141, 0x68000000, "/cccccccccccccccccccccccccccccccc", 0x0, 0x732fd89b55b8, 0x7fff) -- SIGSEGV invalid READ at address 0x41414141
+strncmp(0x7fff, "/etc/shadow", 0x69000000, "/tmp/out.txt", 0x6d000c00, "/invalid/nonexistent") -- SIGSEGV invalid READ at address 0x7fff
+strncmp(0x7fffffff, 0x10, 0xffffffffffffff80, 0x424242, 0x0, 0x66000c00) -- SIGSEGV invalid READ at address 0x7fffffff
+strncpy(0x41414141, 0x42424242, 0x43434343, 0x44444444, 0x45454545, 0x46464646) -- SIGSEGV invalid READ at address 0x42424240
+strncpy(0x67000000, 0x68000000, 0x69000000, 0x6a000000, 0x6b000000, 0x6c000000) -- SIGSEGV invalid READ at address 0x68001000
+strncpy(0x41414141, 0x42424242, 0xffffffffffff7fff, "/dddddddddddddddddddddddddddddddd", 0x65000c00, 0x6c000000) -- SIGSEGV invalid READ at address 0x42424240
+strncpy(0x1000, 0x68000000, 0x69000000, 0x3e8, 0x65000c00, 0xffffffffffff7fff) -- SIGSEGV invalid READ at address 0x68001000
+strncpy(0xfffffffffa0000fa, 0x10000, 0x69000000, 0x44444444, "/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee", 0xffffffffffff7fff) -- SIGSEGV invalid READ at address 0x10000
+strncpy("/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa", 0x42424242, 0x10, "/etc/passwd", 0x763ceb4650e8, 0x64) -- SIGSEGV invalid READ at address 0x42424240
+strncpy(0x67000000, 0x68000000, "/cccccccccccccccccccccccccccccccc", 0xff, 0x20, 0x6d000c00) -- SIGSEGV invalid READ at address 0x68001000
+strncpy(0x6d000c00, 0x68000000, 0x69000000, "/dddddddddddddddddddddddddddddddd", 0x6e000f9c, 0xffffffffffff8000) -- SIGSEGV invalid READ at address 0x68001000
+strncpy(0xffffffffffff8000, 0x0, "/cccccccccccccccccccccccccccccccc", 0x6d000c00, 0xffffffffffffff7f, "/tmp/") -- SIGSEGV invalid READ
+strncpy(0x41414141, 0x42424242, 0xffffffffffffff80, "/dddddddddddddddddddddddddddddddd", 0x0, "/ffffffffffffffffffffffffffffffff") -- SIGSEGV invalid READ at address 0x42424240
+strncpy(0x41414141, 0x42424242, 0x63000c00, 0x40, 0x6b000000, "/ffffffffffffffffffffffffffffffff") -- SIGSEGV invalid READ at address 0x42424240
+strncpy("/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa", 0x68000000, "/cccccccccccccccccccccccccccccccc", 0x64000c00, 0x45454545, 0x6c000000) -- SIGSEGV invalid READ at address 0x68001000
+strncpy("/bin/ls", 0x7fffffff, 0x64, 0xfffffffffa0000fa, "/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee", 0x6d000c00) -- SIGSEGV invalid READ at address 0x7ffffff0
+strncpy(0x67000000, 0x1, 0x63000c00, "/tmp/out.txt", 0x6b000000, "%h%h%h%h%h%h%h%s%s%s%s") -- SIGSEGV invalid READ
+strncpy("/etc/shadow", 0x68000000, 0x69000000, 0x3e8, 0x6b000000, 0x10) -- SIGSEGV invalid READ at address 0x68001000
+strncpy(0x61000c00, 0x42424242, 0xff, 0xffffffffffff8000, 0x1000, "/tmp/out.txt") -- SIGSEGV invalid READ at address 0x42424240
+strncpy(0x67000000, 0x42424242, 0xff, "/etc/shadow", "/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee", 0x100) -- SIGSEGV invalid READ at address 0x42424240
+strncpy(0xffffffff80000000, 0x7fffffff, 0x69000000, 0x44444444, 0x5ffff05, 0x6d000c00) -- SIGSEGV invalid READ at address 0x7ffffff0
+strncpy("/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa", 0x42424242, "/etc/shadow", 0x64000c00, 0x20, 0xff) -- SIGSEGV invalid READ at address 0x42424240
+strncpy(0xff, 0x68000000, 0x63000c00, "/dddddddddddddddddddddddddddddddd", 0x6b000000, "/ffffffffffffffffffffffffffffffff") -- SIGSEGV invalid READ at address 0x68001000
+strncpy(0x64, 0x42424242, "%h%h%h%h%h%h%h%s%s%s%s", 0x1, 0x45454545, 0x46464646) -- SIGSEGV invalid READ at address 0x42424240
+strncpy(0x61000c00, 0x42424242, "/invalid/nonexistent", 0x64000c00, 0x200, 0x7fffffff) -- SIGSEGV invalid READ at address 0x42424240
+strncpy(0x7fffffff, "/bin/sh", 0x10, "/tmp/out.txt", 0x7fff, 0x200) -- SIGSEGV invalid READ at address 0x80000000
+strncpy("/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa", 0x7fff, 0x200, 0x6a000000, "/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee", 0x46464646) -- SIGSEGV invalid READ at address 0x7ff0
+strncpy(0x67000000, 0x424242, "/cccccccccccccccccccccccccccccccc", "/invalid/nonexistent", 0x80, "/ffffffffffffffffffffffffffffffff") -- SIGSEGV invalid READ at address 0x424240
+strncpy(0x41414141, 0x1, 0x7fff, 0xffffffffffffff7f, 0x45454545, 0x10) -- SIGSEGV invalid READ
+strncpy(0x67000000, 0x42424242, "/tmp/", 0x64000c00, "/etc/passwd", 0x46464646) -- SIGSEGV invalid READ at address 0x42424240
+strncpy(0x200, 0x7fffffff, 0x63000c00, 0x44444444, 0x45454545, 0x66000c00) -- SIGSEGV invalid READ at address 0x7ffffff0
+strncpy(0x100, 0x1, 0x64, 0x6a000000, "/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee", 0x7f) -- SIGSEGV invalid READ
+strncpy("/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa", 0x0, "%h%h%h%h%h%h%h%s%s%s%s", 0x0, "/bin/ls", 0x66000c00) -- SIGSEGV invalid READ
+strncpy(0x41414141, 0x68000000, "/cccccccccccccccccccccccccccccccc", 0x0, 0x763ceb4650e8, 0x7fff) -- SIGSEGV invalid READ at address 0x68001000
+strnlen(0x41414141, 0x42424242, 0x43434343, 0x44444444, 0x45454545, 0x46464646) -- SIGSEGV invalid READ at address 0x41414140
+strnlen(0x67000000, 0x68000000, 0x69000000, 0x6a000000, 0x6b000000, 0x6c000000) -- SIGSEGV invalid READ at address 0x67001000
+strnlen(0x1, "/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb", 0x43434343, "/bin/ls", 0x45454545, 0x66000c00) -- SIGSEGV invalid READ
+strnlen(0x41414141, 0x42424242, 0xffffffffffff7fff, "/dddddddddddddddddddddddddddddddd", 0x65000c00, 0x6c000000) -- SIGSEGV invalid READ at address 0x41414140
+strnlen(0x10000, "/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb", 0x1, 0x7f, "/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee", 0x66000c00) -- SIGSEGV invalid READ at address 0x10000
+strnlen(0x41414141, "/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb", 0x69000000, 0x64000c00, 0x6b000000, 0x64) -- SIGSEGV invalid READ at address 0x41414140
+strnlen(0x41414141, "/tmp/", 0x43434343, 0xfffffffffa0000fa, "/tmp/", 0x6c000000) -- SIGSEGV invalid READ at address 0x41414140
+strnlen(0x67000000, "/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb", 0x43434343, "/dddddddddddddddddddddddddddddddd", 0xffffffffffffffff, 0x46464646) -- SIGSEGV invalid READ at address 0x67001000
+strnlen(0x67000000, 0x68000000, "/cccccccccccccccccccccccccccccccc", 0xff, 0x20, 0x6d000c00) -- SIGSEGV invalid READ at address 0x67001000
+strnlen(0x41414141, 0x42424242, 0xffffffffffffff80, "/dddddddddddddddddddddddddddddddd", 0x0, "/ffffffffffffffffffffffffffffffff") -- SIGSEGV invalid READ at address 0x41414140
+strnlen(0x67000000, "/etc/passwd", 0x43434343, 0x44444444, 0x10000, 0x66000c00) -- SIGSEGV invalid READ at address 0x67001000
+strnlen(0x67000000, "192.168.1.1", 0x69000000, 0x80, 0x6b000000, 0xff) -- SIGSEGV invalid READ at address 0x67001000
+strnlen(0x1, 0x7e9144cf5508, 0x43434343, "%n%n%n%n%n%n%n%n", "/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee", 0x6c000000) -- SIGSEGV invalid READ
+strnlen(0x41414141, 0x42424242, 0x63000c00, 0x40, 0x6b000000, "/ffffffffffffffffffffffffffffffff") -- SIGSEGV invalid READ at address 0x41414140
+strnlen(0x41414141, "/tmp/", 0x200, 0x100, 0x6b000000, 0x6c000000) -- SIGSEGV invalid READ at address 0x41414140
+strnlen(0x67000000, "/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb", "/cccccccccccccccccccccccccccccccc", 0x44444444, 0x65000c00, 0xffffffffffffff7f) -- SIGSEGV invalid READ at address 0x67001000
+strnlen(0x67000000, 0x42424242, 0xff, "/etc/shadow", "/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee", 0x100) -- SIGSEGV invalid READ at address 0x67001000
+strnlen(0x41414141, 0x6d000c00, 0x40, 0x6a000000, "/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee", "/ffffffffffffffffffffffffffffffff") -- SIGSEGV invalid READ at address 0x41414140
+strnlen(0x1, "/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb", "/cccccccccccccccccccccccccccccccc", 0x7f, 0x100, "/tmp/out.txt") -- SIGSEGV invalid READ
+strnlen(0x7fffffff, "/bin/sh", 0x10, "/tmp/out.txt", 0x7fff, 0x200) -- SIGSEGV invalid READ at address 0x7ffffff0
+strnlen(0x67000000, 0x424242, "/cccccccccccccccccccccccccccccccc", "/invalid/nonexistent", 0x80, "/ffffffffffffffffffffffffffffffff") -- SIGSEGV invalid READ at address 0x67001000
+strnlen(0x7fff, "/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb", 0x43434343, 0x0, 0xffffffffffff7fff, 0x1) -- SIGSEGV invalid READ at address 0x7ff0
+strnlen(0x41414141, 0x1, 0x7fff, 0xffffffffffffff7f, 0x45454545, 0x10) -- SIGSEGV invalid READ at address 0x41414140
+strnlen(0x67000000, 0x42424242, "/tmp/", 0x64000c00, "/etc/passwd", 0x46464646) -- SIGSEGV invalid READ at address 0x67001000
+strnlen(0x41414141, 0x62000c00, "/etc/passwd", 0x6a000000, 0x424242, 0x100) -- SIGSEGV invalid READ at address 0x41414140
+strnlen(0x41414141, 0x7f, 0x43434343, 0x8000, 0x45454545, "/bin/ls") -- SIGSEGV invalid READ at address 0x41414140
+strnlen(0x67000000, 0xffffffffffff8000, "/cccccccccccccccccccccccccccccccc", "/dddddddddddddddddddddddddddddddd", 0x10000, "/ffffffffffffffffffffffffffffffff") -- SIGSEGV invalid READ at address 0x67001000
+strnlen(0x41414141, 0x68000000, "/cccccccccccccccccccccccccccccccc", 0x0, 0x7e9144cf5508, 0x7fff) -- SIGSEGV invalid READ at address 0x41414140
+strnlen(0x7fff, "/etc/shadow", 0x69000000, "/tmp/out.txt", 0x6d000c00, "/invalid/nonexistent") -- SIGSEGV invalid READ at address 0x7ff0
+strnlen(0x7fffffff, 0x10, 0xffffffffffffff80, 0x424242, 0x0, 0x66000c00) -- SIGSEGV invalid READ at address 0x7ffffff0
+strpbrk(0x41414141, 0x42424242, 0x43434343, 0x44444444, 0x45454545, 0x46464646) -- SIGSEGV invalid READ at address 0x42424242
+strpbrk(0x67000000, 0x68000000, 0x69000000, 0x6a000000, 0x6b000000, 0x6c000000) -- SIGSEGV invalid READ at address 0x68001000
+strpbrk(0x41414141, 0x42424242, 0xffffffffffff7fff, "/dddddddddddddddddddddddddddddddd", 0x65000c00, 0x6c000000) -- SIGSEGV invalid READ at address 0x42424242
+strpbrk(0x10000, "/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb", 0x1, 0x7f, "/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee", 0x66000c00) -- SIGSEGV invalid READ at address 0x10000
+strpbrk(0x41414141, "/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb", 0x69000000, 0x64000c00, 0x6b000000, 0x64) -- SIGSEGV invalid READ at address 0x41414141
+strpbrk(0x1000, 0x68000000, 0x69000000, 0x3e8, 0x65000c00, 0xffffffffffff7fff) -- SIGSEGV invalid READ at address 0x68001000
+strpbrk(0xfffffffffa0000fa, 0x10000, 0x69000000, 0x44444444, "/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee", 0xffffffffffff7fff) -- SIGSEGV invalid READ at address 0x10000
+strpbrk(0x41414141, "/tmp/", 0x43434343, 0xfffffffffa0000fa, "/tmp/", 0x6c000000) -- SIGSEGV invalid READ at address 0x41414141
+strpbrk("/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa", 0x42424242, 0x10, "/etc/passwd", 0x7bcbe44c50e8, 0x64) -- SIGSEGV invalid READ at address 0x42424242
+strpbrk(0x67000000, "/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb", 0x43434343, "/dddddddddddddddddddddddddddddddd", 0xffffffffffffffff, 0x46464646) -- SIGSEGV invalid READ at address 0x67001000
+strpbrk(0x67000000, 0x68000000, "/cccccccccccccccccccccccccccccccc", 0xff, 0x20, 0x6d000c00) -- SIGSEGV invalid READ at address 0x68001000
+strpbrk(0x6d000c00, 0x68000000, 0x69000000, "/dddddddddddddddddddddddddddddddd", 0x6e000f9c, 0xffffffffffff8000) -- SIGSEGV invalid READ at address 0x68001000
+strpbrk(0xffffffffffff8000, 0x0, "/cccccccccccccccccccccccccccccccc", 0x6d000c00, 0xffffffffffffff7f, "/tmp/") -- SIGSEGV invalid READ
+strpbrk(0x41414141, 0x42424242, 0xffffffffffffff80, "/dddddddddddddddddddddddddddddddd", 0x0, "/ffffffffffffffffffffffffffffffff") -- SIGSEGV invalid READ at address 0x42424242
+strpbrk(0x67000000, "/etc/passwd", 0x43434343, 0x44444444, 0x10000, 0x66000c00) -- SIGSEGV invalid READ at address 0x67001000
+strpbrk(0x67000000, "192.168.1.1", 0x69000000, 0x80, 0x6b000000, 0xff) -- SIGSEGV invalid READ at address 0x67001000
+strpbrk(0x41414141, 0x42424242, 0x63000c00, 0x40, 0x6b000000, "/ffffffffffffffffffffffffffffffff") -- SIGSEGV invalid READ at address 0x42424242
+strpbrk("/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa", 0x68000000, "/cccccccccccccccccccccccccccccccc", 0x64000c00, 0x45454545, 0x6c000000) -- SIGSEGV invalid READ at address 0x68001000
+strpbrk("/bin/ls", 0x7fffffff, 0x64, 0xfffffffffa0000fa, "/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee", 0x6d000c00) -- SIGSEGV invalid READ at address 0x7fffffff
+strpbrk("/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa", 0x68000000, 0x64, 0x6a000000, 0x400, "/ffffffffffffffffffffffffffffffff") -- SIGSEGV invalid READ at address 0x68001000
+strpbrk(0x41414141, "/tmp/", 0x200, 0x100, 0x6b000000, 0x6c000000) -- SIGSEGV invalid READ at address 0x41414141
+strpbrk("/etc/shadow", 0x68000000, 0x69000000, 0x3e8, 0x6b000000, 0x10) -- SIGSEGV invalid READ at address 0x68001000
+strpbrk(0x61000c00, 0x42424242, 0xff, 0xffffffffffff8000, 0x1000, "/tmp/out.txt") -- SIGSEGV invalid READ at address 0x42424242
+strpbrk(0xffffffff80000000, 0x68000000, 0x0, 0x10, 0x45454545, 0xffffffffffff7fff) -- SIGSEGV invalid READ at address 0x68001000
+strpbrk(0x67000000, "/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb", "/cccccccccccccccccccccccccccccccc", 0x44444444, 0x65000c00, 0xffffffffffffff7f) -- SIGSEGV invalid READ at address 0x67001000
+strpbrk(0x67000000, 0x42424242, 0xff, "/etc/shadow", "/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee", 0x100) -- SIGSEGV invalid READ at address 0x42424242
+strpbrk(0xffffffff80000000, 0x7fffffff, 0x69000000, 0x44444444, 0x5ffff05, 0x6d000c00) -- SIGSEGV invalid READ at address 0x7fffffff
+strpbrk(0x41414141, 0x6d000c00, 0x40, 0x6a000000, "/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee", "/ffffffffffffffffffffffffffffffff") -- SIGSEGV invalid READ at address 0x41414140
+strpbrk("/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa", 0x42424242, "/etc/shadow", 0x64000c00, 0x20, 0xff) -- SIGSEGV invalid READ at address 0x42424242
+strpbrk(0xff, 0x68000000, 0x63000c00, "/dddddddddddddddddddddddddddddddd", 0x6b000000, "/ffffffffffffffffffffffffffffffff") -- SIGSEGV invalid READ at address 0x68001000
+strpbrk(0x64, 0x42424242, "%h%h%h%h%h%h%h%s%s%s%s", 0x1, 0x45454545, 0x46464646) -- SIGSEGV invalid READ at address 0x42424242
+strpbrk(0x61000c00, 0x42424242, "/invalid/nonexistent", 0x64000c00, 0x200, 0x7fffffff) -- SIGSEGV invalid READ at address 0x42424242
+strpbrk(0x7fffffff, "/bin/sh", 0x10, "/tmp/out.txt", 0x7fff, 0x200) -- SIGSEGV invalid READ at address 0x7fffffff
+strpbrk("/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa", 0x7fff, 0x200, 0x6a000000, "/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee", 0x46464646) -- SIGSEGV invalid READ at address 0x7fff
+strpbrk(0x67000000, 0x424242, "/cccccccccccccccccccccccccccccccc", "/invalid/nonexistent", 0x80, "/ffffffffffffffffffffffffffffffff") -- SIGSEGV invalid READ at address 0x424242
+strpbrk(0x7fff, "/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb", 0x43434343, 0x0, 0xffffffffffff7fff, 0x1) -- SIGSEGV invalid READ at address 0x7fff
+strpbrk(0x67000000, 0x42424242, "/tmp/", 0x64000c00, "/etc/passwd", 0x46464646) -- SIGSEGV invalid READ at address 0x42424242
+strpbrk(0x200, 0x7fffffff, 0x63000c00, 0x44444444, 0x45454545, 0x66000c00) -- SIGSEGV invalid READ at address 0x7fffffff
+strpbrk(0x41414141, 0x62000c00, "/etc/passwd", 0x6a000000, 0x424242, 0x100) -- SIGSEGV invalid READ at address 0x41414140
+strpbrk("/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa", 0x0, "%h%h%h%h%h%h%h%s%s%s%s", 0x0, "/bin/ls", 0x66000c00) -- SIGSEGV invalid READ
+strpbrk(0x41414141, 0x68000000, "/cccccccccccccccccccccccccccccccc", 0x0, 0x7bcbe44c50e8, 0x7fff) -- SIGSEGV invalid READ at address 0x68001000
+strpbrk(0x7fff, "/etc/shadow", 0x69000000, "/tmp/out.txt", 0x6d000c00, "/invalid/nonexistent") -- SIGSEGV invalid READ at address 0x7fff
+strrchr(0x41414141, 0x42424242, 0x43434343, 0x44444444, 0x45454545, 0x46464646) -- SIGSEGV invalid READ at address 0x41414140
+strrchr(0x67000000, 0x68000000, 0x69000000, 0x6a000000, 0x6b000000, 0x6c000000) -- SIGSEGV invalid READ at address 0x67001000
+strrchr(0x1, "/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb", 0x43434343, "/bin/ls", 0x45454545, 0x66000c00) -- SIGSEGV invalid READ
+strrchr(0x41414141, 0x42424242, 0xffffffffffff7fff, "/dddddddddddddddddddddddddddddddd", 0x65000c00, 0x6c000000) -- SIGSEGV invalid READ at address 0x41414140
+strrchr(0x10000, "/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb", 0x1, 0x7f, "/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee", 0x66000c00) -- SIGSEGV invalid READ at address 0x10000
+strrchr(0x41414141, "/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb", 0x69000000, 0x64000c00, 0x6b000000, 0x64) -- SIGSEGV invalid READ at address 0x41414140
+strrchr(0x41414141, "/tmp/", 0x43434343, 0xfffffffffa0000fa, "/tmp/", 0x6c000000) -- SIGSEGV invalid READ at address 0x41414140
+strrchr(0x67000000, "/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb", 0x43434343, "/dddddddddddddddddddddddddddddddd", 0xffffffffffffffff, 0x46464646) -- SIGSEGV invalid READ at address 0x67001000
+strrchr(0x67000000, 0x68000000, "/cccccccccccccccccccccccccccccccc", 0xff, 0x20, 0x6d000c00) -- SIGSEGV invalid READ at address 0x67001000
+strrchr(0x41414141, 0x42424242, 0xffffffffffffff80, "/dddddddddddddddddddddddddddddddd", 0x0, "/ffffffffffffffffffffffffffffffff") -- SIGSEGV invalid READ at address 0x41414140
+strrchr(0x67000000, "/etc/passwd", 0x43434343, 0x44444444, 0x10000, 0x66000c00) -- SIGSEGV invalid READ at address 0x67001000
+strrchr(0x67000000, "192.168.1.1", 0x69000000, 0x80, 0x6b000000, 0xff) -- SIGSEGV invalid READ at address 0x67001000
+strrchr(0x1, 0x75e3a22255c8, 0x43434343, "%n%n%n%n%n%n%n%n", "/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee", 0x6c000000) -- SIGSEGV invalid READ
+strrchr(0x41414141, 0x42424242, 0x63000c00, 0x40, 0x6b000000, "/ffffffffffffffffffffffffffffffff") -- SIGSEGV invalid READ at address 0x41414140
+strrchr(0x67000000, 0x1, 0x63000c00, "/tmp/out.txt", 0x6b000000, "%h%h%h%h%h%h%h%s%s%s%s") -- SIGSEGV invalid READ at address 0x67001000
+strrchr(0x41414141, "/tmp/", 0x200, 0x100, 0x6b000000, 0x6c000000) -- SIGSEGV invalid READ at address 0x41414140
+strrchr(0x67000000, "/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb", "/cccccccccccccccccccccccccccccccc", 0x44444444, 0x65000c00, 0xffffffffffffff7f) -- SIGSEGV invalid READ at address 0x67001000
+strrchr(0x67000000, 0x42424242, 0xff, "/etc/shadow", "/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee", 0x100) -- SIGSEGV invalid READ at address 0x67001000
+strrchr(0x41414141, 0x6d000c00, 0x40, 0x6a000000, "/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee", "/ffffffffffffffffffffffffffffffff") -- SIGSEGV invalid READ at address 0x41414140
+strrchr(0x1, "/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb", "/cccccccccccccccccccccccccccccccc", 0x7f, 0x100, "/tmp/out.txt") -- SIGSEGV invalid READ
+strrchr(0x7fffffff, "/bin/sh", 0x10, "/tmp/out.txt", 0x7fff, 0x200) -- SIGSEGV invalid READ at address 0x7ffffff0
+strrchr(0x67000000, 0x424242, "/cccccccccccccccccccccccccccccccc", "/invalid/nonexistent", 0x80, "/ffffffffffffffffffffffffffffffff") -- SIGSEGV invalid READ at address 0x67001000
+strrchr(0x7fff, "/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb", 0x43434343, 0x0, 0xffffffffffff7fff, 0x1) -- SIGSEGV invalid READ at address 0x7ff0
+strrchr(0x41414141, 0x1, 0x7fff, 0xffffffffffffff7f, 0x45454545, 0x10) -- SIGSEGV invalid READ at address 0x41414140
+strrchr(0x67000000, 0x42424242, "/tmp/", 0x64000c00, "/etc/passwd", 0x46464646) -- SIGSEGV invalid READ at address 0x67001000
+strrchr(0x41414141, 0x62000c00, "/etc/passwd", 0x6a000000, 0x424242, 0x100) -- SIGSEGV invalid READ at address 0x41414140
+strrchr(0x41414141, 0x7f, 0x43434343, 0x8000, 0x45454545, "/bin/ls") -- SIGSEGV invalid READ at address 0x41414140
+strrchr(0x67000000, 0xffffffffffff8000, "/cccccccccccccccccccccccccccccccc", "/dddddddddddddddddddddddddddddddd", 0x10000, "/ffffffffffffffffffffffffffffffff") -- SIGSEGV invalid READ at address 0x67001000
+strrchr(0x41414141, 0x68000000, "/cccccccccccccccccccccccccccccccc", 0x0, 0x75e3a22255c8, 0x7fff) -- SIGSEGV invalid READ at address 0x41414140
+strrchr(0x7fff, "/etc/shadow", 0x69000000, "/tmp/out.txt", 0x6d000c00, "/invalid/nonexistent") -- SIGSEGV invalid READ at address 0x7ff0
+strrchr(0x7fffffff, 0x10, 0xffffffffffffff80, 0x424242, 0x0, 0x66000c00) -- SIGSEGV invalid READ at address 0x7ffffff0
+strspn(0x41414141, 0x42424242, 0x43434343, 0x44444444, 0x45454545, 0x46464646) -- SIGSEGV invalid READ at address 0x42424242
+strspn(0x67000000, 0x68000000, 0x69000000, 0x6a000000, 0x6b000000, 0x6c000000) -- SIGSEGV invalid READ at address 0x68001000
+strspn(0x41414141, 0x42424242, 0xffffffffffff7fff, "/dddddddddddddddddddddddddddddddd", 0x65000c00, 0x6c000000) -- SIGSEGV invalid READ at address 0x42424242
+strspn(0x10000, "/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb", 0x1, 0x7f, "/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee", 0x66000c00) -- SIGSEGV invalid READ at address 0x10000
+strspn(0x41414141, "/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb", 0x69000000, 0x64000c00, 0x6b000000, 0x64) -- SIGSEGV invalid READ at address 0x41414141
+strspn(0x1000, 0x68000000, 0x69000000, 0x3e8, 0x65000c00, 0xffffffffffff7fff) -- SIGSEGV invalid READ at address 0x68001000
+strspn(0xfffffffffa0000fa, 0x10000, 0x69000000, 0x44444444, "/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee", 0xffffffffffff7fff) -- SIGSEGV invalid READ at address 0x10000
+strspn(0x41414141, "/tmp/", 0x43434343, 0xfffffffffa0000fa, "/tmp/", 0x6c000000) -- SIGSEGV invalid READ at address 0x41414141
+strspn("/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa", 0x42424242, 0x10, "/etc/passwd", 0x7653be6a58a8, 0x64) -- SIGSEGV invalid READ at address 0x42424242
+strspn(0x67000000, 0x68000000, "/cccccccccccccccccccccccccccccccc", 0xff, 0x20, 0x6d000c00) -- SIGSEGV invalid READ at address 0x68001000
+strspn(0x6d000c00, 0x68000000, 0x69000000, "/dddddddddddddddddddddddddddddddd", 0x6e000f9c, 0xffffffffffff8000) -- SIGSEGV invalid READ at address 0x68001000
+strspn(0xffffffffffff8000, 0x0, "/cccccccccccccccccccccccccccccccc", 0x6d000c00, 0xffffffffffffff7f, "/tmp/") -- SIGSEGV invalid READ
+strspn(0x41414141, 0x42424242, 0xffffffffffffff80, "/dddddddddddddddddddddddddddddddd", 0x0, "/ffffffffffffffffffffffffffffffff") -- SIGSEGV invalid READ at address 0x42424242
+strspn(0x41414141, 0x42424242, 0x63000c00, 0x40, 0x6b000000, "/ffffffffffffffffffffffffffffffff") -- SIGSEGV invalid READ at address 0x42424242
+strspn("/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa", 0x68000000, "/cccccccccccccccccccccccccccccccc", 0x64000c00, 0x45454545, 0x6c000000) -- SIGSEGV invalid READ at address 0x68001000
+strspn("/bin/ls", 0x7fffffff, 0x64, 0xfffffffffa0000fa, "/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee", 0x6d000c00) -- SIGSEGV invalid READ at address 0x7fffffff
+strspn("/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa", 0x68000000, 0x64, 0x6a000000, 0x400, "/ffffffffffffffffffffffffffffffff") -- SIGSEGV invalid READ at address 0x68001000
+strspn(0x41414141, "/tmp/", 0x200, 0x100, 0x6b000000, 0x6c000000) -- SIGSEGV invalid READ at address 0x41414141
+strspn("/etc/shadow", 0x68000000, 0x69000000, 0x3e8, 0x6b000000, 0x10) -- SIGSEGV invalid READ at address 0x68001000
+strspn(0x61000c00, 0x42424242, 0xff, 0xffffffffffff8000, 0x1000, "/tmp/out.txt") -- SIGSEGV invalid READ at address 0x42424242
+strspn(0xffffffff80000000, 0x68000000, 0x0, 0x10, 0x45454545, 0xffffffffffff7fff) -- SIGSEGV invalid READ at address 0x68001000
+strspn(0x67000000, 0x42424242, 0xff, "/etc/shadow", "/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee", 0x100) -- SIGSEGV invalid READ at address 0x42424242
+strspn(0xffffffff80000000, 0x7fffffff, 0x69000000, 0x44444444, 0x5ffff05, 0x6d000c00) -- SIGSEGV invalid READ at address 0x7fffffff
+strspn("/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa", 0x42424242, "/etc/shadow", 0x64000c00, 0x20, 0xff) -- SIGSEGV invalid READ at address 0x42424242
+strspn(0xff, 0x68000000, 0x63000c00, "/dddddddddddddddddddddddddddddddd", 0x6b000000, "/ffffffffffffffffffffffffffffffff") -- SIGSEGV invalid READ at address 0x68001000
+strspn(0x64, 0x42424242, "%h%h%h%h%h%h%h%s%s%s%s", 0x1, 0x45454545, 0x46464646) -- SIGSEGV invalid READ at address 0x42424242
+strspn(0x61000c00, 0x42424242, "/invalid/nonexistent", 0x64000c00, 0x200, 0x7fffffff) -- SIGSEGV invalid READ at address 0x42424242
+strspn(0x7fffffff, "/bin/sh", 0x10, "/tmp/out.txt", 0x7fff, 0x200) -- SIGSEGV invalid READ at address 0x7fffffff
+strspn("/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa", 0x7fff, 0x200, 0x6a000000, "/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee", 0x46464646) -- SIGSEGV invalid READ at address 0x7fff
+strspn(0x67000000, 0x424242, "/cccccccccccccccccccccccccccccccc", "/invalid/nonexistent", 0x80, "/ffffffffffffffffffffffffffffffff") -- SIGSEGV invalid READ at address 0x424242
+strspn(0x7fff, "/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb", 0x43434343, 0x0, 0xffffffffffff7fff, 0x1) -- SIGSEGV invalid READ at address 0x7fff
+strspn(0x67000000, 0x42424242, "/tmp/", 0x64000c00, "/etc/passwd", 0x46464646) -- SIGSEGV invalid READ at address 0x42424242
+strspn(0x200, 0x7fffffff, 0x63000c00, 0x44444444, 0x45454545, 0x66000c00) -- SIGSEGV invalid READ at address 0x7fffffff
+strspn("/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa", 0x0, "%h%h%h%h%h%h%h%s%s%s%s", 0x0, "/bin/ls", 0x66000c00) -- SIGSEGV invalid READ
+strspn(0x41414141, 0x68000000, "/cccccccccccccccccccccccccccccccc", 0x0, 0x7653be6a58a8, 0x7fff) -- SIGSEGV invalid READ at address 0x68001000
+strspn(0x7fff, "/etc/shadow", 0x69000000, "/tmp/out.txt", 0x6d000c00, "/invalid/nonexistent") -- SIGSEGV invalid READ at address 0x7fff
+strstr(0x41414141, 0x42424242, 0x43434343, 0x44444444, 0x45454545, 0x46464646) -- SIGSEGV invalid READ at address 0x42424242
+strstr(0x67000000, 0x68000000, 0x69000000, 0x6a000000, 0x6b000000, 0x6c000000) -- SIGSEGV invalid READ at address 0x67001000
+strstr(0x1, "/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb", 0x43434343, "/bin/ls", 0x45454545, 0x66000c00) -- SIGSEGV invalid READ
+strstr(0x41414141, 0x42424242, 0xffffffffffff7fff, "/dddddddddddddddddddddddddddddddd", 0x65000c00, 0x6c000000) -- SIGSEGV invalid READ at address 0x42424242
+strstr(0x10000, "/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb", 0x1, 0x7f, "/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee", 0x66000c00) -- SIGSEGV invalid READ at address 0x10000
+strstr(0x41414141, "/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb", 0x69000000, 0x64000c00, 0x6b000000, 0x64) -- SIGSEGV invalid READ at address 0x41414140
+strstr(0xfffffffffa0000fa, 0x10000, 0x69000000, 0x44444444, "/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee", 0xffffffffffff7fff) -- SIGSEGV invalid READ at address 0x10000
+strstr(0x41414141, "/tmp/", 0x43434343, 0xfffffffffa0000fa, "/tmp/", 0x6c000000) -- SIGSEGV invalid READ at address 0x41414140
+strstr("/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa", 0x42424242, 0x10, "/etc/passwd", 0x78a48bd755c8, 0x64) -- SIGSEGV invalid READ at address 0x42424242
+strstr(0x67000000, "/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb", 0x43434343, "/dddddddddddddddddddddddddddddddd", 0xffffffffffffffff, 0x46464646) -- SIGSEGV invalid READ at address 0x67001000
+strstr(0x67000000, 0x68000000, "/cccccccccccccccccccccccccccccccc", 0xff, 0x20, 0x6d000c00) -- SIGSEGV invalid READ at address 0x67001000
+strstr(0xffffffffffff8000, 0x0, "/cccccccccccccccccccccccccccccccc", 0x6d000c00, 0xffffffffffffff7f, "/tmp/") -- SIGSEGV invalid READ
+strstr(0x41414141, 0x42424242, 0xffffffffffffff80, "/dddddddddddddddddddddddddddddddd", 0x0, "/ffffffffffffffffffffffffffffffff") -- SIGSEGV invalid READ at address 0x42424242
+strstr(0x67000000, "/etc/passwd", 0x43434343, 0x44444444, 0x10000, 0x66000c00) -- SIGSEGV invalid READ at address 0x67001000
+strstr(0x67000000, "192.168.1.1", 0x69000000, 0x80, 0x6b000000, 0xff) -- SIGSEGV invalid READ at address 0x67001000
+strstr(0x1, 0x78a48bd755c8, 0x43434343, "%n%n%n%n%n%n%n%n", "/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee", 0x6c000000) -- SIGSEGV invalid READ
+strstr(0x41414141, 0x42424242, 0x63000c00, 0x40, 0x6b000000, "/ffffffffffffffffffffffffffffffff") -- SIGSEGV invalid READ at address 0x42424242
+strstr("/bin/ls", 0x7fffffff, 0x64, 0xfffffffffa0000fa, "/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee", 0x6d000c00) -- SIGSEGV invalid READ at address 0x7fffffff
+strstr(0x41414141, "/tmp/", 0x200, 0x100, 0x6b000000, 0x6c000000) -- SIGSEGV invalid READ at address 0x41414140
+strstr(0x61000c00, 0x42424242, 0xff, 0xffffffffffff8000, 0x1000, "/tmp/out.txt") -- SIGSEGV invalid READ at address 0x42424242
+strstr(0x67000000, "/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb", "/cccccccccccccccccccccccccccccccc", 0x44444444, 0x65000c00, 0xffffffffffffff7f) -- SIGSEGV invalid READ at address 0x67001000
+strstr(0x67000000, 0x42424242, 0xff, "/etc/shadow", "/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee", 0x100) -- SIGSEGV invalid READ at address 0x42424242
+strstr(0xffffffff80000000, 0x7fffffff, 0x69000000, 0x44444444, 0x5ffff05, 0x6d000c00) -- SIGSEGV invalid READ at address 0x7fffffff
+strstr("/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa", 0x42424242, "/etc/shadow", 0x64000c00, 0x20, 0xff) -- SIGSEGV invalid READ at address 0x42424242
+strstr(0x1, "/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb", "/cccccccccccccccccccccccccccccccc", 0x7f, 0x100, "/tmp/out.txt") -- SIGSEGV invalid READ
+strstr(0x64, 0x42424242, "%h%h%h%h%h%h%h%s%s%s%s", 0x1, 0x45454545, 0x46464646) -- SIGSEGV invalid READ at address 0x42424242
+strstr(0x61000c00, 0x42424242, "/invalid/nonexistent", 0x64000c00, 0x200, 0x7fffffff) -- SIGSEGV invalid READ at address 0x42424242
+strstr(0x7fffffff, "/bin/sh", 0x10, "/tmp/out.txt", 0x7fff, 0x200) -- SIGSEGV invalid READ at address 0x7ffffff0
+strstr("/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa", 0x7fff, 0x200, 0x6a000000, "/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee", 0x46464646) -- SIGSEGV invalid READ at address 0x7fff
+strstr(0x67000000, 0x424242, "/cccccccccccccccccccccccccccccccc", "/invalid/nonexistent", 0x80, "/ffffffffffffffffffffffffffffffff") -- SIGSEGV invalid READ at address 0x424242
+strstr(0x7fff, "/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb", 0x43434343, 0x0, 0xffffffffffff7fff, 0x1) -- SIGSEGV invalid READ at address 0x7ff0
+strstr(0x67000000, 0x42424242, "/tmp/", 0x64000c00, "/etc/passwd", 0x46464646) -- SIGSEGV invalid READ at address 0x42424242
+strstr(0x200, 0x7fffffff, 0x63000c00, 0x44444444, 0x45454545, 0x66000c00) -- SIGSEGV invalid READ at address 0x7fffffff
+strstr("/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa", 0x0, "%h%h%h%h%h%h%h%s%s%s%s", 0x0, "/bin/ls", 0x66000c00) -- SIGSEGV invalid READ
+strstr(0x41414141, 0x68000000, "/cccccccccccccccccccccccccccccccc", 0x0, 0x78a48bd755c8, 0x7fff) -- SIGSEGV invalid READ at address 0x41414140
+strstr(0x7fff, "/etc/shadow", 0x69000000, "/tmp/out.txt", 0x6d000c00, "/invalid/nonexistent") -- SIGSEGV invalid READ at address 0x7ff0
+strtod(0x41414141, 0x42424242, 0x43434343, 0x44444444, 0x45454545, 0x46464646) -- SIGSEGV invalid READ at address 0x41414141
+strtod(0x41414141, 0x42424242, 0xffffffffffff7fff, "/dddddddddddddddddddddddddddddddd", 0x65000c00, 0x6c000000) -- SIGSEGV invalid READ at address 0x41414141
+strtod(0x10000, "/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb", 0x1, 0x7f, "/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee", 0x66000c00) -- SIGSEGV invalid READ at address 0x10000
+strtod(0x41414141, "/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb", 0x69000000, 0x64000c00, 0x6b000000, 0x64) -- SIGSEGV invalid READ at address 0x41414141
+strtod(0x41414141, "/tmp/", 0x43434343, 0xfffffffffa0000fa, "/tmp/", 0x6c000000) -- SIGSEGV invalid READ at address 0x41414141
+strtod("/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa", 0x42424242, 0x10, "/etc/passwd", 0x7972e01b55b8, 0x64) -- SIGSEGV invalid READ at address 0x42424240
+strtod(0x41414141, 0x42424242, 0xffffffffffffff80, "/dddddddddddddddddddddddddddddddd", 0x0, "/ffffffffffffffffffffffffffffffff") -- SIGSEGV invalid READ at address 0x41414141
+strtod(0x41414141, 0x42424242, 0x63000c00, 0x40, 0x6b000000, "/ffffffffffffffffffffffffffffffff") -- SIGSEGV invalid READ at address 0x41414141
+strtod(0x67000000, 0x1, 0x63000c00, "/tmp/out.txt", 0x6b000000, "%h%h%h%h%h%h%h%s%s%s%s") -- SIGSEGV invalid READ
+strtod(0x41414141, "/tmp/", 0x200, 0x100, 0x6b000000, 0x6c000000) -- SIGSEGV invalid READ at address 0x41414141
+strtod(0x61000c00, 0x42424242, 0xff, 0xffffffffffff8000, 0x1000, "/tmp/out.txt") -- SIGSEGV invalid READ at address 0x42424240
+strtod(0x67000000, 0x42424242, 0xff, "/etc/shadow", "/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee", 0x100) -- SIGSEGV invalid READ at address 0x42424240
+strtod(0x41414141, 0x6d000c00, 0x40, 0x6a000000, "/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee", "/ffffffffffffffffffffffffffffffff") -- SIGSEGV invalid READ at address 0x41414141
+strtod("/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa", 0x42424242, "/etc/shadow", 0x64000c00, 0x20, 0xff) -- SIGSEGV invalid READ at address 0x42424240
+strtod(0x61000c00, 0x42424242, "/invalid/nonexistent", 0x64000c00, 0x200, 0x7fffffff) -- SIGSEGV invalid READ at address 0x42424240
+strtod(0x7fffffff, "/bin/sh", 0x10, "/tmp/out.txt", 0x7fff, 0x200) -- SIGSEGV invalid READ at address 0x7fffffff
+strtod(0x67000000, 0x424242, "/cccccccccccccccccccccccccccccccc", "/invalid/nonexistent", 0x80, "/ffffffffffffffffffffffffffffffff") -- SIGSEGV invalid READ at address 0x424240
+strtod(0x7fff, "/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb", 0x43434343, 0x0, 0xffffffffffff7fff, 0x1) -- SIGSEGV invalid READ at address 0x7fff
+strtod(0x41414141, 0x1, 0x7fff, 0xffffffffffffff7f, 0x45454545, 0x10) -- SIGSEGV invalid READ at address 0x41414141
+strtod(0x67000000, 0x42424242, "/tmp/", 0x64000c00, "/etc/passwd", 0x46464646) -- SIGSEGV invalid READ at address 0x42424240
+strtod(0x41414141, 0x62000c00, "/etc/passwd", 0x6a000000, 0x424242, 0x100) -- SIGSEGV invalid READ at address 0x41414141
+strtod(0x41414141, 0x7f, 0x43434343, 0x8000, 0x45454545, "/bin/ls") -- SIGSEGV invalid READ at address 0x41414141
+strtod(0x41414141, 0x68000000, "/cccccccccccccccccccccccccccccccc", 0x0, 0x7972e01b55b8, 0x7fff) -- SIGSEGV invalid READ at address 0x41414141
+strtod(0x7fff, "/etc/shadow", 0x69000000, "/tmp/out.txt", 0x6d000c00, "/invalid/nonexistent") -- SIGSEGV invalid READ at address 0x7fff
+strtod(0x7fffffff, 0x10, 0xffffffffffffff80, 0x424242, 0x0, 0x66000c00) -- SIGSEGV invalid READ at address 0x7fffffff
+strtok(0x41414141, 0x42424242, 0x43434343, 0x44444444, 0x45454545, 0x46464646) -- SIGSEGV invalid READ at address 0x41414141
+strtok(0x67000000, 0x68000000, 0x69000000, 0x6a000000, 0x6b000000, 0x6c000000) -- SIGSEGV invalid READ at address 0x68001000
+strtok(0x41414141, 0x42424242, 0xffffffffffff7fff, "/dddddddddddddddddddddddddddddddd", 0x65000c00, 0x6c000000) -- SIGSEGV invalid READ at address 0x41414141
+strtok(0x10000, "/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb", 0x1, 0x7f, "/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee", 0x66000c00) -- SIGSEGV invalid READ at address 0x10000
+strtok(0x41414141, "/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb", 0x69000000, 0x64000c00, 0x6b000000, 0x64) -- SIGSEGV invalid READ at address 0x41414141
+strtok(0x41414141, "/tmp/", 0x43434343, 0xfffffffffa0000fa, "/tmp/", 0x6c000000) -- SIGSEGV invalid READ at address 0x41414141
+strtok("/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa", 0x42424242, 0x10, "/etc/passwd", 0x75bac7f354c8, 0x64) -- SIGSEGV invalid READ at address 0x42424242
+strtok(0x67000000, "/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb", 0x43434343, "/dddddddddddddddddddddddddddddddd", 0xffffffffffffffff, 0x46464646) -- SIGSEGV invalid READ at address 0x67001000
+strtok(0x67000000, 0x68000000, "/cccccccccccccccccccccccccccccccc", 0xff, 0x20, 0x6d000c00) -- SIGSEGV invalid READ at address 0x68001000
+strtok(0x41414141, 0x42424242, 0xffffffffffffff80, "/dddddddddddddddddddddddddddddddd", 0x0, "/ffffffffffffffffffffffffffffffff") -- SIGSEGV invalid READ at address 0x41414141
+strtok(0x67000000, "/etc/passwd", 0x43434343, 0x44444444, 0x10000, 0x66000c00) -- SIGSEGV invalid READ at address 0x67001000
+strtok(0x67000000, "192.168.1.1", 0x69000000, 0x80, 0x6b000000, 0xff) -- SIGSEGV invalid READ at address 0x67001000
+strtok(0x41414141, 0x42424242, 0x63000c00, 0x40, 0x6b000000, "/ffffffffffffffffffffffffffffffff") -- SIGSEGV invalid READ at address 0x41414141
+strtok("/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa", 0x68000000, "/cccccccccccccccccccccccccccccccc", 0x64000c00, 0x45454545, 0x6c000000) -- SIGSEGV invalid READ at address 0x68001000
+strtok("/bin/ls", 0x7fffffff, 0x64, 0xfffffffffa0000fa, "/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee", 0x6d000c00) -- SIGSEGV invalid READ at address 0x7fffffff
+strtok("/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa", 0x68000000, 0x64, 0x6a000000, 0x400, "/ffffffffffffffffffffffffffffffff") -- SIGSEGV invalid READ at address 0x68001000
+strtok(0x41414141, "/tmp/", 0x200, 0x100, 0x6b000000, 0x6c000000) -- SIGSEGV invalid READ at address 0x41414141
+strtok("/etc/shadow", 0x68000000, 0x69000000, 0x3e8, 0x6b000000, 0x10) -- SIGSEGV invalid READ at address 0x68001000
+strtok(0x67000000, "/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb", "/cccccccccccccccccccccccccccccccc", 0x44444444, 0x65000c00, 0xffffffffffffff7f) -- SIGSEGV invalid READ at address 0x67001000
+strtok(0x67000000, 0x42424242, 0xff, "/etc/shadow", "/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee", 0x100) -- SIGSEGV invalid READ at address 0x42424242
+strtok(0x41414141, 0x6d000c00, 0x40, 0x6a000000, "/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee", "/ffffffffffffffffffffffffffffffff") -- SIGSEGV invalid READ at address 0x41414141
+strtok("/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa", 0x42424242, "/etc/shadow", 0x64000c00, 0x20, 0xff) -- SIGSEGV invalid READ at address 0x42424242
+strtok(0x7fffffff, "/bin/sh", 0x10, "/tmp/out.txt", 0x7fff, 0x200) -- SIGSEGV invalid READ at address 0x7fffffff
+strtok("/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa", 0x7fff, 0x200, 0x6a000000, "/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee", 0x46464646) -- SIGSEGV invalid READ at address 0x7fff
+strtok(0x67000000, 0x424242, "/cccccccccccccccccccccccccccccccc", "/invalid/nonexistent", 0x80, "/ffffffffffffffffffffffffffffffff") -- SIGSEGV invalid READ at address 0x424242
+strtok(0x7fff, "/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb", 0x43434343, 0x0, 0xffffffffffff7fff, 0x1) -- SIGSEGV invalid READ at address 0x7fff
+strtok(0x41414141, 0x1, 0x7fff, 0xffffffffffffff7f, 0x45454545, 0x10) -- SIGSEGV invalid READ at address 0x41414141
+strtok(0x67000000, 0x42424242, "/tmp/", 0x64000c00, "/etc/passwd", 0x46464646) -- SIGSEGV invalid READ at address 0x42424242
+strtok(0x41414141, 0x62000c00, "/etc/passwd", 0x6a000000, 0x424242, 0x100) -- SIGSEGV invalid READ at address 0x41414141
+strtok(0x41414141, 0x7f, 0x43434343, 0x8000, 0x45454545, "/bin/ls") -- SIGSEGV invalid READ at address 0x41414141
+strtok("/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa", 0x0, "%h%h%h%h%h%h%h%s%s%s%s", 0x0, "/bin/ls", 0x66000c00) -- SIGSEGV invalid READ
+strtok(0x41414141, 0x68000000, "/cccccccccccccccccccccccccccccccc", 0x0, 0x75bac7f354c8, 0x7fff) -- SIGSEGV invalid READ at address 0x41414141
+strtok(0x7fff, "/etc/shadow", 0x69000000, "/tmp/out.txt", 0x6d000c00, "/invalid/nonexistent") -- SIGSEGV invalid READ at address 0x7fff
+strtok(0x7fffffff, 0x10, 0xffffffffffffff80, 0x424242, 0x0, 0x66000c00) -- SIGSEGV invalid READ at address 0x7fffffff
+strtol("/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa", 0x42424242, 0x10, "/etc/passwd", 0x750bc84c55b8, 0x64) -- SIGSEGV invalid READ at address 0x42424240
+strtol(0x7fffffff, "/bin/sh", 0x10, "/tmp/out.txt", 0x7fff, 0x200) -- SIGSEGV invalid READ at address 0x7fffffff
+strtoul("/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa", 0x42424242, 0x10, "/etc/passwd", 0x74ab27d755b8, 0x64) -- SIGSEGV invalid READ at address 0x42424240
+strtoul(0x7fffffff, "/bin/sh", 0x10, "/tmp/out.txt", 0x7fff, 0x200) -- SIGSEGV invalid READ at address 0x7fffffff
+strxfrm(0x41414141, 0x42424242, 0x43434343, 0x44444444, 0x45454545, 0x46464646) -- SIGSEGV invalid READ at address 0x42424240
+strxfrm(0x67000000, 0x68000000, 0x69000000, 0x6a000000, 0x6b000000, 0x6c000000) -- SIGSEGV invalid READ at address 0x68001000
+strxfrm(0x41414141, 0x42424242, 0xffffffffffff7fff, "/dddddddddddddddddddddddddddddddd", 0x65000c00, 0x6c000000) -- SIGSEGV invalid READ at address 0x42424240
+strxfrm(0x1000, 0x68000000, 0x69000000, 0x3e8, 0x65000c00, 0xffffffffffff7fff) -- SIGSEGV invalid READ at address 0x68001000
+strxfrm(0xfffffffffa0000fa, 0x10000, 0x69000000, 0x44444444, "/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee", 0xffffffffffff7fff) -- SIGSEGV invalid READ at address 0x10000
+strxfrm(0x41414141, "/tmp/", 0x43434343, 0xfffffffffa0000fa, "/tmp/", 0x6c000000) -- SIGSEGV invalid READ at address 0x41414140
+strxfrm("/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa", 0x42424242, 0x10, "/etc/passwd", 0x7c90615b55b8, 0x64) -- SIGSEGV invalid READ at address 0x42424240
+strxfrm(0x67000000, 0x68000000, "/cccccccccccccccccccccccccccccccc", 0xff, 0x20, 0x6d000c00) -- SIGSEGV invalid READ at address 0x68001000
+strxfrm(0x6d000c00, 0x68000000, 0x69000000, "/dddddddddddddddddddddddddddddddd", 0x6e000f9c, 0xffffffffffff8000) -- SIGSEGV invalid READ at address 0x68001000
+strxfrm(0xffffffffffff8000, 0x0, "/cccccccccccccccccccccccccccccccc", 0x6d000c00, 0xffffffffffffff7f, "/tmp/") -- SIGSEGV invalid READ
+strxfrm(0x41414141, 0x42424242, 0xffffffffffffff80, "/dddddddddddddddddddddddddddddddd", 0x0, "/ffffffffffffffffffffffffffffffff") -- SIGSEGV invalid READ at address 0x42424240
+strxfrm(0x41414141, 0x42424242, 0x63000c00, 0x40, 0x6b000000, "/ffffffffffffffffffffffffffffffff") -- SIGSEGV invalid READ at address 0x42424240
+strxfrm("/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa", 0x68000000, "/cccccccccccccccccccccccccccccccc", 0x64000c00, 0x45454545, 0x6c000000) -- SIGSEGV invalid READ at address 0x68001000
+strxfrm("/bin/ls", 0x7fffffff, 0x64, 0xfffffffffa0000fa, "/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee", 0x6d000c00) -- SIGSEGV invalid READ at address 0x7ffffff0
+strxfrm("/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa", 0x68000000, 0x64, 0x6a000000, 0x400, "/ffffffffffffffffffffffffffffffff") -- SIGSEGV invalid READ at address 0x68001000
+strxfrm(0x67000000, 0x1, 0x63000c00, "/tmp/out.txt", 0x6b000000, "%h%h%h%h%h%h%h%s%s%s%s") -- SIGSEGV invalid READ
+strxfrm(0x41414141, "/tmp/", 0x200, 0x100, 0x6b000000, 0x6c000000) -- SIGSEGV invalid READ at address 0x41414140
+strxfrm("/etc/shadow", 0x68000000, 0x69000000, 0x3e8, 0x6b000000, 0x10) -- SIGSEGV invalid READ at address 0x68001000
+strxfrm(0x61000c00, 0x42424242, 0xff, 0xffffffffffff8000, 0x1000, "/tmp/out.txt") -- SIGSEGV invalid READ at address 0x42424240
+strxfrm(0xffffffff80000000, 0x68000000, 0x0, 0x10, 0x45454545, 0xffffffffffff7fff) -- SIGSEGV invalid READ at address 0x68001000
+strxfrm(0x67000000, 0x42424242, 0xff, "/etc/shadow", "/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee", 0x100) -- SIGSEGV invalid READ at address 0x42424240
+strxfrm(0xffffffff80000000, 0x7fffffff, 0x69000000, 0x44444444, 0x5ffff05, 0x6d000c00) -- SIGSEGV invalid READ at address 0x7ffffff0
+strxfrm("/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa", 0x42424242, "/etc/shadow", 0x64000c00, 0x20, 0xff) -- SIGSEGV invalid READ at address 0x42424240
+strxfrm(0xff, 0x68000000, 0x63000c00, "/dddddddddddddddddddddddddddddddd", 0x6b000000, "/ffffffffffffffffffffffffffffffff") -- SIGSEGV invalid READ at address 0x68001000
+strxfrm(0x64, 0x42424242, "%h%h%h%h%h%h%h%s%s%s%s", 0x1, 0x45454545, 0x46464646) -- SIGSEGV invalid READ at address 0x42424240
+strxfrm(0x61000c00, 0x42424242, "/invalid/nonexistent", 0x64000c00, 0x200, 0x7fffffff) -- SIGSEGV invalid READ at address 0x42424240
+strxfrm("/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa", 0x7fff, 0x200, 0x6a000000, "/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee", 0x46464646) -- SIGSEGV invalid READ at address 0x7ff0
+strxfrm(0x67000000, 0x424242, "/cccccccccccccccccccccccccccccccc", "/invalid/nonexistent", 0x80, "/ffffffffffffffffffffffffffffffff") -- SIGSEGV invalid READ at address 0x424240
+strxfrm(0x41414141, 0x1, 0x7fff, 0xffffffffffffff7f, 0x45454545, 0x10) -- SIGSEGV invalid READ
+strxfrm(0x67000000, 0x42424242, "/tmp/", 0x64000c00, "/etc/passwd", 0x46464646) -- SIGSEGV invalid READ at address 0x42424240
+strxfrm(0x200, 0x7fffffff, 0x63000c00, 0x44444444, 0x45454545, 0x66000c00) -- SIGSEGV invalid READ at address 0x7ffffff0
+strxfrm(0x100, 0x1, 0x64, 0x6a000000, "/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee", 0x7f) -- SIGSEGV invalid READ
+strxfrm("/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa", 0x0, "%h%h%h%h%h%h%h%s%s%s%s", 0x0, "/bin/ls", 0x66000c00) -- SIGSEGV invalid READ
+strxfrm(0x41414141, 0x68000000, "/cccccccccccccccccccccccccccccccc", 0x0, 0x7c90615b55b8, 0x7fff) -- SIGSEGV invalid READ at address 0x68001000

@@ -1,0 +1,241 @@
+WARNING: No binary loaded in memory. Try loadbin(). For help type help("loadbin").
+WARNING: No binary loaded in memory. Try loadbin(). For help type help("loadbin").
+WARNING: No binary loaded in memory. Try loadbin(). For help type help("loadbin").
+
+[1;34m[SIGSEGV]	Unknown	0x42424240  pc=0x76ab6c100c70[1;34m  (address not mapped to object)
+[0mERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+
+[1;34m[SIGSEGV]	Unknown	(nil)  pc=0x76ab6c100c7c[1;34m  (address not mapped to object)
+[0mERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+
+[1;34m[SIGSEGV]	Unknown	0x42424240  pc=0x76ab6c100c70[1;34m  (address not mapped to object)
+[0mERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+
+[1;34m[SIGSEGV]	Unknown	0x10000  pc=0x76ab6c100ae4[1;34m  (address not mapped to object)
+[0mERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+
+[1;34m[SIGSEGV]	Unknown	0x41414140  pc=0x76ab6c100c7c[1;34m  (address not mapped to object)
+[0mERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+
+[1;34m[SIGSEGV]	Unknown	0x100  pc=0x76ab6c100874[1;34m  (address not mapped to object)
+[0m
+[1;34m[SIGSEGV]	Unknown	0x1000  pc=0x76ab6c1002e0[1;34m  (address not mapped to object)
+[0m
+[1;34m[SIGSEGV]	Unknown	0xffffffffffff7ff8  pc=0x76ab6c100c7c[1;34m  (address not mapped to object)
+[0m
+[1;34m[SIGSEGV]	Unknown	0xfffffffffa0000f8  pc=0x76ab6c100c7c[1;34m  (address not mapped to object)
+[0m
+[1;34m[SIGSEGV]	Unknown	0xffffffffffff7ff8  pc=0x76ab6c100c7c[1;34m  (address not mapped to object)
+[0m
+[1;34m[SIGSEGV]	Unknown	0x41414140  pc=0x76ab6c100c7c[1;34m  (address not mapped to object)
+[0mERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+
+[1;34m[SIGSEGV]	Unknown	0x42424240  pc=0x76ab6c1004dc[1;34m  (address not mapped to object)
+[0mERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+
+[1;34m[SIGSEGV]	Unknown	0x60  pc=0x76ab6c100d50[1;34m  (address not mapped to object)
+[0m
+[1;34m[SIGSEGV]	Unknown	0x100  pc=0x76ab6c100874[1;34m  (address not mapped to object)
+[0m
+[1;34m[SIGSEGV]	Unknown	0xffffffffffff8000  pc=0x76ab6c1002e0[1;34m  (address not mapped to object)
+[0m
+[1;34m[SIGSEGV]	Unknown	0xffffffffffffff78  pc=0x76ab6c100c7c[1;34m  (address not mapped to object)
+[0m
+[1;34m[SIGSEGV]	Unknown	0x78  pc=0x76ab6c100c7c[1;34m  (address not mapped to object)
+[0m
+[1;34m[SIGSEGV]	Unknown	0x20  pc=0x76ab6c1002e0[1;34m  (address not mapped to object)
+[0m
+[1;34m[SIGSEGV]	Unknown	0x42424240  pc=0x76ab6c1004dc[1;34m  (address not mapped to object)
+[0mERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+
+[1;34m[SIGSEGV]	Unknown	0xf8  pc=0x76ab6c100250[1;34m  (address not mapped to object)
+[0m
+[1;34m[SIGSEGV]	Unknown	(nil)  pc=0x76ab6c100c7c[1;34m  (address not mapped to object)
+[0mERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+
+[1;34m[SIGSEGV]	Unknown	0x42424240  pc=0x76ab6c100c70[1;34m  (address not mapped to object)
+[0mERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+
+[1;34m[SIGSEGV]	Unknown	0x7ffffff8  pc=0x76ab6c100d50[1;34m  (address not mapped to object)
+[0mERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+
+[1;34m[SIGSEGV]	Unknown	0x100  pc=0x76ab6c100878[1;34m  (address not mapped to object)
+[0m
+[1;34m[SIGSEGV]	Unknown	(nil)  pc=0x76ab6c100d50[1;34m  (address not mapped to object)
+[0mERROR: Cannot allocate memory (12)
+
+[1;34m[SIGSEGV]	Unknown	0x41414140  pc=0x76ab6c1004e8[1;34m  (address not mapped to object)
+[0mERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+
+[1;34m[SIGSEGV]	Unknown	0x10  pc=0x76ab6c1002e0[1;34m  (address not mapped to object)
+[0m
+[1;34m[SIGSEGV]	Unknown	0x42424240  pc=0x76ab6c100524[1;34m  (address not mapped to object)
+[0mERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+
+[1;34m[SIGSEGV]	Unknown	0xffffffffffff7ff8  pc=0x76ab6c100d50[1;34m  (address not mapped to object)
+[0m
+[1;34m[SIGSEGV]	Unknown	0x200  pc=0x76ab6c100758[1;34m  (address not mapped to object)
+[0m
+[1;34m[SIGSEGV]	Unknown	0x42424240  pc=0x76ab6c100524[1;34m  (address not mapped to object)
+[0mERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+
+[1;34m[SIGSEGV]	Unknown	0x100  pc=0x76ab6c100874[1;34m  (address not mapped to object)
+[0m
+[1;34m[SIGSEGV]	Unknown	0x7ffffff8  pc=0x76ab6c100d50[1;34m  (address not mapped to object)
+[0mERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+
+[1;34m[SIGSEGV]	Unknown	0x41414140  pc=0x76ab6c1004e8[1;34m  (address not mapped to object)
+[0mERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+
+[1;34m[SIGSEGV]	Unknown	0x42424240  pc=0x76ab6c100d50[1;34m  (address not mapped to object)
+[0mERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+
+[1;34m[SIGSEGV]	Unknown	0xf8  pc=0x76ab6c100c7c[1;34m  (address not mapped to object)
+[0m
+[1;34m[SIGSEGV]	Unknown	(nil)  pc=0x76ab6c100c7c[1;34m  (address not mapped to object)
+[0mERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+
+[1;34m[SIGSEGV]	Unknown	0x60  pc=0x76ab6c100c7c[1;34m  (address not mapped to object)
+[0m
+[1;34m[SIGSEGV]	Unknown	0x42424240  pc=0x76ab6c100d50[1;34m  (address not mapped to object)
+[0mERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+
+[1;34m[SIGSEGV]	Unknown	0x7ffffff8  pc=0x76ab6c100c7c[1;34m  (address not mapped to object)
+[0mERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+
+[1;34m[SIGSEGV]	Unknown	0x7ff8  pc=0x76ab6c100d50[1;34m  (address not mapped to object)
+[0mERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+
+[1;34m[SIGSEGV]	Unknown	0x424240  pc=0x76ab6c100d50[1;34m  (address not mapped to object)
+[0mERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+
+[1;34m[SIGSEGV]	Unknown	0x7ff8  pc=0x76ab6c100c7c[1;34m  (address not mapped to object)
+[0mERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+
+[1;34m[SIGSEGV]	Unknown	0x41414140  pc=0x76ab6c100250[1;34m  (address not mapped to object)
+[0mERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+
+[1;34m[SIGSEGV]	Unknown	0x10  pc=0x76ab6c100878[1;34m  (address not mapped to object)
+[0m
+[1;34m[SIGSEGV]	Unknown	0x42424240  pc=0x76ab6c100d50[1;34m  (address not mapped to object)
+[0mERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+
+[1;34m[SIGSEGV]	Unknown	0x7ffffff8  pc=0x76ab6c100d50[1;34m  (address not mapped to object)
+[0mERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+
+[1;34m[SIGSEGV]	Unknown	0x41414140  pc=0x76ab6c100c7c[1;34m  (address not mapped to object)
+[0mERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+
+[1;34m[SIGSEGV]	Unknown	(nil)  pc=0x76ab6c100524[1;34m  (address not mapped to object)
+[0mERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+
+[1;34m[SIGSEGV]	Unknown	0x78  pc=0x76ab6c100c70[1;34m  (address not mapped to object)
+[0m
+[1;34m[SIGSEGV]	Unknown	0x3e8  pc=0x76ab6c100254[1;34m  (address not mapped to object)
+[0m
+[1;34m[SIGSEGV]	Unknown	0xffffffffffff8000  pc=0x76ab6c1002e4[1;34m  (address not mapped to object)
+[0m
+[1;34m[SIGSEGV]	Unknown	(nil)  pc=0x76ab6c100878[1;34m  (address not mapped to object)
+[0m
+[1;34m[SIGSEGV]	Unknown	0x41414140  pc=0x76ab6c100c7c[1;34m  (address not mapped to object)
+[0mERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+
+[1;34m[SIGSEGV]	Unknown	0x7ff8  pc=0x76ab6c100c7c[1;34m  (address not mapped to object)
+[0mERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+
+[1;34m[SIGSEGV]	Unknown	0x7ffffff8  pc=0x76ab6c100c7c[1;34m  (address not mapped to object)
+[0mERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)

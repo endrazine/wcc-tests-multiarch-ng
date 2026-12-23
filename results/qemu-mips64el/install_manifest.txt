@@ -1,0 +1,13 @@
+host:      buildkitsandbox
+arch:      mips64
+endian:    Little Endian
+kernel:    7.0.0-48-generic
+pagesize:  4096
+multiarch: mips64el-linux-gnuabi64
+cc:        12
+libc:      ldd (Debian GLIBC 2.36-9+deb12u14) 2.36
+wcc_ref:   baffa1f467d83c6b60ded3cb645cbe34f4ae00c9
+commit:    baffa1f467d83c6b60ded3cb645cbe34f4ae00c9
+built:     2026-12-23T07:14:58Z
+wsh:       Witchcraft Compiler Collection (WCC) version:0.0.14
+wsh:       scripts: /root/wcc-env/share/wcc/scripts

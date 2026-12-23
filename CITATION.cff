@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use this benchmark, please cite it as below."
+title: "WCC SAL Benchmark — QEMU emulation-fidelity baseline"
+abstract: >-
+  SAL fault-injection oracle (wsh) run under qemu-user across 16 architectures in
+  Docker and diffed against real hardware. Shows qemu-user reproduces fault
+  localization everywhere but access classification only for instruction-decode
+  channels (s390x/riscv64/mips64el), not for architected fault-status registers
+  (AArch64 ESR degraded; PowerPC DSISR collapses). Companion to the
+  multi-architecture SAL benchmark (DOI 10.5281/zenodo.25539976).
+type: software
+authors:
+  - family-names: Brossard
+    given-names: Jonathan
+    affiliation: "CNAM / CEDRIC; MOABI Solutions"
+    orcid: "https://orcid.org/0009-0004-8031-1438"
+license: CC-BY-4.0
+repository-code: "https://github.com/endrazine/wcc-tests-multiarch-ng"
+keywords:
+  - Source Annotation Language
+  - SAL
+  - fault injection
+  - QEMU
+  - emulation fidelity
+  - multi-architecture
+version: "1.0.0"
+date-released: "2026-12-23"

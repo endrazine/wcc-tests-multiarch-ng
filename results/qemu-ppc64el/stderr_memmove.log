@@ -1,0 +1,4248 @@
+WARNING: No binary loaded in memory. Try loadbin(). For help type help("loadbin").
+WARNING: No binary loaded in memory. Try loadbin(). For help type help("loadbin").
+WARNING: No binary loaded in memory. Try loadbin(). For help type help("loadbin").
+
+[1;34m[SIGSEGV]	Unknown	0x42424242  pc=0x7fdc74bc1ed8[1;34m  (address not mapped to object)
+[0mERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+
+[1;34m[SIGSEGV]	Unknown	0x61000c00  pc=0x7fdc74bc1cb0[1;34m  (address not mapped to object)
+[0m
+[1;34m[SIGSEGV]	Unknown	0x200296010  pc=0x7fdc74bc20a4[1;34m  (address not mapped to object)
+[0mERROR: Cannot allocate memory (12)
+
+[1;34m[SIGSEGV]	Unknown	0x67000000  pc=0x7fdc74bc1cb0[1;34m  (address not mapped to object)
+[0m
+[1;34m[SIGSEGV]	Unknown	0x200296010  pc=0x7fdc74bc20a4[1;34m  (address not mapped to object)
+[0mERROR: Cannot allocate memory (12)
+
+[1;34m[SIGSEGV]	Unknown	0x61000c00  pc=0x7fdc74bc1f94[1;34m  (address not mapped to object)
+[0mERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+
+[1;34m[SIGSEGV]	Unknown	0x1  pc=0x7fdc74bc1ee0[1;34m  (address not mapped to object)
+[0m
+[1;34m[SIGSEGV]	Unknown	0x4241c240  pc=0x7fdc74bc2368[1;34m  (address not mapped to object)
+[0mERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+
+[1;34m[SIGSEGV]	Unknown	0x61000c00  pc=0x7fdc74bc1f94[1;34m  (address not mapped to object)
+[0mERROR: Cannot allocate memory (12)
+
+[1;34m[SIGSEGV]	Unknown	0x10000  pc=0x7fdc74bc1e98[1;34m  (address not mapped to object)
+[0mERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+
+[1;34m[SIGSEGV]	Unknown	0x41414141  pc=0x7fdc74bc1ee0[1;34m  (address not mapped to object)
+[0mERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+
+[1;34m[SIGSEGV]	Unknown	0x1005b7000  pc=0x7fdc74bc1cd0[1;34m  (address not mapped to object)
+[0mmalloc(): smallbin double linked list corrupted
+
+[WSH INTERNAL FAULT] sig 6 addr 0x716 pc 0x7fdc74b8fb7c (in libcall post-processing, not attributed to the call)
+malloc(): smallbin double linked list corrupted
+
+[WSH INTERNAL FAULT] sig 6 addr 0x716 pc 0x7fdc74b8fb7c (in libcall post-processing, not attributed to the call)
+[WSH INTERNAL FAULT] repeated: aborting
+
+[1;34m[SIGSEGV]	Unknown	0x100  pc=0x7fdc74bc1f60[1;34m  (address not mapped to object)
+[0mERROR: Operation canceled (125)
+ERROR: Operation canceled (125)
+ERROR: Operation canceled (125)
+ERROR: Operation canceled (125)
+ERROR: Operation canceled (125)
+ERROR: Operation canceled (125)
+
+[1;34m[SIGSEGV]	Unknown	0x1000  pc=0x7fdc74bc1cb0[1;34m  (address not mapped to object)
+[0m
+[1;34m[SIGSEGV]	Unknown	0xffffffffffff7fff  pc=0x7fdc74bc1ee0[1;34m  (address not mapped to object)
+[0m
+[1;34m[SIGSEGV]	Unknown	0x10000  pc=0x7fdc74bc1eec[1;34m  (address not mapped to object)
+[0mERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+
+[1;34m[SIGSEGV]	Unknown	0x64  pc=0x7fdc74bc1ed8[1;34m  (address not mapped to object)
+[0m
+[1;34m[SIGSEGV]	Unknown	0x41414141  pc=0x7fdc74bc1ee0[1;34m  (address not mapped to object)
+[0mERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+
+[1;34m[SIGSEGV]	Unknown	0x42424242  pc=0x7fdc74bc1dbc[1;34m  (address not mapped to object)
+[0mERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+
+[1;34m[SIGSEGV]	Unknown	0x2002901d0  pc=0x7fdc74bc2380[1;34m  (address not mapped to object)
+[0mERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+
+[1;34m[SIGSEGV]	Unknown	0xfe  pc=0x7fdc74bc2300[1;34m  (address not mapped to object)
+[0m
+[1;34m[SIGSEGV]	Unknown	0x61000c00  pc=0x7fdc74bc1cb0[1;34m  (address not mapped to object)
+[0mERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+
+[1;34m[SIGSEGV]	Unknown	0x67000000  pc=0x7fdc74bc1f94[1;34m  (address not mapped to object)
+[0mERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+
+[1;34m[SIGSEGV]	Unknown	0x67000000  pc=0x7fdc74bc1cb0[1;34m  (address not mapped to object)
+[0mERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+
+[1;34m[SIGSEGV]	Unknown	0xd0fffff0  pc=0x7fdc74bc20a4[1;34m  (address not mapped to object)
+[0mERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+
+[1;34m[SIGSEGV]	Unknown	(nil)  pc=0x7fdc74bc1c88[1;34m  (address not mapped to object)
+[0mERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+
+[1;34m[SIGSEGV]	Unknown	0xffffffffffffff7f  pc=0x7fdc74bc1ee0[1;34m  (address not mapped to object)
+[0m
+[1;34m[SIGSEGV]	Unknown	0x7f  pc=0x7fdc74bc1ee0[1;34m  (address not mapped to object)
+[0m
+[1;34m[SIGSEGV]	Unknown	0x20  pc=0x7fdc74bc1cb0[1;34m  (address not mapped to object)
+[0m
+[1;34m[SIGSEGV]	Unknown	0x424241c1  pc=0x7fdc74bc22f8[1;34m  (address not mapped to object)
+[0mERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+
+[1;34m[SIGSEGV]	Unknown	0x67000000  pc=0x7fdc74bc1f94[1;34m  (address not mapped to object)
+[0mERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+
+[1;34m[SIGSEGV]	Unknown	0x67000000  pc=0x7fdc74bc1f94[1;34m  (address not mapped to object)
+[0mERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+
+[1;34m[SIGSEGV]	Unknown	0x7fff7ffc  pc=0x7fdc74bc2048[1;34m  (address not mapped to object)
+[0mERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+
+[1;34m[SIGSEGV]	Unknown	0x1  pc=0x7fdc74bc1ee0[1;34m  (address not mapped to object)
+[0m
+[1;34m[SIGSEGV]	Unknown	0x42424242  pc=0x7fdc74bc1ed8[1;34m  (address not mapped to object)
+[0mERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+
+[1;34m[SIGSEGV]	Unknown	0x16814e400  pc=0x7fdc74bc2368[1;34m  (address not mapped to object)
+[0mERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+
+[1;34m[SIGSEGV]	Unknown	0x7fffffff  pc=0x7fdc74bc1f14[1;34m  (address not mapped to object)
+[0mERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+
+[1;34m[SIGSEGV]	Unknown	0x6d001000  pc=0x7fdc74bc1f80[1;34m  (address not mapped to object)
+[0mERROR: Operation canceled (125)
+ERROR: Operation canceled (125)
+ERROR: Operation canceled (125)
+ERROR: Operation canceled (125)
+ERROR: Operation canceled (125)
+ERROR: Operation canceled (125)
+
+[1;34m[SIGSEGV]	Unknown	0x200296340  pc=0x7fdc74bc23b4[1;34m  (address not mapped to object)
+[0mERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+
+[1;34m[SIGSEGV]	Unknown	(nil)  pc=0x7fdc74bc1f48[1;34m  (address not mapped to object)
+[0mERROR: Cannot allocate memory (12)
+
+[1;34m[SIGSEGV]	Unknown	0x62001000  pc=0x7fdc74bc1f80[1;34m  (address not mapped to object)
+[0mERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+
+[1;34m[SIGSEGV]	Unknown	0x62001000  pc=0x10007597c[1;34m  (address not mapped to object)
+[0m*** longjmp causes uninitialized stack frame ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0mERROR: Operation canceled (125)
+*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0mERROR: Operation canceled (125)
+*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0mERROR: Operation canceled (125)
+*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0mERROR: Operation canceled (125)
+*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0mERROR: Operation canceled (125)
+*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0mERROR: Operation canceled (125)
+*** stack smashing detected ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x756  pc=0x7fdc74b8fb7c[1;34m  (Error code -6)
+[0m
+[1;34m[SIGSEGV]	Unknown	0x41414141  pc=0x7fdc74bc1ee0[1;34m  (address not mapped to object)
+[0mERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+
+[1;34m[SIGSEGV]	Unknown	0x16214f000  pc=0x7fdc74bc2368[1;34m  (address not mapped to object)
+[0mERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+
+[1;34m[SIGSEGV]	Unknown	0x68001000  pc=0x7fdc74bc1f80[1;34m  (address not mapped to object)
+[0mERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+
+[1;34m[SIGSEGV]	Unknown	0x80133680  pc=0x7fdc74bc2070[1;34m  (address not mapped to object)
+[0mERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+
+[1;34m[SIGSEGV]	Unknown	0x42424240  pc=0x7fdc74bc1f48[1;34m  (address not mapped to object)
+[0mERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+
+[1;34m[SIGSEGV]	Unknown	0xffffffffffff7fff  pc=0x7fdc74bc1f14[1;34m  (address not mapped to object)
+[0m
+[1;34m[SIGSEGV]	Unknown	0x67000000  pc=0x7fdc74bc1f94[1;34m  (address not mapped to object)
+[0mERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+
+[1;34m[SIGSEGV]	Unknown	0x2002901d0  pc=0x7fdc74bc2380[1;34m  (address not mapped to object)
+[0mERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+
+[1;34m[SIGSEGV]	Unknown	0x42424240  pc=0x7fdc74bc1f48[1;34m  (address not mapped to object)
+[0mERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+
+[1;34m[SIGSEGV]	Unknown	0x100  pc=0x7fdc74bc1f94[1;34m  (address not mapped to object)
+[0m
+[1;34m[SIGSEGV]	Unknown	0x7ffffff0  pc=0x7fdc74bc1f48[1;34m  (address not mapped to object)
+[0mERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+
+[1;34m[SIGSEGV]	Unknown	0x41414141  pc=0x7fdc74bc1ee0[1;34m  (address not mapped to object)
+[0mERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+
+[1;34m[SIGSEGV]	Unknown	0x14256cc10  pc=0x7fdc74bc2368[1;34m  (address not mapped to object)
+[0mERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+
+[1;34m[SIGSEGV]	Unknown	0xff  pc=0x7fdc74bc1ee0[1;34m  (address not mapped to object)
+[0m
+[1;34m[SIGSEGV]	Unknown	0x16214f000  pc=0x7fdc74bc2368[1;34m  (address not mapped to object)
+[0mERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+
+[1;34m[SIGSEGV]	Unknown	0x1  pc=0x7fdc74bc1ee0[1;34m  (address not mapped to object)
+[0m
+[1;34m[SIGSEGV]	Unknown	0x42424242  pc=0x7fdc74bc1f00[1;34m  (address not mapped to object)
+[0mERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+
+[1;34m[SIGSEGV]	Unknown	0x142567a92  pc=0x7fdc74bc2334[1;34m  (address not mapped to object)
+[0mERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+
+[1;34m[SIGSEGV]	Unknown	0x7fffffff  pc=0x7fdc74bc1df4[1;34m  (address not mapped to object)
+[0mERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+
+[1;34m[SIGSEGV]	Unknown	0x7fff  pc=0x7fdc74bc1f14[1;34m  (address not mapped to object)
+[0mERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+
+[1;34m[SIGSEGV]	Unknown	0x16714e400  pc=0x7fdc74bc233c[1;34m  (address not mapped to object)
+[0mERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+
+[WSH INTERNAL FAULT] sig 11 addr 0x0 pc 0x100076150 (in libcall post-processing, not attributed to the call)
+ERROR: State not recoverable (131)
+
+[WSH INTERNAL FAULT] sig 11 addr 0x0 pc 0x100076150 (in libcall post-processing, not attributed to the call)
+[WSH INTERNAL FAULT] repeated: aborting
+
+[1;34m[SIGSEGV]	Unknown	0x7fff  pc=0x7fdc74bc1ee0[1;34m  (address not mapped to object)
+[0mERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+
+[1;34m[SIGSEGV]	Unknown	0x1  pc=0x7fdc74bc1c1c[1;34m  (address not mapped to object)
+[0m
+[1;34m[SIGSEGV]	Unknown	0xffffffffffffff8e  pc=0x7fdc74bc22f8[1;34m  (address not mapped to object)
+[0m
+[1;34m[SIGSEGV]	Unknown	0x14256c502  pc=0x7fdc74bc2334[1;34m  (address not mapped to object)
+[0mERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+
+[1;34m[SIGSEGV]	Unknown	0x7ffffff0  pc=0x7fdc74bc1f48[1;34m  (address not mapped to object)
+[0mERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+
+[1;34m[SIGSEGV]	Unknown	0x41414141  pc=0x7fdc74bc1ee0[1;34m  (address not mapped to object)
+[0mERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+
+[1;34m[SIGSEGV]	Unknown	(nil)  pc=0x7fdc74bc1f48[1;34m  (address not mapped to object)
+[0mERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+
+[1;34m[SIGSEGV]	Unknown	0x434343be  pc=0x7fdc74bc2320[1;34m  (address not mapped to object)
+[0mERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+
+[1;34m[SIGSEGV]	Unknown	0xffffffffffff83e6  pc=0x7fdc74bc2034[1;34m  (address not mapped to object)
+[0m
+[1;34m[SIGSEGV]	Unknown	0x61000c00  pc=0x7fdc74bc1f94[1;34m  (address not mapped to object)
+[0mERROR: Cannot allocate memory (12)
+
+[1;34m[SIGSEGV]	Unknown	0x16714e400  pc=0x7fdc74bc2078[1;34m  (address not mapped to object)
+[0mERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+
+[1;34m[SIGSEGV]	Unknown	0x200290a90  pc=0x7fdc74bc2380[1;34m  (address not mapped to object)
+[0mERROR: Cannot allocate memory (12)
+
+[WSH INTERNAL FAULT] sig 11 addr 0x15600000196 pc 0x10002ed34 (in libcall post-processing, not attributed to the call)
+ERROR: State not recoverable (131)
+
+[WSH INTERNAL FAULT] sig 11 addr 0x15600000196 pc 0x10002ed34 (in libcall post-processing, not attributed to the call)
+[WSH INTERNAL FAULT] repeated: aborting
+
+[1;34m[SIGSEGV]	Unknown	0x41414141  pc=0x7fdc74bc1ee0[1;34m  (address not mapped to object)
+[0mERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+
+[1;34m[SIGSEGV]	Unknown	0x7fff  pc=0x7fdc74bc1ee0[1;34m  (address not mapped to object)
+[0mERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+
+[1;34m[SIGSEGV]	Unknown	0x6d000c00  pc=0x7fdc74bc1f94[1;34m  (address not mapped to object)
+[0mERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+
+[1;34m[SIGSEGV]	Unknown	0xffffffffffffff8f  pc=0x7fdc74bc22f8[1;34m  (address not mapped to object)
+[0m

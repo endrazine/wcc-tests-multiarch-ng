@@ -1,0 +1,18 @@
+{
+  "upload_type": "software",
+  "title": "WCC SAL Benchmark — QEMU emulation-fidelity baseline",
+  "description": "Builds the Witchcraft Compiler Collection (wsh) via wcc-installer in qemu-user Docker images across 16 architectures, runs the SAL (Source Annotation Language) fault-injection oracle in each, and diffs the results against the real-hardware runs (wcc-sal-benchmark-multiarch, DOI 10.5281/zenodo.25539976). Finding: under qemu-user the oracle's fault LOCALIZATION (si_addr) is faithful on every architecture, but ACCESS CLASSIFICATION (read vs write) is faithful only where it derives from instruction decode (s390x, riscv64, mips64el: zero contradictions vs hardware) and not where it derives from an architected fault-status register the emulator does not reconstruct (AArch64 ESR WnR: store directions misclassified; PowerPC DSISR, which has no decode fallback: classification impossible, mode=Unknown, zero annotations). The SAL oracle, being semantically uniform across platforms, thus doubles as a probe of an emulator's trap-ABI fidelity. Includes one parameterised Dockerfile, the Makefile build/bench/aggregate/compare harness, and the per-architecture result bundles.",
+  "creators": [
+    { "name": "Brossard, Jonathan", "affiliation": "CNAM / CEDRIC; MOABI Solutions" }
+  ],
+  "keywords": [
+    "Source Annotation Language", "SAL", "fault injection", "QEMU",
+    "emulation fidelity", "binary translation", "trap ABI", "multi-architecture",
+    "libc", "Witchcraft Compiler Collection", "reproducibility"
+  ],
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "related_identifiers": [
+    { "identifier": "10.5281/zenodo.25539976", "relation": "isDerivedFrom", "scheme": "doi" }
+  ]
+}

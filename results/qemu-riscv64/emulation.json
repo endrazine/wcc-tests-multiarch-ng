@@ -1,0 +1,7 @@
+{
+  "emulation": "qemu-user",
+  "base_image": "debian:trixie",
+  "distro": "Debian GNU/Linux 13 (trixie)",
+  "wcc_commit": "baffa1f467d83c6b60ded3cb645cbe34f4ae00c9",
+  "guest_arch": "riscv64"
+}
